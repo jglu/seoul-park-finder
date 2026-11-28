@@ -21,7 +21,7 @@ def mergeKoEng(parksKoPath, parksEngPath, parksPath):
         
             "name": {
                 "ko":parkKo["name"],
-                "en":parkEng["name"]
+                "eng":parkEng["name"]
             },
         
             "lat":parkKo["lat"],
@@ -30,7 +30,7 @@ def mergeKoEng(parksKoPath, parksEngPath, parksPath):
             
             "info": {
                 "ko": parkKo["info"],
-                "en" : parkEng["info"]
+                "eng" : parkEng["info"]
             }
         }
         
