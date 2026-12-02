@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "ko": "서울숲",
+            "eng": "Seoul Forest"
+        },
+        "lat": 37.5444,
+        "lng": 127.0374,
+        "info": {
+            "ko": "산책로와 사슴 울타리가 있는 대형 공원",
+            "eng": "A large park with trails and a deer enclosure"
+        }
+    },
+    {
+        "id": 2,
+        "name": {
+            "ko": "남산공원",
+            "eng": "Namsan Park"
+        },
+        "lat": 37.5512,
+        "lng": 126.9882,
+        "info": {
+            "ko": "서울 남산타워 옆 언덕 위 공원",
+            "eng": "A park located around Namsan Mountain."
+        }
+    },
+    {
+        "id": 3,
+        "name": {
+            "ko": "올림픽공원",
+            "eng": "Olympic Park"
+        },
+        "lat": 37.5207,
+        "lng": 127.1214,
+        "info": {
+            "ko": "조각상, 호수, 그리고 스포츠 경기장",
+            "eng": "Sculptures, lakes and sports venues."
+        }
+    }
+]
