@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Seoul Forest",
+        "info": "A large park with trails and a deer enclosure"
+    },
+    {
+        "id": 2,
+        "name": "Namsan Park",
+        "info": "A park located around Namsan Mountain."
+    },
+    {
+        "id": 3,
+        "name": "Olympic Park",
+        "info": "Sculptures, lakes and sports venues."
+    }
+]
