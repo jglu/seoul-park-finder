@@ -1,4 +1,3 @@
-
 const map = new naver.maps.Map("map", {
   center: new naver.maps.LatLng(37.5444, 127.0374),
   zoom: 12,
@@ -115,15 +114,8 @@ function changeLanguage() {
 function showMyLocation() {
   navigator.geolocation.getCurrentPosition(
     (pos) => {
-      const me = new naver.maps.LatLng(
-        pos.coords.latitude,
-        pos.coords.longitude
-      );
-
-      if (myMarker) {
-        myMarker.setMap(null);
-      }
-
+      const me = new naver.maps.LatLng(pos.coords.latitude, pos.coords.longitude);
+      if (myMarker) myMarker.setMap(null);
       myMarker = new naver.maps.Marker({
         position: me,
         map: map,
@@ -132,14 +124,10 @@ function showMyLocation() {
           anchor: new naver.maps.Point(11, 11),
         },
       });
-
       map.setCenter(me);
       map.setZoom(15);
     },
-
-    (err) => {
-      alert("Could not get your location: " + err.message);
-    }
+    (err) => alert("Could not get your location: " + err.message)
   );
 }
 
