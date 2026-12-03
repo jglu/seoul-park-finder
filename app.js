@@ -48,6 +48,53 @@ let parks = null;
 const list = document.getElementById("park-list");
 list.innerHTML = "";
 
+
+//park search
+const searchInput = document.getElementById("park-search");
+
+searchInput.placeholder = 
+  language==="ko" ? "공원 이름 검색..." : "Search parks...";
+    
+searchInput.addEventListener("input", () => {
+  filterParks(searchInput.value);
+});
+
+function filterParks(query) {
+  const searchTerm = query.trim().toLowerCase();
+  const parkCards = list.querySelectorAll(".park-card");
+  
+  let visibleCount = 0;
+  
+  parkCards.forEach((card) => {
+    const parkName = card.dataset.parkName.toLowerCase();
+    
+    if (parkName.includes(searchTerm)) {
+      card.hidden = false;
+      visibleCount++;
+    } else {
+      card.hidden = true;
+    }
+  });
+  
+  let noResults = list.querySelector(".no-results");
+  
+  if (visibleCount === 0 && parkCards.length > 0) {
+    if (!noResults) {
+      noResults = document.createElement("li");
+      noResults.className = "no-results";
+      noResults.textContent = 
+        language === "ko" ? "검색 결과가 없습니다." : "No parks found.";
+        
+      list.appendChild(noResults);
+    }
+  } else if (noResults) {
+    noResults.remove();
+  }
+}
+
+
+
+        
 // Load park data and add markers, show list of parks
 async function loadParks() {
   try {
@@ -73,6 +120,7 @@ async function loadParks() {
 function addToScreenList(park) {
   const li = document.createElement("li");
   li.className = "park-card";
+  li.dataset.parkName = park.name[language];
 
   li.innerHTML = `
     <strong>${park.name[language]}</strong>
