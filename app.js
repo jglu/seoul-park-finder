@@ -6,8 +6,41 @@ const map = new naver.maps.Map("map", {
 const infoWindow = new naver.maps.InfoWindow({ content: "" });
 let myMarker = null;
 
-// Default language is Korean
+// Current language: "ko" (Korean) or "eng" (English). Default is Korean.
 let language = "ko";
+try {
+  const saved = localStorage.getItem("language");
+  if (saved === "ko" || saved === "eng") language = saved;
+} catch (e) {
+  // localStorage may be unavailable - just use the default
+}
+
+// UI texts live in their own files, one per language
+const textFiles = { ko: "lang/ko.json", eng: "lang/en.json" };
+const textCache = {};
+let texts = {};
+
+// Load the UI text file for a language (only fetched once)
+async function loadTexts(lang) {
+  if (!textCache[lang]) {
+    const response = await fetch(textFiles[lang]);
+    if (!response.ok) {
+      throw new Error("Failed to load " + textFiles[lang]);
+    }
+    textCache[lang] = await response.json();
+  }
+  texts = textCache[lang];
+}
+
+// Put the texts of the current language into all elements marked with data-i18n
+function applyStaticText() {
+  document.documentElement.lang = language === "ko" ? "ko" : "en";
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const text = texts[el.dataset.i18n];
+    if (text !== undefined) el.textContent = text;
+  });
+}
 
 let markers = [];
 let parks = null;
@@ -79,37 +112,6 @@ function addParkMarker(park) {
   });
 }
 
-// Change marker titles
-function markerChangeLang() {
-  parks.forEach((park, index) => {
-    markers[index].setTitle(park.name[language]);
-  });
-}
-
-// Close InfoWindow when language changes
-function infoWindowChangeLang() {
-  infoWindow.close();
-}
-
-// Change the language of the screen list
-function screenListChangeLang() {
-  parks.forEach((park, index) => {
-    const li = list.children[index];
-
-    li.innerHTML = `
-      <strong>${park.name[language]}</strong>
-      <p>${park.info[language]}</p>
-    `;
-  });
-}
-
-// Change language throughout the program
-function changeLanguage() {
-  markerChangeLang();
-  infoWindowChangeLang();
-  screenListChangeLang();
-}
-
 // Show the user's position
 function showMyLocation() {
   navigator.geolocation.getCurrentPosition(
@@ -127,7 +129,11 @@ function showMyLocation() {
       map.setCenter(me);
       map.setZoom(15);
     },
-    (err) => alert("Could not get your location: " + err.message)
+ 
+    (err) => {
+      alert((texts.locationError || "") + err.message);
+    }
+ 
   );
 }
 
@@ -141,20 +147,22 @@ naver.maps.Event.addListener(map, "click", () => {
 });
 
 document.getElementById("lang-btn").addEventListener("click", () => {
-  console.log("Language button clicked!");
+  language = language === "ko" ? "eng" : "ko";
 
-  if (language === "ko") {
-    language = "eng";
-  } else {
-    language = "ko";
+  try {
+    localStorage.setItem("language", language);
+  } catch (e) {
+    // ignore - the choice just won't be remembered
   }
 
-  // Wait until park data has loaded
-  if (parks) {
-    changeLanguage();
-  }
+  // The map language is set when the Naver script loads (see loader.js),
+  // so reload the page to apply the new language everywhere.
+  location.reload();
 });
 
 // Initialize program
+loadTexts(language)
+  .then(applyStaticText)
+  .catch((error) => console.error("Error loading texts:", error));
 loadParks();
 showMyLocation();
