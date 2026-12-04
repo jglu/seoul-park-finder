@@ -42,11 +42,28 @@ function addToScreenList(park) {
   li.className = "park-card";
 
   li.innerHTML = `
-    <strong>${park.name[language]}</strong>
-    <p>${park.info[language]}</p>
+    <div class="park-content">
+      <div class="park-gallery">
+        <img class="park-image" alt="" hidden>
+
+        <div class="photo-controls" hidden>
+          <button type="button" class="btn prev-photo">❮</button>
+          <span class="photo-counter"></span>
+          <button type="button" class="btn next-photo">❯</button>
+        </div>
+
+        <span class="photo-status">Loading photos...</span>
+      </div>
+
+      <div class="park-text">
+        <strong class="park-name">${park.name[language]}</strong>
+        <p class="park-info">${park.info[language]}</p>
+      </div>
+    </div>
   `;
 
   li.addEventListener("click", () => {
+    openParkDetails(park);
     map.setCenter(
       new naver.maps.LatLng(park.lat, park.lng)
     );
@@ -54,7 +71,60 @@ function addToScreenList(park) {
   });
 
   list.appendChild(li);
+
+  const img = li.querySelector(".park-image");
+  const counter = li.querySelector(".photo-counter");
+  const prev = li.querySelector(".prev-photo");
+  const next = li.querySelector(".next-photo");
+  const controls = li.querySelector(".photo-controls");
+  const status = li.querySelector(".photo-status");
+
+  let currentIndex = 0;
+
+  getParkPhotos(park.name.ko || park.name.eng)
+    .then(photos => {
+
+      if (photos.length === 0) {
+        status.textContent = "No photos available";
+        return;
+      }
+
+      status.hidden = true;
+      img.hidden = false;
+      controls.hidden = false;
+
+      function showPhoto() {
+        img.src = photos[currentIndex];
+        img.alt = park.name[language];
+        counter.textContent =
+          `${currentIndex + 1} / ${photos.length}`;
+      }
+
+      prev.addEventListener("click", (event) => {
+        event.stopPropagation();
+
+        currentIndex =
+          (currentIndex - 1 + photos.length) % photos.length;
+
+        showPhoto();
+      });
+
+      next.addEventListener("click", (event) => {
+        event.stopPropagation();
+
+        currentIndex =
+          (currentIndex + 1) % photos.length;
+
+        showPhoto();
+      });
+
+      showPhoto();
+    });
 }
+
+
+// Add a marker to the map
+
 
 // Add a marker to the map
 function addParkMarker(park) {
@@ -96,10 +166,9 @@ function screenListChangeLang() {
   parks.forEach((park, index) => {
     const li = list.children[index];
 
-    li.innerHTML = `
-      <strong>${park.name[language]}</strong>
-      <p>${park.info[language]}</p>
-    `;
+    li.querySelector(".park-name").textContent = park.name[language];
+    li.querySelector(".park-info").textContent = park.info[language];
+    li.querySelector(".park-image").alt = park.name[language];
   });
 }
 
