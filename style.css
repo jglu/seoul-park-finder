@@ -353,3 +353,8 @@ img, video {
   text-align: center;
   color: #888;
 }
+
+.info-panel:has(#detail:not(.hidden))
+#park-search {
+  display:none;
+}
