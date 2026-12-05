@@ -177,11 +177,10 @@ function showMyLocation() {
       map.setCenter(me);
       map.setZoom(15);
     },
- 
+
     (err) => {
       alert((texts.locationError || "") + err.message);
     }
- 
   );
 }
 
