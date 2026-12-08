@@ -3,5 +3,8 @@
   "langButton": "English",
   "myLocation": "📍 내 위치",
   "nearbyParks": "근처 공원",
-  "locationError": "위치를 가져올 수 없습니다: "
+  "locationError": "위치를 가져올 수 없습니다: ",
+  "loadingPhotos": "사진 불러오는 중...",
+  "noPhotos": "사진이 없습니다",
+  "backToList": "← 목록으로"
 }

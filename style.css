@@ -340,8 +340,8 @@ img, video {
 }
 
 #park-search:focus {
-  outline: none;
-  border-color: #4a9b65;
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 .park-card[hidden] {

@@ -128,12 +128,12 @@ function addToScreenList(park) {
         <img class="park-image" alt="" hidden>
 
         <div class="photo-controls" hidden>
-          <button type="button" class="btn prev-photo">❮</button>
+          <button type="button" class="btn prev-photo" aria-label="Previous photo">❮</button>
           <span class="photo-counter"></span>
-          <button type="button" class="btn next-photo">❯</button>
+          <button type="button" class="btn next-photo" aria-label="Next photo">❯</button>
         </div>
 
-        <span class="photo-status">Loading photos...</span>
+        <span class="photo-status">${texts.loadingPhotos || "Loading photos..."}</span>
       </div>
 
       <div class="park-text">
@@ -166,7 +166,7 @@ function addToScreenList(park) {
     .then(photos => {
 
       if (photos.length === 0) {
-        status.textContent = "No photos available";
+        status.textContent = "texts.noPhotos || No photos available";
         return;
       }
 
@@ -310,6 +310,6 @@ document.getElementById("lang-btn").addEventListener("click", () => {
 // Initialize program
 loadTexts(language)
   .then(applyStaticText)
-  .catch((error) => console.error("Error loading texts:", error));
-loadParks();
+  .catch((error) => console.error("Error loading texts:", error))
+  .finally(loadParks);
 showMyLocation();

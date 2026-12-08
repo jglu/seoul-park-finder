@@ -3,5 +3,8 @@
   "langButton": "한국어",
   "myLocation": "📍 My location",
   "nearbyParks": "Nearby parks",
-  "locationError": "Could not get your location: "
+  "locationError": "Could not get your location: ",
+  "loadingPhotos": "Loading photos...",
+  "noPhotos": "No photos available",
+  "backToList": "← Back to list"
 }
