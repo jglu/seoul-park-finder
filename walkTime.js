@@ -23,7 +23,26 @@ async function getTime(startLat, startLng, endLat, endLng, endName) {
       
     }
     const response = await fetch(url+"?version=1", obj);
+   
     const data = await response.json()
+    
+    //============================
+    // trying to measure the time taken for each step of the fetch and parsing process
+    //const startedAt = performance.now();
+    //const headersAt = performance.now();
+    //const raw = await response.text();
+    //const bodyReadAt = performance.now();
+    //const data = JSON.parse(raw);
+    //const parsedAt = performance.now();
+
+    /*console.table({
+      fetchToHeadersMs: +(headersAt - startedAt).toFixed(1),
+      bodyReadMs: +(bodyReadAt - headersAt).toFixed(1),
+      jsonParseMs: +(parsedAt - bodyReadAt).toFixed(1),
+      totalMs: +(parsedAt - startedAt).toFixed(1),
+      responseBytes: new Blob([raw]).size,
+    }) */
+    //============================
     const totalTime = data.features[0].properties.totalTime;        
     return totalTime;
  

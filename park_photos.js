@@ -93,14 +93,11 @@ async function openParkDetails(park, myLat, myLng) {
 
   detail.querySelector(".detail-description").textContent =
     park.info[language];
-  
-  navigator.geolocation.getCurrentPosition(async (pos)=>{
-    var myLat = pos.coords.latitude;
-    var myLng = pos.coords.longitude;
-    var time = await getTime(myLat, myLng, park.lat, park.lng, park.name[language]);
-    var content = secondsToHms(time)[language];
-    detail.querySelector(".detail-time").textContent = content;
-  }) 
+   
+  // Get walking time from user's location to the park
+  var time = await getTime(myLat, myLng, park.lat, park.lng, park.name[language]);
+  var content = secondsToHms(time)[language];
+  detail.querySelector(".detail-time").textContent = content;
 
   detail.querySelector(".back-to-list")
     .addEventListener("click", () => {

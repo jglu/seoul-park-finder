@@ -145,7 +145,7 @@ function addToScreenList(park) {
   `;
 
   li.addEventListener("click", () => {
-    openParkDetails(park);
+    openParkDetails(park, myLat, myLng);
     
     map.setCenter(
       new naver.maps.LatLng(park.lat, park.lng)
@@ -263,11 +263,14 @@ function changeLanguage() {
   screenListChangeLang();
 }
 
+let myLat, myLng;
 // Show the user's position
 function showMyLocation() {
   navigator.geolocation.getCurrentPosition(
     (pos) => {
-      const me = new naver.maps.LatLng(pos.coords.latitude, pos.coords.longitude);
+      myLat = pos.coords.latitude;
+      myLng = pos.coords.longitude;
+      const me = new naver.maps.LatLng(myLat, myLng);
       if (myMarker) myMarker.setMap(null);
       myMarker = new naver.maps.Marker({
         position: me,
