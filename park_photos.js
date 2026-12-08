@@ -95,9 +95,14 @@ async function openParkDetails(park, myLat, myLng) {
     park.info[language];
    
   // Get walking time from user's location to the park
-  var time = await getTime(myLat, myLng, park.lat, park.lng, park.name[language]);
-  var content = secondsToHms(time)[language];
-  detail.querySelector(".detail-time").textContent = content;
+  if (myLat && myLng) {
+    var time = await getTime(myLat, myLng, park.lat, park.lng, park.name[language]);
+    var content = secondsToHms(time)[language];
+    detail.querySelector(".detail-time").textContent = content;
+  } else {
+    console.log("User location not available. Cannot calculate walking time.");
+  }
+   
 
   detail.querySelector(".back-to-list")
     .addEventListener("click", () => {

@@ -262,28 +262,33 @@ function changeLanguage() {
 let myLat, myLng;
 // Show the user's position
 function showMyLocation() {
-  navigator.geolocation.getCurrentPosition(
-    (pos) => {
-      myLat = pos.coords.latitude;
-      myLng = pos.coords.longitude;
-      const me = new naver.maps.LatLng(myLat, myLng);
-      if (myMarker) myMarker.setMap(null);
-      myMarker = new naver.maps.Marker({
-        position: me,
-        map: map,
-        icon: {
-          content: '<div class="me-dot"></div>',
-          anchor: new naver.maps.Point(11, 11),
-        },
-      });
-      map.setCenter(me);
-      map.setZoom(15);
-    },
+  return new Promise((resolve, reject) =>{
+    // nav works asynchronously, but we need its results to loadPark
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
 
-    (err) => {
-      alert((texts.locationError || "") + err.message);
-    }
-  );
+        myLat = pos.coords.latitude;
+        myLng = pos.coords.longitude;
+        const me = new naver.maps.LatLng(myLat, myLng);
+        if (myMarker) myMarker.setMap(null);
+        myMarker = new naver.maps.Marker({
+          position: me,
+          map: map,
+          icon: {
+            content: '<div class="me-dot"></div>',
+            anchor: new naver.maps.Point(11, 11),
+          },
+        });
+        map.setCenter(me);
+        map.setZoom(15);
+        resolve();},
+
+      (err) => {
+        alert((texts.locationError || "") + err.message);
+        reject(err);
+      }
+    );
+  });
 }
 
 // Wire everything up
@@ -314,5 +319,6 @@ loadTexts(language)
   .then(applyStaticText)
   .catch((error) => console.error("Error loading texts:", error));
 
-showMyLocation();
-loadParks();
+showMyLocation()
+.then(loadParks)
+.catch((error) => console.error("Error showing location:", error));
