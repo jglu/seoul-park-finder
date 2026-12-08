@@ -1,5 +1,3 @@
-const key = "4YtyUvm5WFy0zDOZLjKn3ybDqMQY7fbazHxgJpv5";
-
 async function getTime(startLat, startLng, endLat, endLng, endName) {
   try {
     const url = "https://apis.openapi.sk.com/tmap/routes/pedestrian";
@@ -18,7 +16,7 @@ async function getTime(startLat, startLng, endLat, endLng, endName) {
       headers: {
         "Accept": "applicaton/json",
         "Content-type":"application/json",
-        "appKey" : key
+        "appKey" : window.APP_CONFIG.WalkTimeKey
       }
       
     }

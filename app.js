@@ -206,10 +206,6 @@ function addToScreenList(park) {
     });
 }
 
-
-// Add a marker to the map
-
-
 // Add a marker to the map
 function addParkMarker(park) {
   const marker = new naver.maps.Marker({
@@ -317,5 +313,6 @@ document.getElementById("lang-btn").addEventListener("click", () => {
 loadTexts(language)
   .then(applyStaticText)
   .catch((error) => console.error("Error loading texts:", error));
-loadParks();
+
 showMyLocation();
+loadParks();
