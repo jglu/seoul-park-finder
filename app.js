@@ -263,7 +263,7 @@ let myLat, myLng;
 // Show the user's position
 function showMyLocation() {
   return new Promise((resolve, reject) =>{
-    // nav works asynchronously, but we need its results to loadPark
+    // nav works asynchronously. wrap it into a Promise object so that we can use myLat and myLng in loadPark()
     navigator.geolocation.getCurrentPosition(
       (pos) => {
 
