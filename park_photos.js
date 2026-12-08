@@ -59,7 +59,7 @@ async function getParkPhotos(parkName) {
 }
 
 
-async function openParkDetails(park) {
+async function openParkDetails(park, myLat, myLng) {
   const detail = document.getElementById("detail");
   const parkList = document.getElementById("park-list");
   const listTitle = document.getElementById("list-title")
@@ -84,14 +84,23 @@ async function openParkDetails(park) {
     </div>
 
     <h2 class="detail-name"></h2>
-    <p class="detail-description"></p>
-   `;
+    <p class="detail-time"></p> 
+    <p class="detail-description"></p>   
+  `;
 
   detail.querySelector(".detail-name").textContent =
     park.name[language];
 
   detail.querySelector(".detail-description").textContent =
     park.info[language];
+  
+  navigator.geolocation.getCurrentPosition(async (pos)=>{
+    var myLat = pos.coords.latitude;
+    var myLng = pos.coords.longitude;
+    var time = await getTime(myLat, myLng, park.lat, park.lng, park.name[language]);
+    var content = secondsToHms(time)[language];
+    detail.querySelector(".detail-time").textContent = content;
+  }) 
 
   detail.querySelector(".back-to-list")
     .addEventListener("click", () => {
