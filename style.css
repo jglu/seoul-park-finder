@@ -366,13 +366,7 @@ img, video {
   text-decoration: none;
 }
 
-.park-distance {
-  display: block;
-  margin-top: var(--space-1);
-  font-size: var(--font-sub);
-  font-weight: 600;
-  color: var(--color-primary-dark);
-}
+
 
 /* ===== 9. Visual polish ===== */
 .info-panel { background: var(--color-bg); }
@@ -407,12 +401,7 @@ img, video {
   line-height: 1.5;
   color: var(--color-text-sub);
 }
-.park-distance {
-  display: inline-block;
-  padding: 2px var(--space-1);
-  border-radius: var(--radius-pill);
-  background: var(--color-primary-light);
-}
+
 
 /* Card photo buttons: light instead of solid dark green */
 .photo-controls button {
