@@ -358,3 +358,10 @@ img, video {
 #park-search {
   display:none;
 }
+
+.map-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: var(--space-2);
+  text-decoration: none;
+}

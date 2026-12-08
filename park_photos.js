@@ -85,6 +85,7 @@ async function openParkDetails(park) {
 
     <h2 class="detail-name"></h2>
     <p class="detail-description"></p>
+    <a class="btn map-link" href="https://map.naver.com/p/search/${encodeURIComponent(park.name.ko)}" target="_blank" rel="noopener">${texts.openInMap || "Open in Naver Map"}</a>
    `;
 
   detail.querySelector(".detail-name").textContent =

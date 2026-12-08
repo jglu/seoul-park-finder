@@ -6,5 +6,6 @@
   "locationError": "Could not get your location: ",
   "loadingPhotos": "Loading photos...",
   "noPhotos": "No photos available",
-  "backToList": "← Back to list"
+  "backToList": "← Back to list",
+  "openInMap": "Open in Naver Map"
 }
