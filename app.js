@@ -236,6 +236,7 @@ async function loadParks() {
   }
 }
 
+
 // Add park information to the screen list
 function addToScreenList(park) {
   const li = document.createElement("li");
@@ -265,10 +266,12 @@ function addToScreenList(park) {
 
   li.addEventListener("click", () => {
     openParkDetails(park);
+    
     map.setCenter(
       new naver.maps.LatLng(park.lat, park.lng)
     );
     map.setZoom(15);
+ 
   });
 
   list.appendChild(li);

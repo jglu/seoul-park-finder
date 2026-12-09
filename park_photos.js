@@ -170,6 +170,13 @@ async function openParkDetails(park) {
     </div>
 
     <h2 class="detail-name"></h2>
+    <div class="detail-time" hidden>
+      <span class="detail-time-icon" aria-hidden="true">🚶</span>
+      <div class="detail-time-text">
+        <span class="detail-time-label">${texts.walkingTime || "Walking time"}</span>
+        <strong class="detail-time-value"></strong>
+      </div>
+    </div>
     ${renderActivities(park)}
     <p class="detail-description"></p>
     ${renderFacilities(park)}
@@ -181,6 +188,20 @@ async function openParkDetails(park) {
 
   detail.querySelector(".detail-description").textContent =
     park.info[language];
+   
+  // Walking time from the user's location to the park (Tmap). Runs in the
+  // background so the photos don't have to wait for it.
+  if (userLocation) {
+    getTime(userLocation.lat, userLocation.lng, park.lat, park.lng, park.name[language])
+      .then((time) => {
+        const timeEl = detail.querySelector(".detail-time");
+        if (!time || !timeEl) return;
+        timeEl.querySelector(".detail-time-value").textContent = secondsToHms(time)[language];
+        timeEl.hidden = false;
+      });
+  } else {
+    console.log("User location not available. Cannot calculate walking time.");
+  }
 
   detail.querySelector(".back-to-list")
     .addEventListener("click", () => {

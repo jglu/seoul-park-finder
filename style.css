@@ -567,3 +567,43 @@ img, video {
 .info-panel:has(#detail:not(.hidden)) #park-filters {
   display: none;
 }
+
+/* Walking time in the detail view */
+.detail-time {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 var(--space-2);
+  padding: 12px var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.detail-time[hidden] { display: none; }
+
+.detail-time-icon {
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  font-size: 1.25rem;
+}
+
+.detail-time-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-time-label {
+  font-size: var(--font-sub);
+  color: var(--color-text-sub);
+}
+
+.detail-time-value {
+  font-size: var(--font-title);
+  color: var(--color-primary-dark);
+}
