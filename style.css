@@ -162,7 +162,18 @@ img, video {
   border: 3px solid #ffffff; border-radius: 50%;
   box-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
 }
-.popup { padding: 10px; max-width: 220px; font-family: var(--font); }
+.popup {
+  padding: 8px 14px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow);
+  font-family: var(--font);
+  font-size: var(--font-sub);
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+}
 
 /* ===== 8. Park photos and details ===== */
 #park-list {
@@ -340,8 +351,8 @@ img, video {
 }
 
 #park-search:focus {
-  outline: none;
-  border-color: #4a9b65;
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 .park-card[hidden] {
@@ -357,4 +368,242 @@ img, video {
 .info-panel:has(#detail:not(.hidden))
 #park-search {
   display:none;
+}
+
+.map-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: var(--space-2);
+  text-decoration: none;
+}
+
+
+
+/* ===== 9. Visual polish ===== */
+.info-panel { background: var(--color-bg); }
+
+/* Search box: same pill shape as the buttons */
+#park-search {
+  min-height: var(--tap);
+  padding: 0 var(--space-2);
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-family: inherit;
+  font-size: var(--font-body);
+}
+
+/* Park cards */
+.park-card {
+  padding: var(--space-1);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.park-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+.park-text p {
+  margin: 4px 0 0;
+  font-size: var(--font-sub);
+  line-height: 1.5;
+  color: var(--color-text-sub);
+}
+
+
+/* Card photo buttons: light instead of solid dark green */
+.photo-controls button {
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+  border: 1px solid var(--color-border);
+  box-shadow: none;
+}
+.photo-controls button:hover { background: var(--color-primary-light); }
+
+/* Detail photo buttons: float on top of the photo */
+.detail-gallery { position: relative; }
+.detail-controls:not([hidden]) {
+  position: absolute;
+  left: var(--space-1);
+  right: var(--space-1);
+  bottom: var(--space-1);
+  margin: 0;
+  justify-content: space-between;
+}
+.detail-controls button {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text);
+  box-shadow: var(--shadow);
+}
+.detail-controls button:hover { background: var(--color-surface); }
+.detail-counter {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  padding: 2px var(--space-1);
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+/* Naver Map link as the main action */
+.map-link {
+  width: 100%;
+  justify-content: center;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+}
+.map-link:hover { background: var(--color-primary-dark); }
+
+.no-results { color: var(--color-text-sub); }
+
+/* Park previews: keep list text short. Full text is in the detail view */
+.park-text p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.detail-description {
+  word-break: keep-all;
+}
+
+/* Recommended activities in the detail view */
+.detail-activities h3 {
+  margin: 0 0 8px;
+  font-size: var(--font-sub);
+  color: var(--color-text-sub);
+}
+
+.detail-activities ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.activity-tag {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  font-size: var(--font-sub);
+  font-weight: 600;
+}
+
+
+/* Facilities in the detail view */
+.detail-facilities h3 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--font-sub);
+  color: var(--color-text-sub);
+}
+
+.detail-facilities ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.facility-tag {
+  padding: 4px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-sub);
+}
+
+/* Facility and activity filters above the park list */
+.park-filters {
+  margin-bottom: var(--space-2);
+}
+
+.park-filters summary {
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: var(--font-sub);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.filter-group h3 {
+  margin: var(--space-1) 0;
+  font-size: var(--font-sub);
+  color: var(--color-text-sub);
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-chip {
+  box-shadow: none;
+}
+
+.filter-chip[aria-pressed="true"] {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.filter-chip[aria-pressed="true"]:hover {
+  background: var(--color-primary-dark);
+}
+
+.info-panel:has(#detail:not(.hidden)) #park-filters {
+  display: none;
+}
+
+/* Walking time in the detail view */
+.detail-time {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 var(--space-2);
+  padding: 12px var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.detail-time[hidden] { display: none; }
+
+.detail-time-icon {
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  font-size: 1.25rem;
+}
+
+.detail-time-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-time-label {
+  font-size: var(--font-sub);
+  color: var(--color-text-sub);
+}
+
+.detail-time-value {
+  font-size: var(--font-title);
+  color: var(--color-primary-dark);
 }

@@ -52,16 +52,12 @@ async function getTime(startLat, startLng, endLat, endLng, endName) {
 
 
 function secondsToHms(second) {
-  var h = Math.floor(second / 3600);
-  var m = Math.floor(second % 3600 / 60);
-  
-  var hDisplayEn= h > 0 ? h + "h ":"";
-  var mDisplayEn = m > 0 ? m + "min" : "";
-  var enDisplay = "Walking time: " + hDisplayEn + mDisplayEn;
-  
-  var hDisplayKo = h > 0 ? (h + " 시간 ") : "";
-  var mDisplayKo = m > 0 ? (m + " 분") : "";
-  var koDisplay = "도보 시간: " + hDisplayKo + mDisplayKo;
-  
-  return {ko:koDisplay, eng:enDisplay};
+  const h = Math.floor(second / 3600);
+  // round up so a short walk never shows "0 min"
+  const m = Math.max(1, Math.ceil((second % 3600) / 60));
+
+  const eng = h > 0 ? `${h} h ${m} min` : `${m} min`;
+  const ko = h > 0 ? `${h}시간 ${m}분` : `${m}분`;
+
+  return { ko: ko, eng: eng };
 }
