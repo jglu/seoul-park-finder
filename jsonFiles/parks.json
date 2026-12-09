@@ -75,7 +75,12 @@
             "nature",
             "culture"
         ],
-        "facilities": {}
+        "facilities": {
+            "parking": false,
+            "toilet": true,
+            "pets": true,
+            "playground": false
+        }
     },
     {
         "id": 4,
@@ -127,7 +132,12 @@
             "picnic",
             "view"
         ],
-        "facilities": {}
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": true,
+            "playground": true
+        }
     },
     {
         "id": 6,
@@ -176,7 +186,12 @@
             "walk",
             "nature"
         ],
-        "facilities": {}
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": false,
+            "playground": false
+        }
     },
     {
         "id": 8,
@@ -199,7 +214,12 @@
             "sports",
             "picnic"
         ],
-        "facilities": {}
+        "facilities": {
+            "parking": false,
+            "toilet": true,
+            "pets": true,
+            "playground": true
+        }
     },
     {
         "id": 9,
@@ -220,7 +240,12 @@
         "activities": [
             "walk"
         ],
-        "facilities": {}
+        "facilities": {
+            "parking": false,
+            "toilet": true,
+            "pets": false,
+            "playground": false
+        }
     },
     {
         "id": 10,
@@ -1448,7 +1473,7 @@
             "parking": true,
             "toilet": true,
             "pets": true,
-            "playground": false
+            "playground": true
         }
     },
     {
