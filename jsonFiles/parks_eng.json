@@ -1,17 +1,794 @@
 [
     {
         "id": 1,
-        "name": "Seoul Forest",
-        "info": "A large park with trails and a deer enclosure"
+        "ko_name": "남산공원",
+        "name": "Namsan Park",
+        "info": "Located in the heart of the city, Namsan Park is a natural retreat that gives Seoul residents fresh air. It is one of the city's main places for rest and leisure, with walking trails, flower viewing, performances, N Seoul Tower and the Namsan Cable Car."
     },
     {
         "id": 2,
-        "name": "Namsan Park",
-        "info": "A park located around Namsan Mountain."
+        "ko_name": "길동생태공원",
+        "name": "Gildong Ecological Park",
+        "info": "Gildong Ecological Park provides habitats for wildlife and promotes biodiversity. Visitors can observe and experience the plants and animals of a natural ecosystem, making it a healthy green space that teaches the importance of the environment."
     },
     {
         "id": 3,
+        "ko_name": "서울대공원",
+        "name": "Seoul Grand Park",
+        "info": "Seoul Grand Park is Korea's leading all-in-one theme park. It includes Seoul Zoo with wildlife from around the world, a botanical garden with plants from many climate zones, a theme garden, a healing forest and forest bathing area, a campsite, a family baseball field, the amusement parks Seoul Land, Wonder Park and Play World, and the National Museum of Modern and Contemporary Art. It holds many cherished memories for Seoul residents."
+    },
+    {
+        "id": 4,
+        "ko_name": "서울숲",
+        "name": "Seoul Forest",
+        "info": "Seoul Forest sits where the Han River meets Jungnangcheon Stream. It is an important part of the green corridor crossing central Seoul (Han River – Yongsan – Namsan – Cheonggyecheon – Seoul Forest – Han River). A forest full of life created together with citizens, it is one of Seoul's best-known green spaces, where nature and culture come together."
+    },
+    {
+        "id": 5,
+        "ko_name": "월드컵공원",
+        "name": "World Cup Park",
+        "info": "World Cup Park in western Seoul was built on the former Nanjido landfill, where Seoul's garbage was dumped from 1978 to 1993, forming two huge hills. To mark the 2002 World Cup and the new millennium, the landfill was stabilized and turned into a 2.7 million ㎡ environmental and ecological park. It has five themed parks: Peace Park, Haneul Park, Noeul Park, Nanjicheon Park and Nanji Hangang Park."
+    },
+    {
+        "id": 6,
+        "ko_name": "진관근린공원(구파발폭포)",
+        "name": "Jingwan Park (Gupabal Falls)",
+        "info": "In 1993 the Mayor of Seoul approved a plan to build an artificial waterfall along Tongil-ro, and the park plan was confirmed in 1995. The Gupabal Falls were later rebuilt, with completion planned for December 2015."
+    },
+    {
+        "id": 7,
+        "ko_name": "중마루근린공원",
+        "name": "Jungmaru Park",
+        "info": "Built under Seoul's five-year plan to expand parks and green space, after the former Yeongdeungpo City Hospital moved away. It opened on November 25, 1997. With woods and water features, it was designed as an oasis in the city where workers and residents of the Yeongdeungpo business district can rest and relax."
+    },
+    {
+        "id": 8,
+        "ko_name": "응봉공원 (대현산배수지공원)",
+        "name": "Eungbong Park (Daehyeonsan Reservoir Park)",
+        "info": "Eungbong was once a single ridge, but urban development split it into five areas: Eungbongsan, Daehyeonsan, Daehyeon Reservoir, Geumhosan and Maebongsan. Daehyeonsan Reservoir Park is built on top of a water reservoir and has a lawn, a walking track, tennis and gateball courts, and other sports and visitor facilities, making it popular with residents."
+    },
+    {
+        "id": 9,
+        "ko_name": "매화근린공원",
+        "name": "Maehwa Park",
+        "info": "Built on the site of the former Seongjin Glass factory as part of a project to turn old factory sites into parks, it opened on June 18, 1998. Near the Gayang housing district, it covers 1,980 ㎡, including 1,197 ㎡ of green space and 783 ㎡ of walking paths. It features a glass sculpture, an octagonal pavilion, a shade pergola, a drinking fountain and benches."
+    },
+    {
+        "id": 10,
+        "ko_name": "성수근린공원",
+        "name": "Seongsu Park",
+        "info": "Seongsu Park was built on the former Samick Musical Instruments factory site as part of a project, begun in 1996, to turn old factory sites into parks. Completed in May 1998, it has a pergola, stone walls, walking paths, a small basketball court for teenagers, a drinking fountain, 25 benches and a multipurpose central plaza. About 2,844 trees of 20 species, including pine, katsura and persimmon, grow here, along with 9,980 flowering plants of 13 species."
+    },
+    {
+        "id": 11,
+        "ko_name": "샛마을근린공원",
+        "name": "Saetmaeul Park",
+        "info": "Myeongil-dong, in central Gangdong-gu, takes its name from Myeongilgwan, an inn for traveling officials built in 994 during the Goryeo dynasty. As urban sprawl ate into park land, Seoul launched a five-year plan in 1996 to expand parks, and this neglected site in the heart of Gangdong-gu became a natural park where residents can rest and connect with nature. Larger parks such as Myeongil Park and Gildong Ecological Park are within 1 km."
+    },
+    {
+        "id": 12,
+        "ko_name": "여의도근린공원",
+        "name": "Yeouido Park",
+        "info": "In 1916 Yeouido had a Japanese military runway and hangars, later used as a civilian airport after liberation. After a major flood in 1966, the Yunjung embankment was built over three years from 1968, creating today's Yeouido. Yeouido Plaza, built in 1971, hosted large rallies and was a place for cycling and roller skating. From April 1997 the asphalt was removed and the plaza was turned into a park with woods and cultural spaces."
+    },
+    {
+        "id": 13,
+        "ko_name": "간데메근린공원",
+        "name": "Gandeme Park",
+        "info": "The Dapsimni area once had three villages, Wonmal, Neommal and Gandeme (Jungsan, 'middle mountain'), and the park is named after the middle one. Dongdaemun-gu was fertile farmland and a transport hub east of the old capital, rich in heritage such as Seonnongdan, where kings prayed for good harvests, and the King Sejong Memorial Hall. In 1996, under Seoul's park expansion plan, a former tobacco monopoly warehouse site in this crowded residential area was turned into a neighborhood park."
+    },
+    {
+        "id": 14,
+        "ko_name": "훈련원근린공원",
+        "name": "Hunryeonwon Park",
+        "info": "This was the site of Hunryeonwon, the Joseon dynasty military training office where soldiers practiced martial arts and battle formations. Founded in 1392 and renamed Hunryeonwon in 1466, it had an archery hall where military exams were held. Before the park and parking lot were built, a red-brick building made of pine from Baekdusan stood here, and its wood was reused for the park's information board. The park opened on June 30, 1997, with lawns, drinking fountains, a mist fountain, restrooms and benches."
+    },
+    {
+        "id": 15,
+        "ko_name": "영등포근린공원",
+        "name": "Yeongdeungpo Park",
+        "info": "This was the first factory site of OB Beer, one of Korea's largest brewers, which started in 1933 and produced about 10 billion bottles of beer over 60 years. When the factory moved to Icheon in 1997, Seoul bought the land and turned it into a park by July 1998. A brewing kettle from the factory was kept as the park's landmark."
+    },
+    {
+        "id": 16,
+        "ko_name": "보라매공원",
+        "name": "Boramae Park",
+        "info": "Boramae Park in Sindaebang-dong, Dongjak-gu, occupies the former Air Force Academy site. Taken over in December 1985 and opened on May 5, 1986, it inherited the name 'Boramae' (young falcon), the Academy's symbol. It has a central track, a multipurpose field, an artificial turf soccer field, badminton courts and a climbing wall, as well as a barefoot walking park, a convenience store and restrooms. Its Air Park displays eight retired aircraft, and 11 organizations, including youth centers, welfare centers and a safety experience center, are based in the park."
+    },
+    {
+        "id": 17,
+        "ko_name": "어린이대공원",
+        "name": "Children's Grand Park",
+        "info": "Seoul Children's Grand Park is a family theme park of about 530,000 ㎡ with a zoo, a botanical garden, an amusement park, performance venues and hands-on spaces. Opened on Children's Day, May 5, 1973, it was reborn on May 5, 2009 after a phased renovation of old facilities. It runs regular programs for children and families, such as animal school and nature exploration classes."
+    },
+    {
+        "id": 18,
+        "ko_name": "천호근린공원",
+        "name": "Cheonho Park",
+        "info": "Cheonho Park in Cheonho-dong, Gangdong-gu, has an outdoor stage, a pond, a basketball court and fitness facilities, and is a popular place for recreation and for older residents to relax."
+    },
+    {
+        "id": 19,
+        "ko_name": "용산가족공원",
+        "name": "Yongsan Family Park",
+        "info": "With wide lawns and a pond, this park has a Western-style feel. The site was used as a supply base by Japanese forces during the Imjin War (1592–1598), occupied by Qing troops in 1882, and used by the Japanese for military facilities and housing from 1906 until liberation in 1945. After the Korean War it housed UN and US Forces Korea headquarters, and Seoul took it over in 1992 to build a park. Lying between Namsan and the Han River, it links Seoul's north–south green corridor. The former golf course area now has hills, lawns and a pond, making it a peaceful place to relax."
+    },
+    {
+        "id": 20,
+        "ko_name": "독립근린공원",
+        "name": "Seodaemun Independence Park",
+        "info": "Opened on August 15, 1992, Independence Park honors the patriots who were imprisoned while fighting for Korea's independence. A redevelopment from 2007 to 2009 cleared disorderly buildings at the entrance and linked Independence Gate, the history hall, Dongnipgwan and the memorial tower for patriotic martyrs. Independence Gate was opened to the public for the first time in 112 years. The park is both a historic site and a cozy neighborhood retreat with sports facilities, and a living history classroom for children and parents."
+    },
+    {
+        "id": 21,
+        "ko_name": "낙산근린공원",
+        "name": "Naksan Park",
+        "info": "Naksan is one of the four inner mountains (Namsan, Inwangsan, Bugaksan and Naksan) that shaped old Seoul, and in feng shui it is the 'blue dragon' guarding the east of Bugaksan. Much of its natural and cultural heritage was damaged during Japanese rule, and after the 1960s apartments and houses spread over the mountain, leaving it neglected for a long time."
+    },
+    {
+        "id": 22,
+        "ko_name": "매헌시민의숲",
+        "name": "Maeheon Citizens' Forest",
+        "info": "Maeheon Citizens' Forest was Korea's first park designed around the idea of a forest, and it is thickly wooded. North of Maeheon-ro are an outdoor sports field and a playground, and the beautiful scenery in every season makes it popular for walks. The south side has a memorial tower for the Baekma guerrilla unit and a memorial to the victims of the Umyeonsan landslide."
+    },
+    {
+        "id": 23,
+        "ko_name": "관악산공원",
+        "name": "Gwanaksan Park",
+        "info": "Gwanaksan (629 m) spans Gwanak-gu and Geumcheon-gu in Seoul and Anyang and Gwacheon in Gyeonggi-do. When Gwanak-gu became a separate district in 1973, it was named after the mountain, which is the source of most of the district's cultural heritage. Designated an urban nature park in 1968, it is now one of Seoul's most popular places to unwind. The summit has a radar station and several temples and hermitages, including Yeonjuam. Yeonjudae, perched on a cliff, is where all the hiking trails meet."
+    },
+    {
+        "id": 24,
+        "ko_name": "효창근린공원",
+        "name": "Hyochang Park",
+        "info": "Hyochangwon was originally the burial ground of Crown Prince Munhyo, son of King Jeongjo, along with his mother and other royal family members. To downgrade the site, the Japanese colonial government turned part of it into a park in 1924, and the royal tombs were moved to Seosamneung near the end of colonial rule. After liberation, Kim Gu laid to rest independence martyrs Lee Bong-chang, Yun Bong-gil and Baek Jeong-gi here in 1946, along with a symbolic tomb for Ahn Jung-geun. Leaders of the Provisional Government followed, and Kim Gu himself was buried here in 1949. Designated Historic Site No. 330 in 1989, the park also has a playground, badminton courts, sports facilities and the Kim Koo Museum."
+    },
+    {
+        "id": 25,
+        "ko_name": "감로천생태공원(관악산)",
+        "name": "Gamrocheon Ecological Park (Gwanaksan)",
+        "info": "An ecological park on the slopes of Gwanaksan."
+    },
+    {
+        "id": 26,
+        "ko_name": "개운산근린공원",
+        "name": "Gaeunsan Park",
+        "info": "Gaeunsan Park is a hillside park designated on March 12, 1940, surrounded by Donam-dong, Anam-dong and Jongam-dong and close to Sungshin Women's University and Korea University. Covering 297,926 ㎡, it has gentle walking trails and a sports ground for soccer, gateball, badminton and tennis. It is named after Gaeunsa Temple, meaning 'opening a new destiny for the nation'. A nature study trail with 3,290 native trees of 32 species is used by children and students, and an acupressure path and pavilion were added in 2003."
+    },
+    {
+        "id": 27,
+        "ko_name": "개웅산근린공원",
+        "name": "Gaeungsan Park",
+        "info": "Legend says Gaeung village, tucked into a hollow near Gaebong-dong and Oryu-dong, got its name because bullets always seemed to swerve past it in times of war, and the mountain was named after it. The triangular mountain on the border of Oryu-dong and Gaebong-dong is a well-preserved natural park with maples, pines, oaks and other trees. About 100,000 people visit each year, using its springs, badminton courts, exercise equipment and benches. It was improved in 2006 as visitor numbers grew."
+    },
+    {
+        "id": 28,
+        "ko_name": "경희궁",
+        "name": "Gyeonghuigung Palace",
+        "info": "Gyeonghuigung was a secondary royal palace of the late Joseon dynasty, built between 1617 and 1623. Originally called Gyeongdeokgung, it was renamed in 1760. It was also called Seogwol ('West Palace'), in contrast to Changdeokgung and Changgyeonggung, the 'East Palaces'. Ten kings stayed here, and King Yeongjo spent half his reign at the palace, which once had about 100 buildings. During Japanese rule a Japanese school was built on the site in 1910, most buildings were torn down and the palace shrank by half. After excavation, Seoul restored the main hall area, Sungjeongjeon, and opened it to the public in 2002."
+    },
+    {
+        "id": 29,
+        "ko_name": "국립서울현충원",
+        "name": "Seoul National Cemetery",
+        "info": "Located in Dongjak-dong, Dongjak-gu, the Seoul National Cemetery is the resting place of patriots and fallen soldiers who sacrificed their lives for the nation. As of 2026, 200,935 people are buried here, including heads of state and independence activists."
+    },
+    {
+        "id": 30,
+        "ko_name": "계남근린공원",
+        "name": "Gyenam Park",
+        "info": "Gyenam Park is named after Gyenam-myeon, the old name for the area around Sinjeong-dong (Yangcheon-gu) and Gocheok-dong (Guro-gu), meaning 'south of Gyeyangsan'. Inside the park is Jeongnang Pass, which leads from the Yangcheon-gu Office to Geumok Girls' Middle and High School. Its exact name and origin are unknown, but it was the first pass on the shortcut from old Seoul to Incheon, and some call it Sinteuri Pass after a nearby village."
+    },
+    {
+        "id": 31,
+        "ko_name": "고척근린공원",
+        "name": "Gocheok Park",
+        "info": "Built in December 1988, this is Guro-gu's only general park, with a library, a sports center, a senior center, soccer, tennis and badminton courts, a plaza and an outdoor stage, used by about 50,000 people a year. About 25,000 ㎡ is preserved as forest, with exercise equipment along the walking paths. Gocheok Library holds 176,000 books and 864 seats, and the Guro District Sports Center (opened 1993) has an indoor pool, a gym, an aerobics room and a sports hall."
+    },
+    {
+        "id": 32,
+        "ko_name": "파리근린공원",
+        "name": "Paris Park",
+        "info": "To mark 100 years of diplomatic relations between Korea and France in 1986, a Seoul Plaza was built in Paris and a Paris Plaza in Seoul. A park in the new Mok-dong district became Paris Park, with part of it laid out as Paris Plaza. Its main features are Seoul Plaza, a pond, Paris Plaza and a Korea–France garden. Seoul Plaza is paved with a three-color taegeuk pattern and has a mural and wall fountain, while Paris Plaza has French-style patterned flower beds planted with seasonal flowers."
+    },
+    {
+        "id": 33,
+        "ko_name": "허준공원",
+        "name": "Heo Jun Park",
+        "info": "Near the park is Heogabawi Rock (Seoul Monument No. 11), and inside are the legendary Gwangju Rock, a statue of the physician Heo Jun kindly treating a patient, a lake, a pavilion and a playground. The Heo Jun Museum and the Han River park are nearby. From July to October, herbal medicine classes, such as herbal soap making, are held every Sunday from 2 to 5 p.m."
+    },
+    {
+        "id": 34,
+        "ko_name": "궁동근린공원",
+        "name": "Gungdong Park",
+        "info": "A hillside park around Yeonhui-dong in Seodaemun-gu, built with an indoor gym after ten aging buildings of the Yeonhui apartments next door were demolished. The ridge running from Inwangsan through Ansan forms a 104.3 m peak here, and old maps show the former Yeonhuigung Palace south of it. Known as Hill 104, it was the site of fierce fighting to recapture Seoul after the Incheon Landing in the Korean War, and a Marine Corps memorial stands about 50 m up the path behind Seongsan Hall."
+    },
+    {
+        "id": 35,
+        "ko_name": "궁산근린공원",
+        "name": "Gungsan Park",
+        "info": "Gungsan, also known by several other names, is home to the site of an ancient Baekje fortress, Soakru Pavilion, where the painter Jeong Seon worked while serving as Yangcheon magistrate, and Yangcheon Hyanggyo, a Confucian school. It was a rallying point for volunteer soldiers during the Imjin War and a strategic military position in the Korean War. From July to December, nature classes with forest guides are held on the fourth Saturday of each month from 10 a.m. to noon."
+    },
+    {
+        "id": 36,
+        "ko_name": "까치산근린공원",
+        "name": "Kkachisan Park",
+        "info": "Named after Kkachi ('magpie') Pass, which was once thickly wooded and full of magpies. In June 2005, two arched eco-bridges were built to reconnect the park after a road split it, linking the walking trail all the way to Gwanaksan."
+    },
+    {
+        "id": 37,
+        "ko_name": "꿩고개근린공원",
+        "name": "Kkwonggogae Park",
+        "info": "Kkwonggogae Park has an excellent natural environment, but its terrain and slopes limit construction. The neighboring Banghwa Park already has many facilities, so this park is being developed ecologically, with minimal facilities and habitats and wildlife passages to protect existing species. A gateball court and pavilion were added in a damaged forest area, along with an acupressure path, fitness equipment and a spring."
+    },
+    {
+        "id": 38,
+        "ko_name": "노량진공원",
+        "name": "Noryangjin Park",
+        "info": "Set among apartment blocks in Daebang-dong, Noryangjin Park was designated in 1940. It has a multipurpose field, tennis and badminton courts, a jogging track, an artificial waterfall, an Air Force memorial tower, woodland paths, restrooms and parking, making it a good place for sports and leisure."
+    },
+    {
+        "id": 39,
+        "ko_name": "답십리근린공원",
+        "name": "Dapsimni Park",
+        "info": "Named after the area, the park has been a valued resting place since it opened in 1998. There are several stories about the name Dapsimni: that the monk Muhak walked ('dap') here while choosing the capital, that it lies ten 'ri' from Dongdaemun Gate, that its fields were wide, or that the king planted rice here once a year to share farmers' hardships. The park has a golf practice range, a sports complex, badminton courts and fitness facilities, hosts cultural programs, and has forest trails linked by a suspension bridge."
+    },
+    {
+        "id": 40,
+        "ko_name": "대모산도시자연공원",
+        "name": "Daemosan Urban Nature Park",
+        "info": "A low 293 m mountain once called Guksubong. It was known as Halmisan ('old woman mountain') for its shape, and was renamed Daemosan by royal order after King Taejong's tomb, Heolleung, was built here. Other legends say it looks like a seated nun. The mountain has Bulguksa Temple, springs with good water, and a nature study area with rare trees at its entrance, popular for school field trips and walks."
+    },
+    {
+        "id": 41,
+        "ko_name": "탑골근린공원",
+        "name": "Tapgol Park",
+        "info": "Tapgol Park (Historic Site No. 354) is Seoul's first modern park. Built on the site of Wongaksa Temple from 1467, it was laid out as a park in 1897 by the British adviser John McLeavy Brown and opened in 1920. It is where the March 1st Movement began in 1919, with the first public reading of the Declaration of Independence. Renamed from Pagoda Park in 1992, it contains the Palgakjeong pavilion, the ten-story stone pagoda of Wongaksa (National Treasure No. 2), the Wongaksa stele (National Treasure No. 3), a March 1st Movement monument and murals, and statues and memorials of Son Byeong-hui and Han Yong-un. A 2001–2002 renovation restored the well and rearranged the monuments to give the site a solemn atmosphere."
+    },
+    {
+        "id": 42,
+        "ko_name": "갈산근린공원",
+        "name": "Galsan Park",
+        "info": "Along Anyangcheon Stream, at the border with Guro-gu, lies a ridge whose eastern side was cut into a long cliff by the stream, giving it a blade-like peak. It was called Kalsan ('knife mountain'). Facing Yongwangsan across the stream, the two were said to guard Yangcheon like gatekeepers. Because the name felt unpleasant to some, it was changed to Galsan. Close to a train depot and the Mok-dong apartments, it is a popular walking park for local residents."
+    },
+    {
+        "id": 43,
+        "ko_name": "천마근린공원",
+        "name": "Cheonma Park",
+        "info": "Legend says that during the Qing invasion of 1636, General Im Gyeong-eop put on his armor at Gaerong-ri and his helmet at Tugubong, then rode into battle on a dragon horse from Masan (Cheonmasan). Cheonmasan lies between Macheon-dong in Songpa-gu and Hanam, with 150 steps and safety railings on the trail. The summit offers wide views over Songpa-gu, and there is a children's safety education center in memory of the children who died in the Sealand fire."
+    },
+    {
+        "id": 44,
+        "ko_name": "도곡근린공원",
+        "name": "Dogok Park",
+        "info": "Dogok Park is a hillside park surrounded by Nonhyeon-ro, Dogok-ro, Eonju-ro and Nambusunhwan-ro, with walking paths on every side that make it easy to reach. Along the paths are badminton courts, a cultural exhibition space, a multipurpose field, rest areas and fitness facilities. Apartment complexes lie to the south, and schools and hospitals to the north."
+    },
+    {
+        "id": 45,
+        "ko_name": "도산근린공원",
+        "name": "Dosan Park",
+        "info": "Dosan Park opened on November 10, 1973, when the grave of independence activist Ahn Chang-ho (Dosan) was moved here from Mangu-ri Cemetery and buried together with his wife, Lee Hye-ryeon. The park has his statue, a monument with his sayings and an epitaph. A memorial ceremony is held here every March 10."
+    },
+    {
+        "id": 46,
+        "ko_name": "청량공원",
+        "name": "Cheongnyang Park",
+        "info": "Located in Seongbuk-gu and Dongdaemun-gu, most of Cheongnyang Park is a protected heritage zone because it contains the royal tombs Hongneung and Uireung. Left largely untouched, its nature is beautiful, and the summit offers views of Bukhansan, Suraksan and Odong Park. There is a senior fitness area with exercise and dementia-prevention equipment, and the Seongbuk Information Library is next to the park. A trail now connects Uireung, Dolmoe Children's Park and the library."
+    },
+    {
+        "id": 47,
+        "ko_name": "초안산근린공원",
+        "name": "Choansan Park",
+        "info": "Choansan centers on a 114.1 m peak, spanning Chang-dong in Dobong-gu and Wolgye-dong in Nowon-gu. Designated a park in 1971, it was renamed from Wolgye Park in 1997. The eastern foot of the hill has the tomb and memorial stone of Yi Myeong, an honest Joseon official, and a preserved traditional house of the Yean Yi clan. Between its two peaks lie about 100 tombs of Joseon dynasty court eunuchs. Today it has badminton courts, sports facilities and a spring."
+    },
+    {
+        "id": 48,
+        "ko_name": "동명근린공원",
+        "name": "Dongmyeong Park",
+        "info": "With Godeoksan and the Han River to the north and hills to the southeast, Dongmyeong Park offers cleaner air than much of Seoul. It has soccer, jokgu, badminton and basketball courts. The soccer field is temporarily closed while a public parking lot is built, and is scheduled to reopen in June 2026."
+    },
+    {
+        "id": 49,
+        "ko_name": "마로니에공원",
+        "name": "Marronnier Park",
+        "info": "Marronnier Park (5,802 ㎡) is on the former site of Seoul National University's liberal arts and law colleges next to Daehak-ro. With the Arts Council hall and street artworks nearby, it has a lively, romantic arts atmosphere. Its outdoor stage hosts concerts, dance and theater, and it is a popular meeting place for young people. It was famous as a street-cheering spot during the 2002 World Cup. The large old horse chestnut (marronnier) trees are the park's symbol."
+    },
+    {
+        "id": 50,
+        "ko_name": "자매근린공원",
+        "name": "Sister City Park (Ankara Park)",
+        "info": "Also called Ankara Park, it was built to celebrate the sister-city relationship between Seoul and Ankara, Turkey, signed on August 23, 1971. Featuring Turkish-style scenery, it opened on May 1, 1977. In October 1973, Ankara had already opened a 10,000 ㎡ Korean Park."
+    },
+    {
+        "id": 51,
+        "ko_name": "장지근린공원",
+        "name": "Jangji Park",
+        "info": "Formerly an undeveloped park site used by the military, parts of it were developed in 2003 into the Gaemi, Tugubong and sports hill areas. Its forest-bathing trails, exercise equipment, badminton and gateball courts and rest areas make it popular with residents."
+    },
+    {
+        "id": 52,
+        "ko_name": "명일근린공원",
+        "name": "Myeongil Park",
+        "info": "Located north of Iljasan, Myeongil Park is one of the larger parks in Seoul. Its low, wooded hills make it a favorite walking course. The area around Sangil-dong, also called Sangil Hill, has a wildflower garden, an ecological pond, a playground, a wall fountain and a fountain."
+    },
+    {
+        "id": 53,
+        "ko_name": "방화근린공원",
+        "name": "Banghwa Park",
+        "info": "Named after Banghwa-dong, 'the village beside Gaehwasan where flowers bloom all year', the park was designated in 1990 and built with the Banghwa housing development. It has a multipurpose field, sports facilities, a circular plaza, a pond with fountains and a water mill, and shaded rest areas along its cherry-tree-lined paths. Next to the forested Gaehwasan and Kkwonggogae Park, it is great for family picnics. In winter the plaza becomes a sledding rink, and the trail up Gaehwasan leads to Yaksa Temple and views of the Han River and the Gimpo plains."
+    },
+    {
+        "id": 54,
+        "ko_name": "아시아근린공원",
+        "name": "Asia Park",
+        "info": "Asia Park was built for the 1986 Asian Games along with the athletes' and reporters' village apartments, next to the Seoul Sports Complex. Its wide green space, full of pine, jujube and other trees and flowers, has the 'Nature and Light' sculpture, an outdoor stage, a poetry and painting plaza, the Songpa Arts Center and the Burido memorial. The arts center hosts cultural events and classes for local residents."
+    },
+    {
+        "id": 55,
+        "ko_name": "배봉산근린공원",
+        "name": "Baebongsan Park",
+        "info": "The only hillside park in Dongdaemun-gu and the district's signature park, it was built in 1992 on a former military site with exposed rock cliffs 15–20 m high. A hospital wall that had spoiled the view for over 50 years was removed and replaced with a wildflower garden, an ecological pond and an acupressure path. It also has a playground, an outdoor stage, sports facilities and 4 km of trails, and a footbridge links it to the Jungnangcheon Stream path. A district walking festival is held every May, along with art contests, music events and exercise classes."
+    },
+    {
+        "id": 56,
+        "ko_name": "안산도시자연공원",
+        "name": "Ansan Urban Nature Park",
+        "info": "Ansan (295.9 m) rises west of Inwangsan, forming the Muakjae Pass. When the Joseon dynasty moved its capital to Hanyang, Muak was considered as the guardian mountain for the royal palace. The southwest slopes have birch, wild cherry, ash and pine trees planted since 1990, the rocky northeast has small pines, the summit has oak and alder, and the southeast has large acacia groves."
+    },
+    {
+        "id": 57,
+        "ko_name": "염창근린공원",
+        "name": "Yeomchang Park",
+        "info": "A retreat for residents of Yeomchang-dong, Gangseo-gu, with excellent views of the Han River. The hill was once called Jeungmisan, 'grain rescue mountain', because grain boats heading to Yongsan often ran aground here and people gathered to salvage the rice. There was also a salt warehouse ('yeomchang') at its foot for salt bound for the capital, which gave Yeomchangsan its current name."
+    },
+    {
+        "id": 58,
+        "ko_name": "백련근린공원",
+        "name": "Baengnyeon Park",
+        "info": "The ridge from the summit of Baengnyeonsan (215.5 m) divides Seodaemun-gu and Eunpyeong-gu. The mountain is named after Baengnyeonsa ('white lotus temple'), one of the four guardian temples around the old capital. Legend says the temple was renamed when a white lotus suddenly bloomed in its pond one summer. The trail to the summit has plenty of fitness equipment and is popular with residents."
+    },
+    {
+        "id": 59,
+        "ko_name": "오금근린공원",
+        "name": "Ogeum Park",
+        "info": "Ogeum Park is next to Ogeum Station on Line 5, across from the Songpa Post Office. Built in an eco-friendly way on a low hill, it is full of trees, flowers and lawns. A nature study area has about 30 kinds of wildflowers and 20 kinds of native shrubs. With five plazas, a playground, nine walking courses, a sports field, tennis courts, a swimming pool, badminton and gateball courts, a gym and an inline hockey rink, it is popular with residents and students."
+    },
+    {
+        "id": 60,
+        "ko_name": "오동근린공원",
+        "name": "Odong Park",
+        "info": "Odong Park is a large park spanning Gangbuk-gu (Beon-dong, Mia-dong and five other neighborhoods) and Wolgok-dong in Seongbuk-gu. Its well-established woods make it a place for nearby residents to relax and exercise."
+    },
+    {
+        "id": 61,
+        "ko_name": "봉산도시자연공원",
+        "name": "Bongsan Urban Nature Park",
+        "info": "Spanning Eunpyeong-gu in Seoul and Goyang in Gyeonggi-do, the park connects to Maebongsan and World Cup Park to the south and Baengnyeonsan and Bukhansan to the east. Its highest peak is 210 m, with gentle slopes and easy trails along the ridge. It has Suguksa Temple (founded in 1459), four springs and about 600 exercise and rest facilities. As its name suggests, Bongsan was an important relay point for signal fires, and a beacon tower is planned. Seooreung, the Joseon royal tombs, is nearby."
+    },
+    {
+        "id": 62,
+        "ko_name": "온수도시자연공원",
+        "name": "Onsu Urban Nature Park",
+        "info": "In southwest Seoul, the park spans Yangcheon-gu and Guro-gu and borders Bucheon in Gyeonggi-do. Surrounded by major roads, it is very easy to reach. Designated in 1971, it is a well-preserved natural park with rich vegetation, visited by about 180,000 people a year. Springs, badminton courts, fitness areas, benches and exercise equipment are found along the trails."
+    },
+    {
+        "id": 63,
+        "ko_name": "봉은공원",
+        "name": "Bongeun Park",
+        "info": "A historic park around Bongeunsa Temple, which offers many Buddhist cultural programs. Its cultural heritage includes a first-edition printing of the Avatamsaka Sutra, the 'Panjeon' signboard written by Chusa Kim Jeong-hui late in his life, and the Seonbuldang hall."
+    },
+    {
+        "id": 64,
+        "ko_name": "올림픽공원",
         "name": "Olympic Park",
-        "info": "Sculptures, lakes and sports venues."
+        "info": "Built to commemorate the 1988 Seoul Olympics, the park has two main areas: a sports zone with six venues, and Mongchontoseong, an early Baekje earthen fortress. The gymnastics arena is now KSPO DOME, the fencing arena is the Ticketlink Live Arena and the weightlifting arena is the Woori Financial Art Hall, so the park hosts both sports and cultural events. Mongchontoseong has pit dwelling sites and urn burials, and the Hanseong Baekje Museum displays artifacts found there. The park also has a sculpture garden with works by 191 artists from 98 countries, as well as 88 Madang and picnic areas."
+    },
+    {
+        "id": 65,
+        "ko_name": "와룡근린공원",
+        "name": "Waryong Park",
+        "info": "Waryong Park borders Samcheong Park, Changgyeong Park and Bugaksan Urban Nature Park. The area is called Waryong-dong ('lying dragon') because its shape resembles a long, lying dragon, and the name, given in 1914, also reflects the auspicious area around Donhwamun Gate of Changdeokgung Palace. The shallow soil made it hard for trees to grow, but residents have planted and cared for trees themselves, turning it into a green park with seasonal flowers."
+    },
+    {
+        "id": 66,
+        "ko_name": "봉화산근린공원",
+        "name": "Bonghwasan Park",
+        "info": "Bonghwasan (160.1 m) is a standalone hill bordering Muk-dong, Sinnae-dong and Sangbong-dong in Jungnang-gu. Apart from the Achasan ridge to the east, it offers clear views north to Buramsan, Dobongsan and Yangju, and south to Namsan and beyond the Han River. Also called Bongujae, it became part of Seoul in 1963. As its name suggests, it was a signal-fire station, and the beacon tower was restored on November 7, 1994."
+    },
+    {
+        "id": 67,
+        "ko_name": "북악산도시자연공원",
+        "name": "Bugaksan Urban Nature Park",
+        "info": "Public access was completely banned after the January 21 Incident in 1968. Part of the area around Sukjeongmun Gate opened in April 2006, and the whole mountain opened to the public on April 5, 2007. Visitors can enter every day except Monday, from 9 a.m. to 3 p.m. (April–October) or 10 a.m. to 3 p.m. (November–March). Bring ID and fill out an entry form on site. Admission is free."
+    },
+    {
+        "id": 68,
+        "ko_name": "북한산국립공원",
+        "name": "Bukhansan National Park",
+        "info": "A rare natural park inside a major city, Bukhansan National Park was designated Korea's 15th national park in 1983. Covering about 77 ㎢, it is divided at Uiryeong Pass into the Dobongsan area to the north and the Bukhansan area to the south. Centuries of erosion and weathering of granite have created sheer rocky peaks and beautiful valleys. With Bukhansanseong Fortress and its 2,000 years of history, many historic sites and about 100 temples and hermitages, it is also a place to learn about history and culture."
+    },
+    {
+        "id": 69,
+        "ko_name": "외국인묘지공원",
+        "name": "Foreigners' Cemetery Park",
+        "info": "Paths between the graves have about 20 benches, making it a quiet place for walks and reflection. The gravestones tell the stories of foreigners who contributed to Korea's development. Over more than a century, large trees have grown here, so it feels more like a beautiful park abroad than a cemetery, and film crews sometimes visit for its exotic scenery. About 36,000 people (30,000 Koreans and 6,000 foreigners) visit each year. A memorial hall displays belongings of foreign martyrs, and the foreigners' church holds Sunday services."
+    },
+    {
+        "id": 70,
+        "ko_name": "불광근린공원",
+        "name": "Bulgwang Park",
+        "info": "With Bukhansan to the north and a green corridor to the west linking Bongsan, World Cup Park and the Han River, Bulgwang Park is a neighborhood park surrounded by main roads and dense housing. Residents use it for walks and leisure, and students for nature study. A 380-seat district library sits at the foot of the hill, and 72 exercise and rest facilities line the main trails."
+    },
+    {
+        "id": 71,
+        "ko_name": "불암산도시자연공원",
+        "name": "Buramsan Urban Nature Park",
+        "info": "Buramsan forms the border between Seoul and Namyangju in Gyeonggi-do, and neighbors Suraksan across Deongneung Pass. Being sandstone, it is not thickly wooded, but its ridges are lined with striking rocks and its spring azaleas look like a flower garden. Like Bukhansan, it is a popular rock-climbing training spot, and on holidays climbers come with their gear. The summit has views of Bukhansan, Dobongsan, Bibong and Bohyeonbong."
+    },
+    {
+        "id": 72,
+        "ko_name": "용마폭포공원",
+        "name": "Yongma Falls Park",
+        "info": "This park spans Guri in Gyeonggi-do, Mangu-dong in Jungnang-gu, and Junggok-dong and Gwangjang-dong in Gwangjin-gu. The mountain is Achasan, and the park is named after Yongmabong, its highest peak (348 m). Yongma Land amusement park is on the Jungnang-gu side and Walkerhill on the Gwangjin-gu side. From the top you can see all of Seoul and the Han River. The trail runs along the ridge from Mangu-ri through Achasan Fortress to near the back gate of Children's Grand Park."
+    },
+    {
+        "id": 73,
+        "ko_name": "사육신공원",
+        "name": "Sayuksin Park",
+        "info": "This park holds the graves of seven loyal officials of King Danjong, including Seong Sam-mun, Park Paeng-nyeon and Ha Wi-ji, who risked their positions and lives plotting to restore him to the throne and were executed after being betrayed. The shrine Uijeolsa honors them, and a memorial ceremony is held every October 9. The park opened on May 19, 1978, and the tombs are Seoul Tangible Cultural Heritage No. 8."
+    },
+    {
+        "id": 74,
+        "ko_name": "용왕산근린공원",
+        "name": "Yongwangsan Park",
+        "info": "Old maps record this hill as Eomjisan, meaning 'first', as it was the first hill at the entrance to the Cheonhoji plain, and the village behind it is still called Eomjimi. Legend says a man named Park tried to be reborn as a king after death but failed, after which the hill was given names containing 'wang' (king), such as Yongwangsan. Since it appears as Eomjisan on a 600-year-old map, the legend likely dates from the Joseon era. Today it has sports facilities, a spring and the Mok-dong reservoir, and is a popular walking route."
+    },
+    {
+        "id": 75,
+        "ko_name": "사직근린공원",
+        "name": "Sajik Park",
+        "info": "This is the site of Sajikdan, the altar built by King Taejo when he made Hanyang the capital and built the palace and Jongmyo Shrine. The area around the altar became a park in 1921. Built in 1394 following Goryeo customs, the altar had a shrine to the god of the earth in the east and the god of grain in the west, with rites held three times a year. Hwanghakjeong, the last archery range of the late Joseon period, is also here."
+    },
+    {
+        "id": 76,
+        "ko_name": "우장산근린공원",
+        "name": "Ujangsan Park",
+        "info": "Located in central Gangseo-gu, Ujangsan Park combines forest, arts spaces and sports facilities. The name comes from rain rituals held by the Yangcheon magistrate during droughts: rain always fell on the third ritual, so people brought raincoats ('ujang') with them. The park has two peaks, once called Wondangsan and Geomdusan, both now called Ujangsan. From July to December, nature classes with forest guides are held on the second Saturday of each month from 10 a.m. to noon."
+    },
+    {
+        "id": 77,
+        "ko_name": "삼일근린공원",
+        "name": "Samil Park",
+        "info": "Choi Eun-hui, Korea's first female journalist, wrote in the Dong-A Ilbo on April 15, 1967, calling for an independence park. She wrote that the young women who had faced Japanese guns and swords in the March 1st Movement were now elderly, and wanted to keep the memory of that day's resistance alive, and she also petitioned President Park Chung-hee. The government designated the park on May 15, 1967, and it was built in 1989–1990."
+    },
+    {
+        "id": 78,
+        "ko_name": "삼청근린공원",
+        "name": "Samcheong Park",
+        "info": "Designated on March 12, 1940, Samcheong Park was the first of 140 city-planned parks announced at that time. Samcheong-dong is said to be named after a Taoist shrine, Samcheongjeon, or after its clear ('cheong') mountains, water and people. Its quiet trails and scenery attract many visitors. It has a poetry monument of Goryeo loyalist Jeong Mong-ju and his mother, and a famous mineral spring up the valley. Its old cherry trees draw crowds every April, and it has badminton and tennis courts, a playground, an open area and a snack shop."
+    },
+    {
+        "id": 79,
+        "ko_name": "인왕산도시자연공원",
+        "name": "Inwangsan Urban Nature Park",
+        "info": "Inwangsan (338.2 m) is notable for its exposed granite. In Seoul's feng shui it is the 'white tiger' on the right of Gyeongbokgung Palace's guardian mountain, while Namsan has gentle ridges and Naksan to the east is low. Its main peak is broad and round, with a bold, rugged character. The name refers to Inwang, the guardian deities of Buddhism, showing the mountain's close ties to Buddhism. It is full of oddly shaped rocks, such as Seonbawi, and has eight main hiking routes."
+    },
+    {
+        "id": 80,
+        "ko_name": "상도근린공원",
+        "name": "Sangdo Park",
+        "info": "The main peak of Sangdo Park, Guksabong ('thinking of the nation'), is named after Grand Prince Yangnyeong. He gave up his place as crown prince to his younger brother, King Sejong, and left the palace, but he is said to have climbed this hill and looked toward Gyeongbokgung, worrying about the nation and his brother."
+    },
+    {
+        "id": 81,
+        "ko_name": "일자산근린공원",
+        "name": "Iljasan Park",
+        "info": "Iljasan is a low hill, higher in the east and lower in the west, on the border of Dunchon-dong in Gangdong-gu and Choi-dong in Hanam. Its flat summit looks like the character 一 ('il'), giving it its name. At the top is a sunrise plaza marking Gangdong-gu as the first place in Seoul to see the sunrise, and an herb and astronomy park was built on the Gildong reservoir in 2006. A lawn, X-Games area, basketball and indoor badminton courts and a waterfall were added in 2008, and a nature playground with wooden play structures opened in June 2024. Gildong Ecological Park is also on Iljasan."
+    },
+    {
+        "id": 82,
+        "ko_name": "쌍문근린공원",
+        "name": "Ssangmun Park",
+        "info": "Ssangmun Park lies where the ridges of Bukhansan and Dobongsan meet, with a main ridge running east to west across rolling hills. Most of it is steep, with gentler ground near Ssangmun-ro to the south. It has two springs, Sesimcheon and Cheongsimcheon, and groves of acacia, pitch pine, chestnut and oak trees."
+    },
+    {
+        "id": 83,
+        "ko_name": "수락산도시자연공원",
+        "name": "Suraksan Urban Nature Park",
+        "info": "Suraksan ('falling water mountain') is said to be named after the water tumbling over rock walls in the valley around Naewonam Hermitage, or after its clear waterfalls, Geumryu, Eunryu and Okryu. At its foot are the tomb of Deokheung Daewongun (father of King Seonjo), Heungguksa Temple and Naewonam, temples that flourished with royal support. The park has three areas: Surak Valley, Nowongol and Dongmakgol, where Seoul's first urban natural recreation forest is being created."
+    },
+    {
+        "id": 84,
+        "ko_name": "송파나루근린공원(석촌호수)",
+        "name": "Songpa Naru Park (Seokchon Lake)",
+        "info": "The Jamsil area north of today's Seokchon Lake was once part of the Han River, with a ferry landing ('naru'). Over time, sediment formed islands and side channels, the Songpa and Sincheon rivers. When the Han River was redeveloped in 1969, the channels were filled in except for part that was left as a lake, and it was turned into a park in the early 1980s. Songpa-daero divides it into matching East and West Lakes, with jogging and walking paths all around. The West Lake has Seoul Nori Madang and Lotte World's Magic Island."
+    },
+    {
+        "id": 85,
+        "ko_name": "선유도근린공원",
+        "name": "Seonyudo Park",
+        "info": "Located in the middle of Yanghwa Bridge, Seonyudo Park is Korea's first ecological park made by recycling an old water treatment plant, a true 'park of water'. Across its 110,000 ㎡, old structures blend with a water purification garden, an aquatic plant garden, a water playground and woods. Exhibits such as the Seonyudo Story Hall and the Garden of Time make it a place for ecological education and enjoying nature."
+    },
+    {
+        "id": 86,
+        "ko_name": "손기정체육공원",
+        "name": "Sohn Kee-chung Sports Park",
+        "info": "This sports park commemorates Sohn Kee-chung's gold medal in the marathon at the 1936 Berlin Olympics, built on the site of his school, Yangjeong Middle and High School, after it moved. Opened in September 1987, it was reborn in 2020 as a running-focused culture and sports space, with the old soccer field turned into a track for walking and running. It has a running track, a multipurpose field, a children's library, a playground, a gateball court, a running center and the Sohn Kee-chung Memorial Hall."
+    },
+    {
+        "id": 87,
+        "ko_name": "성북근린공원",
+        "name": "Seongbuk Park",
+        "info": "Spanning Donam-dong and Seongbuk-dong, the park is near Bugaksan-gil, the Seongbuk District Hall, the Seongbuk Women's Hall and large apartment complexes. The summit offers views over all of central Seoul to the south, and Jeongneung and Dobongsan to the northeast. Along the Bukak Skyway, a swimming pool and the 'Bear House' restaurant are surrounded by juniper and pine trees, creating a cozy rest area."
+    },
+    {
+        "id": 88,
+        "ko_name": "봉제산공원",
+        "name": "Bongjesan Park",
+        "info": "Seen from above, the mountain looks like a crane sitting on its eggs, giving it the name Bongjesan, and its main peak is called Maebong. It has also been called Neungdongsan (on a 1760s map), Maebongsan, Sudangsan (after a village shrine where people prayed for health and long life) and, since 1967, Hwagoksan. The park was first called Baekseok ('white stone') after the white rocks found nearby, but was renamed after the mountain in 2004 because the old name was unfamiliar. It has Beopseongsa and Yongmunsa temples, badminton courts, a spring, thick forest and good walking trails."
+    },
+    {
+        "id": 89,
+        "ko_name": "서울창포원",
+        "name": "Seoul Iris Garden",
+        "info": "Between Dobongsan and Suraksan at the northern edge of Seoul, the Seoul Iris Garden is a specialty botanical garden full of irises, one of the world's four great flowers. Its 52,000 ㎡ is divided into 12 themed areas, including an iris garden, a medicinal herb garden and a wetland. The iris garden has 300,000 plants of about 130 iris varieties. The medicinal garden shows most of Korea's medicinal plants in one place, the wetland has observation decks for aquatic plants and wildlife, and the flower garden blooms with lilies, tulips and other flowers through the seasons."
+    },
+    {
+        "id": 90,
+        "ko_name": "북서울꿈의숲",
+        "name": "Dream Forest",
+        "info": "Surrounded by six districts, including Gangbuk and Dobong, Dream Forest (Buk Seoul Kkumui Soop) is a huge green park of about 660,000 ㎡ on the former site of Dreamland. It is Seoul's fourth-largest park, after World Cup Park, Olympic Park and Seoul Forest. Surrounded by the wooded Byeogosan and Opaesan, it has cherry blossom paths, maple forests, the large Wolyeongji Pond and Wolgwang Falls, a 49.7 m observatory with views of Bukhansan, Dobongsan and Suraksan, and the Dream Forest Arts Center, which hosts performances and exhibitions all year, along with restaurants."
+    },
+    {
+        "id": 91,
+        "ko_name": "서서울호수공원",
+        "name": "Seoseoul Lake Park",
+        "info": "Opened in October 2009, Seoseoul Lake Park in Sinwol-dong, Yangcheon-gu, is an eco-friendly park with a 'water and regeneration' theme, built on the former Sinwol Water Treatment Plant. First opened as the Gimpo Water Treatment Plant in 1959, it was turned into a public park after 50 years. After several other development plans were considered, Seoul decided around 2006 to make it a signature theme park for southwest Seoul. Together with Neunggolsan on the Bucheon border, whose forest and trails were restored, it rivals Yeouido Park and Maeheon Citizens' Forest in size and is the largest theme park in southwest Seoul."
+    },
+    {
+        "id": 92,
+        "ko_name": "중랑캠핑숲",
+        "name": "Jungnang Camping Forest",
+        "info": "Land in the greenbelt that had been damaged by vinyl greenhouses was restored as a hands-on park for school outings and family picnics. With minimal artificial structures, it is an ecological learning park themed around healthy forests, offering recreation, youth culture and a relaxing natural retreat for people of all ages."
+    },
+    {
+        "id": 93,
+        "ko_name": "솔밭근린공원",
+        "name": "Solbat Park",
+        "info": "Opened in January 2004, Solbat ('pine grove') Park covers 34,955 ㎡ and is a popular city retreat and walking spot with landscaping, cultural and sports facilities. Its native pine trees were preserved as much as possible, and it has rest areas, an outdoor stage and cultural facilities, making it an ecological culture park. It has become a favorite new spot for city dwellers tired of daily life."
+    },
+    {
+        "id": 94,
+        "ko_name": "금천체육공원(관악산)",
+        "name": "Geumcheon Sports Park (Gwanaksan)",
+        "info": "Geumcheon Sports Park is well equipped for exercise, with a multipurpose field, basketball and badminton courts, a barefoot acupressure path, a red clay path and outdoor exercise equipment. A new observatory built in 2024 is a photo spot with a 'GC' sculpture symbolizing Geumcheon and pine trees, offering views of both the city and nature."
+    },
+    {
+        "id": 95,
+        "ko_name": "금천폭포근린공원",
+        "name": "Geumcheon Falls Park",
+        "info": "Located in southwest Seoul at a gateway from Gyeonggi-do into the city, the park uses the natural slope of Bakmigogae-gil for an artificial waterfall, with a cultural center and park facilities above and a pond below. The waterfall refreshes passing drivers and pedestrians and is a landmark marking the entrance to Seoul, while the cultural center and rest areas serve as a neighborhood park for local residents."
+    },
+    {
+        "id": 96,
+        "ko_name": "만수천공원(관악산)",
+        "name": "Mansucheon Park (Gwanaksan)",
+        "info": "A city park popular with Geumcheon-gu residents for relaxing and exercising. It has an ecological pond (wetland) used for nature programs such as 'Let's Play in the Forest', a mineral spring, two badminton courts, fitness equipment, and a multipurpose plaza for aerobics and other exercise classes. Wild cherry, maple, astilbe and hosta are among its many trees and wildflowers."
+    },
+    {
+        "id": 97,
+        "ko_name": "발바닥공원",
+        "name": "Balbadak Park",
+        "info": "Balbadak ('sole of the foot') Park is a 15,520 ㎡ ecological park along Banghakcheon Stream in Dobong-gu. About 130 illegal shacks built from the mid-1960s were cleared, and after four years of work the park opened in May 2002, turning a smelly, garbage-filled area into a beloved resting place. It is named after the sole of the foot, which is usually overlooked but increasingly valued, just as this neglected area became a green park. It is now one of Dobong-gu's top 10 attractions, alongside the tomb of Prince Yeonsan, Dobongsan and the Onggi Folk Museum."
+    },
+    {
+        "id": 98,
+        "ko_name": "월천근린공원",
+        "name": "Wolcheon Park",
+        "info": "Located between Chang-dong Jugong Apartment Complexes 18 and 19, this neighborhood park was built on land donated when the Chang-dong area was developed into apartment complexes in the 1980s."
+    },
+    {
+        "id": 99,
+        "ko_name": "용두근린공원",
+        "name": "Yongdu Park",
+        "info": "Under a plan to build a waste treatment facility underground in Dongdaemun-gu, the space above it was turned into an eco-friendly park that fits its surroundings, giving local residents a place for rest, culture, exercise and other outdoor activities."
+    },
+    {
+        "id": 100,
+        "ko_name": "상암근린공원",
+        "name": "Sangam Park",
+        "info": "Sangam Park is at the center of the Sangam housing district (about 15,000 households and 43,000 residents), so it is easy to reach and busy. Completed on September 27, 2000, it has walking paths, an ecological pond, a management office and restrooms. Its plaza, Sangamsan and other facilities are close together, and its pond is used for programs observing aquatic plants and animals. The office has stroller rental and a nursing room, and with CCTV and emergency bells it was designated a 'women-friendly park' in 2010."
+    },
+    {
+        "id": 101,
+        "ko_name": "와우근린공원",
+        "name": "Wau Park",
+        "info": "Wausan, one of the Eight Scenic Views of Mapo (famous for the faint sound of herdsmen's flutes), is shaped like a lying cow ('wau'). Feng shui legend says a great cow left its saddle at Muak and its bridle in Bugahyeon-dong, then lay down facing the river, with its horns where Seogang Elementary School is now. A sports park on top of the Wau reservoir is great for family exercise, and a forest trail behind it passes a spring to a nature study area."
+    },
+    {
+        "id": 102,
+        "ko_name": "금호근린공원",
+        "name": "Geumho Park",
+        "info": "This park uses the slope of the land: a gym sits on the lower level, and its rooftop connects to the upper park, making the most of limited space. The two-story multipurpose gym (660.33 ㎡) has restrooms, changing rooms and showers. The upper park has a central plaza, rest areas, an exercise area and an observation deck with views of the Han River."
+    },
+    {
+        "id": 103,
+        "ko_name": "달맞이근린공원",
+        "name": "Dalmaji Park",
+        "info": "Dalmaji ('moon-greeting') Park is the hill behind Mitasa Temple and the Hyundai Apartments in Oksu-dong. It is named after the tradition of residents climbing here to greet the full moon on the first full moon of the lunar year. A rocky hill rising beside the Han River, it is known as a filming location for the movie 'ing' and for its superb night views from Ttukseom to Hannam Bridge."
+    },
+    {
+        "id": 104,
+        "ko_name": "문정근린공원",
+        "name": "Munjeong Park",
+        "info": "A railway site left undeveloped after the Bugok–Donong rail plan was canceled in 1993 was gradually turned into a park from 2004 to 2009. It now forms a green corridor in central Songpa-gu and a healthy resting place for residents."
+    },
+    {
+        "id": 105,
+        "ko_name": "문화예술공원",
+        "name": "Culture and Arts Park",
+        "info": "Built in Section 3 of Maeheon Citizens' Forest between March 1993 and October 1994, this park is a valuable green space used by about 140,000 people a year. Its central lawn (3,500 ㎡) is popular for picnics and relaxing, and the path toward Yangjaecheon Stream is good for running and other outdoor sports."
+    },
+    {
+        "id": 106,
+        "ko_name": "세종로공원",
+        "name": "Sejong-ro Park",
+        "info": "A green space on Sejong-ro, Korea's central avenue (Gyeongbokgung – Gwanghwamun – Sejong Center – Cheonggyecheon – Seoul Plaza). Once old and closed off, it was linked with Gwanghwamun Square and reopened as an open park and a new space for the public to gather."
+    },
+    {
+        "id": 107,
+        "ko_name": "샘말공원(관악산근린공원 샘말지구)",
+        "name": "Saemmal Park (Gwanaksan)",
+        "info": "At the edge of Gwanaksan in Daehak-dong, Gwanak-gu (known for its exam-prep district), private land neglected with illegal farming and trash was bought and turned into a park in 2009 under the neighborhood hill park project. It is named Saemmal ('spring village') because the area has long had plentiful water and a spring."
+    },
+    {
+        "id": 108,
+        "ko_name": "초안산생태공원",
+        "name": "Choansan Ecological Park",
+        "info": "A golf driving range was originally planned here, and the forest had already been cleared for construction. After more than ten years of persistent efforts by local residents, the plan was changed to an ecological park. Unlike other parks, facilities are kept to a minimum, green space is maximized, and the original bedrock has been left exposed as part of the park."
+    },
+    {
+        "id": 109,
+        "ko_name": "푸른수목원",
+        "name": "Pureun Arboretum",
+        "info": "At the southwest edge of Seoul in Guro-gu, Pureun Arboretum is Seoul's first city-run arboretum and an 'Eco-Island' for education and eco-friendly management. Its 103,000 ㎡ around Hangdong Reservoir has about 2,100 plant species in 25 themed gardens. A small library and book cafe and a forest education center run gardening and ecology programs."
+    },
+    {
+        "id": 110,
+        "ko_name": "서오능도시자연공원",
+        "name": "Seooreung Urban Nature Park",
+        "info": "Also called Aengbongsan ('oriole peak mountain') for its many orioles, this long north–south mountain runs from Tongil-ro in Gupabal to Seooreung-ro, covering Jingwan-dong and Galhyeon-dong. At 1,082,847 ㎡ it is the second-largest mountain in Eunpyeong-gu, and at 235 m the highest. Its main ridge borders Goyang, and the royal tombs of Seooreung lie at its southwestern foot. From April to November, guided 'Forest Trip' programs run on set weekends. Its hornbeam groves are the most famous in central Korea after Gwangneung Forest, and it is home to 107 tree species and 170 exercise and rest facilities."
+    },
+    {
+        "id": 111,
+        "ko_name": "청계산도시자연공원",
+        "name": "Cheonggyesan Urban Nature Park",
+        "info": "Cheonggyesan ('clear stream mountain') is probably named for its clear streams. In feng shui it was also called Cheongnyongsan ('blue dragon mountain'), facing Gwanaksan as the 'white tiger'. Its northeastern foot has Bronze Age dolmens, and after the fall of Goryeo, loyal Goryeo scholars retreated here. The main peak, Manggyeongdae, is where Goryeo loyalist Jo Yun looked toward the old capital, and Chusa Kim Jeong-hui lived here after his exile. The mountain spans Seoul, Seongnam, Gwacheon and Uiwang, covering about 3.7 ㎢. Its peaks, Guksabong (540 m), Manggyeongdae (600 m), Maebong (583 m) and Oknyeobong (375 m), form a T-shaped ridge with valleys running east, west and south."
+    },
+    {
+        "id": 112,
+        "ko_name": "개화근린공원",
+        "name": "Gaehwa Park",
+        "info": "Gaehwasan was originally called Juryongsan after a Silla-era hermit named Juryong, who climbed the mountain every year on the 9th day of the 9th month to drink with his young disciples. After he died, a strange flower bloomed where he had lived, so people called it Gaehwasan ('flower-blooming mountain'). The forested park overlooks the Han River and has two temples, Yaksasa and Mitasa. Yaksasa's stone Buddha and three-story pagoda are Seoul cultural heritage. There is also a memorial to Korean War soldiers and three springs."
+    },
+    {
+        "id": 113,
+        "ko_name": "아차산공원",
+        "name": "Achasan Park",
+        "info": "Built under Seoul's five-year plan to expand parks and green space, Achasan Park gives residents and students a chance to experience nature and learn about ecosystems. It also promotes urban biodiversity and offers a healthy green retreat, improving the city's environment."
+    },
+    {
+        "id": 114,
+        "ko_name": "인능산도시자연공원",
+        "name": "Inneungsan Urban Nature Park",
+        "info": "Inneungsan is named after Illeung, the tomb of King Sunjo to the north, as the mountain is its guardian peak. Stretching east to west across Seocho-gu in Seoul and Seongnam in Gyeonggi-do, it rises 327 m and is covered in dense natural forest, making it a quiet place for hiking."
+    },
+    {
+        "id": 115,
+        "ko_name": "구룡산도시자연공원",
+        "name": "Guryongsan Urban Nature Park",
+        "info": "Guryongsan shares a ridge with Daemosan, on the border of Seocho-gu and Gangnam-gu, and both have been managed as Daemosan Urban Nature Park since 1971. At 306 m it is neither high nor steep, making it an easy hiking course."
+    },
+    {
+        "id": 116,
+        "ko_name": "우면산도시자연공원",
+        "name": "Umyeonsan Urban Nature Park",
+        "info": "This mountain borders Seocho-dong, Bangbae-dong, Umyeon-dong and Yangjae-dong in Seocho-gu, and is named for its shape, like a dozing cow. It has also been called Gwanamsan (after a hat-shaped rock), Domasan (cutting-board shape), Sajeongsan (after an old archery pavilion) and Sujeongbong (where quartz was mined). At 293 m, on the border with Gwacheon, it has short, easy trails, great for weekend and early-morning hikes. Its valleys have clear springs and rich wildlife, and the trails link about 20 springs with Daeseongsa Temple and the Seoul Arts Center."
+    },
+    {
+        "id": 117,
+        "ko_name": "향림근린공원",
+        "name": "Hyangnim Park",
+        "info": "A neighborhood park in Eunpyeong-gu."
+    },
+    {
+        "id": 118,
+        "ko_name": "신사근린공원",
+        "name": "Sinsa Park",
+        "info": "Sinsa Park forms the green edge of northwestern Seoul, with Bongsan, Maebongsan and World Cup Park to the south and Jingwan and Galhyeon parks and Bukhansan to the east. Its main ridge runs north to south, and its highest peak is a gentle 270 m, with trails close to homes. It borders Seooreung, the Joseon royal tombs, and has oak and pine forests, including rare climax-forest hornbeam groves, and is used for Eunpyeong-gu's Aengbongsan forest trips. About 77 plant species and 29 bird species live here, and protected species such as the common kestrel (Natural Monument No. 323) and the buzzard are sometimes seen, along with salamanders and frogs."
+    },
+    {
+        "id": 119,
+        "ko_name": "광평근린공원",
+        "name": "Gwangpyeong Park",
+        "info": "This park, northeast of Daemosan, is centered on the tomb of Grand Prince Gwangpyeong (Seoul Tangible Cultural Heritage No. 48). The burial ground also contains the tomb of Grand Prince Muan, a son of King Taejo, and about 700 tombs of the clan, and is managed by the Jeonju Yi clan's Gwangpyeong branch."
+    },
+    {
+        "id": 120,
+        "ko_name": "청담근린공원",
+        "name": "Cheongdam Park",
+        "info": "Cheongdam Park is a hillside park in Cheongdam-dong, an area packed with high-rise apartments, houses and shops, making it an important natural space in the city. Inside, the sound of a small stream and birdsong make it feel like a deep forest. Up the hill are exercise areas and a poetry plaza for walking and reading poems, and the youth center in the park offers cultural programs for teenagers and visitors."
+    },
+    {
+        "id": 121,
+        "ko_name": "허브천문공원",
+        "name": "Herb Astronomy Park",
+        "info": "Part of Iljasan Park and across from Gildong Ecological Park, this park sits on top of a water reservoir. The Waterworks Headquarters and Gangdong-gu built it around two themes: astronomy, linking sky and earth, and herbs, which grow well in this sunny, breezy spot. It has an herb garden and a small observatory. Its layout draws on the traditional Korean idea of heaven, earth and people, projecting the constellations and the Milky Way onto the park, with facilities and trees arranged according to yin-yang and five-element principles."
+    },
+    {
+        "id": 122,
+        "ko_name": "GTX연신849광장(구 물빛공원)",
+        "name": "GTX Yeonsin 849 Plaza (formerly Mulbit Park)",
+        "info": "A new landmark plaza at Yeonsinnae Station, created by expanding and remodeling the old Mulbit Park for the opening of the GTX-A line. This cultural park has an outdoor stage, a media wall and seasonal gardens, offering an open place to relax. With festivals and performances all year, it is a hub for the Eunpyeong-gu community and the local shopping area."
+    },
+    {
+        "id": 123,
+        "ko_name": "숭인근린공원",
+        "name": "Sungin Park",
+        "info": "This park on Dongmangsan in Sungin-dong, Jongno-gu, is also called Dongmangsan Park. Covering 45,615 ㎡, it is a natural space for rest, walks and light exercise, with a pavilion, fitness equipment, an office and restrooms. Its peak, Dongmangbong ('looking east'), is where Queen Jeongsun built a small hermitage and looked east toward Yeongwol, longing for her husband King Danjong after he was exiled there. A memorial ceremony for Queen Jeongsun was held here in April 2008."
+    },
+    {
+        "id": 124,
+        "ko_name": "서일대뒷산공원",
+        "name": "Seoil University Hill Park",
+        "info": "Mangusan (281.7 m) spans Mangu-dong and Myeonmok-dong in Seoul and Guri in Gyeonggi-do, and has a cemetery that began in 1933. It is the only public cemetery within Seoul, with about 15,532 graves over 631,000 ㎡, and burials have been closed since 1973. It holds the graves of many notable figures, including Bang Jeong-hwan, founder of Korea's children's movement, independence activists Oh Se-chang and Han Yong-un, and the physician and linguist Ji Seok-yeong. The 5.2 km 'Path of Contemplation' in Mangu-ri Park is popular with visitors."
+    },
+    {
+        "id": 125,
+        "ko_name": "용마도시자연공원(사가정공원)",
+        "name": "Yongma Urban Nature Park (Sagajeong Park)",
+        "info": "Opened on April 13, 2005, Sagajeong Park covers about 33,200 ㎡ at the entrance to the Myeonmok spring area. It is named after the pen name of Seo Geo-jeong, an early Joseon scholar who lived near Yongmasan, and four of his best-known poems are displayed on stone monuments along the paths. It has a picnic area, a playground, fitness equipment, a natural stream, a traditional pavilion, a multipurpose plaza and rest areas. Next to it, the Jungnang Culture and Sports Center (opened 2006) has a swimming pool, a gym and a sports hall."
+    },
+    {
+        "id": 126,
+        "ko_name": "문화비축기지",
+        "name": "Oil Tank Culture Park",
+        "info": "At the foot of Maebongsan, Oil Tank Culture Park is a cultural park created by regenerating the former Mapo Oil Reserve Base, keeping its history while supporting sustainable ecological and cultural activities. Ideas for the oil tanks were gathered from citizens in 2013, and the design was based on the winning entry of a 2014 international competition, 'Time Read from the Land'. Five old tanks became a performance hall, an exhibition hall and a multipurpose pavilion, a new tank became a community center, and a former parking lot became a large open-air plaza."
+    },
+    {
+        "id": 127,
+        "ko_name": "경춘선숲길",
+        "name": "Gyeongchun Line Forest Trail",
+        "info": "The Gyeongchun Line, the first railway built with Korean capital during Japanese rule, opened on July 25, 1939, and closed on December 20, 2010, after 71 years of service. Since 2013, the abandoned tracks have been turned into a park in stages, reviving memories of the line and creating a path where you can walk slowly alongside nature."
+    },
+    {
+        "id": 128,
+        "ko_name": "율현공원",
+        "name": "Yulhyeon Park",
+        "info": "Yulhyeon Park is in the southeast of the Segok 2 district. The northern section, next to apartments, has a wide lawn, a landmark park office and a book lounge for relaxing. The southern section has a detention pond collecting rainwater from Tancheon Stream and Dolsan Park, a rose garden, a playground and multipurpose sports facilities."
+    },
+    {
+        "id": 130,
+        "ko_name": "서울식물원",
+        "name": "Seoul Botanic Park",
+        "info": "Seoul Botanic Park is Seoul's first urban botanical garden, combining a botanical garden and a city park on Magok, Seoul's last undeveloped area. It has four zones: Open Forest, Lake Garden, Wetland Garden and Theme Garden. The Theme Garden's greenhouse, the world's only concave dish-shaped greenhouse, displays native plants from 12 tropical and Mediterranean cities. Eight gardens showing Korean plants and plant culture are especially popular. The Plant Culture Center has a permanent exhibition on plant origins, a gift shop, a seed library, a project hall, a plant library, a garden advice room and a plant research institute."
+    },
+    {
+        "id": 131,
+        "ko_name": "경의선숲길",
+        "name": "Gyeongui Line Forest Park",
+        "info": "Turning an abandoned railway into a cultural walking trail, the Gyeongui Line Forest Park is a 6.3 km linear park running from Mapo-gu to Yongsan-gu. Starting with the Daeheung-dong section in March 2012, the Yeomni-dong, Saechang Pass, Yeonnam-dong, Wonhyo-ro, Sinsu-dong and Wau Bridge sections were completed by 2016. Crossing the city along the old tracks, it is one of Seoul's best-known walking trails, linking city and forest, past and present, and generations."
+    },
+    {
+        "id": 132,
+        "ko_name": "서소문역사공원",
+        "name": "Seosomun Historical Park",
+        "info": "This was once an execution ground outside Seosomun Gate. Many Catholics were executed here, from the Sinyu Persecution of 1801 to the Byeongin Persecution of 1866, along with Donghak peasant leaders, soldiers and other reformers. Forty-four of the Catholics executed here were later canonized, making it Korea's largest Catholic pilgrimage site. Seosomun was a busy gate leading to Ahyeon and the Chilpae market outside Namdaemun. Today it is open to the public as a memorial museum, a memorial space and a park."
+    },
+    {
+        "id": 133,
+        "ko_name": "순화문화공원",
+        "name": "Sunhwa Culture Park",
+        "info": "Located between Seoul Station and Seoul City Hall, this park was renovated in 2023, replacing old exercise, play and rest facilities and brightening its once-gloomy atmosphere. Trees and flowers have been planted so visitors can enjoy every season."
     }
 ]
