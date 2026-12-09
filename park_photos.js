@@ -1,20 +1,24 @@
 
 const photoCache = {};
 
-const parkNames = {
-  "Seoul Forest": "서울숲",
-  "Namsan Park": "남산공원",
-  "Olympic Park": "올림픽공원",
-  "Haneul Park": "하늘공원"
-};
+// Search names to try in order, from most to least specific.
+// Official names like "중마루근린공원" often find nothing, so shorter forms are tried too.
+function getPhotoSearchNames(park) {
+  const ko = park.name.ko;
+  const eng = park.name.eng;
+  const koShort = ko
+    .replace(/\s*\(.*?\)\s*/g, "")   // remove "(...)"
+    .replace(/도시자연공원$/, "")        // 북악산도시자연공원 -> 북악산
+    .replace(/근린공원$/, "공원");       // 중마루근린공원 -> 중마루공원
+  const engShort = eng
+    .replace(/\s*\(.*?\)\s*/g, "")
+    .replace(/ Urban Nature Park$/, "");  // Bugaksan Urban Nature Park -> Bugaksan
 
-async function getParkPhotos(parkName) {
-  if (photoCache[parkName]) {
-    return photoCache[parkName];
-  }
+  return [...new Set([ko, koShort, engShort + " Seoul", eng])]
+    .filter((name) => name.trim() !== "");
+}
 
-  const searchName = parkNames[parkName] || parkName;
-
+async function searchWikimediaPhotos(searchName) {
   const params = new URLSearchParams({
     action: "query",
     generator: "search",
@@ -28,36 +32,57 @@ async function getParkPhotos(parkName) {
     origin: "*"
   });
 
-  const url = 
-    `https://commons.wikimedia.org/w/api.php?${params}`;
+  const response = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`);
 
-  try {
-    const response = await fetch(url);
-
-    if (!response.ok) {
-      throw new Error("Failed to load photos");
-    }
-
-    const data = await response.json();
-
-    const pages = Object.values(data.query?.pages || {});
-
-    const photos = pages
-      .map(page => page.imageinfo?.[0])
-      .filter(info => info?.mime?.startsWith("image/"))
-      .map(info => info.thumburl || info.url)
-      .filter(Boolean);
-
-    photoCache[parkName] = photos;
-
-    return photos;
-
-  } catch (error) {
-    console.error("Wikimedia error:", error);
-    return [];
+  if (!response.ok) {
+    throw new Error("Failed to load photos");
   }
+
+  const data = await response.json();
+  const pages = Object.values(data.query?.pages || {});
+
+  return pages
+    .map(page => page.imageinfo?.[0])
+    .filter(info => info?.mime?.startsWith("image/"))
+    .map(info => info.thumburl || info.url)
+    .filter(Boolean);
 }
 
+async function getParkPhotos(park) {
+  if (photoCache[park.id]) {
+    return photoCache[park.id];
+  }
+
+  let photos = [];
+
+  try {
+    for (const searchName of getPhotoSearchNames(park)) {
+      photos = await searchWikimediaPhotos(searchName);
+      if (photos.length > 0) break;
+    }
+  } catch (error) {
+    console.error("Wikimedia error:", error);
+  }
+
+  photoCache[park.id] = photos;
+  return photos;
+}
+
+// Recommended activity tags shown in the detail view
+function renderActivities(park) {
+  if (!park.activities || park.activities.length === 0) return "";
+
+  const tags = park.activities
+    .map((activity) => `<li class="activity-tag">${texts["activity_" + activity] || activity}</li>`)
+    .join("");
+
+  return `
+    <div class="detail-activities">
+      <h3>${texts.activitiesTitle || "Things to do"}</h3>
+      <ul>${tags}</ul>
+    </div>
+  `;
+}
 
 async function openParkDetails(park) {
   const detail = document.getElementById("detail");
@@ -84,6 +109,7 @@ async function openParkDetails(park) {
     </div>
 
     <h2 class="detail-name"></h2>
+    ${renderActivities(park)}
     <p class="detail-description"></p>
     <a class="btn map-link" href="https://map.naver.com/p/search/${encodeURIComponent(park.name.ko)}" target="_blank" rel="noopener">${texts.openInMap || "Open in Naver Map"}</a>
    `;
@@ -107,9 +133,7 @@ async function openParkDetails(park) {
   const controls = detail.querySelector(".detail-controls");
   const counter = detail.querySelector(".detail-counter");
 
-  const photos = await getParkPhotos(
-    park.name.ko || park.name.eng
-  );
+  const photos = await getParkPhotos(park);
 
   if (!image.isConnected) return;
 
