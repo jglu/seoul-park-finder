@@ -1,6 +1,30 @@
 
 const photoCache = {};
 
+let officialPhotosPromise = null;
+
+async function getOfficialPhoto(parkName) {
+  try {
+    if (!officialPhotosPromise) {
+      officialPhotosPromise = fetch("jsonFiles/park_images.json")
+        .then(response => {
+          if (!response.ok) {
+            throw new Error("Failed to load official photos");
+          }
+          return response.json();
+        });
+    }
+
+    const officialPhotos = await officialPhotosPromise;
+    return officialPhotos[parkName] || null;
+
+  } catch (error) {
+    console.error("Official photos error:", error);
+    officialPhotosPromise = null;
+    return null;
+  }
+}
+
 // Search names to try in order, from most to least specific.
 // Official names like "중마루근린공원" often find nothing, so shorter forms are tried too.
 function getPhotoSearchNames(park) {
@@ -14,8 +38,15 @@ function getPhotoSearchNames(park) {
     .replace(/\s*\(.*?\)\s*/g, "")
     .replace(/ Urban Nature Park$/, "");  // Bugaksan Urban Nature Park -> Bugaksan
 
-  return [...new Set([ko, koShort, engShort + " Seoul", eng])]
-    .filter((name) => name.trim() !== "");
+  
+  return [...new Set([
+    ko,
+    ko === "대모산도시자연공원" ? "incategory:Daemosan" : "",
+    koShort,
+    engShort + " Seoul",
+    eng
+  ])].filter((name) => name.trim() !== "");
+
 }
 
 async function searchWikimediaPhotos(searchName) {
@@ -64,7 +95,17 @@ async function getParkPhotos(park) {
     console.error("Wikimedia error:", error);
   }
 
+  
+  if (photos.length === 0) {
+    const officialPhoto = await getOfficialPhoto(park.name.ko);
+
+    if (officialPhoto) {
+      photos = [officialPhoto];
+    }
+  }
+
   photoCache[park.id] = photos;
+
   return photos;
 }
 
