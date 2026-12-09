@@ -19,7 +19,13 @@
             "walk",
             "view",
             "culture"
-        ]
+        ],
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": true,
+            "playground": false
+        }
     },
     {
         "id": 2,
@@ -40,7 +46,13 @@
         "activities": [
             "nature",
             "kids"
-        ]
+        ],
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": false,
+            "playground": false
+        }
     },
     {
         "id": 3,
@@ -62,7 +74,8 @@
             "kids",
             "nature",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 4,
@@ -84,7 +97,13 @@
             "walk",
             "nature",
             "picnic"
-        ]
+        ],
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": true,
+            "playground": true
+        }
     },
     {
         "id": 5,
@@ -107,7 +126,8 @@
             "nature",
             "picnic",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 6,
@@ -128,7 +148,13 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {
+            "parking": false,
+            "toilet": true,
+            "pets": true,
+            "playground": false
+        }
     },
     {
         "id": 7,
@@ -149,7 +175,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 8,
@@ -171,7 +198,8 @@
             "walk",
             "sports",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 9,
@@ -191,7 +219,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 10,
@@ -212,7 +241,8 @@
         "activities": [
             "walk",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 11,
@@ -233,7 +263,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 12,
@@ -254,7 +285,8 @@
         "activities": [
             "walk",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 13,
@@ -274,7 +306,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 14,
@@ -295,7 +328,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 15,
@@ -316,7 +350,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 16,
@@ -338,7 +373,13 @@
             "sports",
             "walk",
             "picnic"
-        ]
+        ],
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": true,
+            "playground": true
+        }
     },
     {
         "id": 17,
@@ -360,7 +401,8 @@
             "kids",
             "nature",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 18,
@@ -381,7 +423,8 @@
         "activities": [
             "sports",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 19,
@@ -403,7 +446,8 @@
             "picnic",
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 20,
@@ -424,7 +468,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 21,
@@ -446,7 +491,8 @@
             "walk",
             "view",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 22,
@@ -467,7 +513,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 23,
@@ -488,7 +535,8 @@
         "activities": [
             "hike",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 24,
@@ -509,7 +557,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 25,
@@ -530,7 +579,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 26,
@@ -551,7 +601,8 @@
         "activities": [
             "walk",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 27,
@@ -572,7 +623,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 28,
@@ -593,7 +645,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 29,
@@ -614,7 +667,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 30,
@@ -635,7 +689,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 31,
@@ -656,7 +711,8 @@
         "activities": [
             "sports",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 32,
@@ -677,7 +733,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 33,
@@ -699,7 +756,8 @@
             "culture",
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 34,
@@ -721,7 +779,8 @@
             "walk",
             "history",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 35,
@@ -743,7 +802,8 @@
             "history",
             "culture",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 36,
@@ -764,7 +824,8 @@
         "activities": [
             "walk",
             "hike"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 37,
@@ -785,7 +846,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 38,
@@ -806,7 +868,8 @@
         "activities": [
             "sports",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 39,
@@ -827,7 +890,8 @@
         "activities": [
             "sports",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 40,
@@ -848,7 +912,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 41,
@@ -868,7 +933,8 @@
         },
         "activities": [
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 42,
@@ -889,7 +955,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 43,
@@ -910,7 +977,8 @@
         "activities": [
             "hike",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 44,
@@ -931,7 +999,8 @@
         "activities": [
             "walk",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 45,
@@ -951,7 +1020,8 @@
         },
         "activities": [
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 46,
@@ -973,7 +1043,8 @@
             "nature",
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 47,
@@ -994,7 +1065,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 48,
@@ -1014,7 +1086,8 @@
         },
         "activities": [
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 49,
@@ -1034,7 +1107,8 @@
         },
         "activities": [
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 50,
@@ -1055,7 +1129,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 51,
@@ -1077,7 +1152,8 @@
             "walk",
             "sports",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 52,
@@ -1098,7 +1174,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 53,
@@ -1120,7 +1197,8 @@
             "picnic",
             "walk",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 54,
@@ -1141,7 +1219,8 @@
         "activities": [
             "culture",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 55,
@@ -1163,7 +1242,8 @@
             "walk",
             "nature",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 56,
@@ -1184,7 +1264,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 57,
@@ -1205,7 +1286,8 @@
         "activities": [
             "walk",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 58,
@@ -1226,7 +1308,8 @@
         "activities": [
             "hike",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 59,
@@ -1248,7 +1331,8 @@
             "sports",
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 60,
@@ -1269,7 +1353,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 61,
@@ -1290,7 +1375,8 @@
         "activities": [
             "hike",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 62,
@@ -1311,7 +1397,8 @@
         "activities": [
             "hike",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 63,
@@ -1332,7 +1419,8 @@
         "activities": [
             "history",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 64,
@@ -1355,7 +1443,13 @@
             "history",
             "picnic",
             "culture"
-        ]
+        ],
+        "facilities": {
+            "parking": true,
+            "toilet": true,
+            "pets": true,
+            "playground": false
+        }
     },
     {
         "id": 65,
@@ -1376,7 +1470,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 66,
@@ -1398,7 +1493,8 @@
             "hike",
             "view",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 67,
@@ -1420,7 +1516,8 @@
             "hike",
             "history",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 68,
@@ -1442,7 +1539,8 @@
             "hike",
             "nature",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 69,
@@ -1463,7 +1561,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 70,
@@ -1484,7 +1583,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 71,
@@ -1505,7 +1605,8 @@
         "activities": [
             "hike",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 72,
@@ -1526,7 +1627,8 @@
         "activities": [
             "hike",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 73,
@@ -1546,7 +1648,8 @@
         },
         "activities": [
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 74,
@@ -1566,7 +1669,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 75,
@@ -1587,7 +1691,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 76,
@@ -1609,7 +1714,8 @@
             "walk",
             "sports",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 77,
@@ -1629,7 +1735,8 @@
         },
         "activities": [
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 78,
@@ -1650,7 +1757,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 79,
@@ -1672,7 +1780,8 @@
             "hike",
             "view",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 80,
@@ -1693,7 +1802,8 @@
         "activities": [
             "walk",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 81,
@@ -1715,7 +1825,8 @@
             "view",
             "nature",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 82,
@@ -1736,7 +1847,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 83,
@@ -1757,7 +1869,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 84,
@@ -1778,7 +1891,8 @@
         "activities": [
             "walk",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 85,
@@ -1800,7 +1914,8 @@
             "nature",
             "walk",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 86,
@@ -1821,7 +1936,8 @@
         "activities": [
             "sports",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 87,
@@ -1842,7 +1958,8 @@
         "activities": [
             "walk",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 88,
@@ -1863,7 +1980,8 @@
         "activities": [
             "hike",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 89,
@@ -1884,7 +2002,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 90,
@@ -1906,7 +2025,8 @@
             "walk",
             "nature",
             "picnic"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 91,
@@ -1927,7 +2047,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 92,
@@ -1949,7 +2070,8 @@
             "picnic",
             "nature",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 93,
@@ -1971,7 +2093,8 @@
             "walk",
             "nature",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 94,
@@ -1992,7 +2115,8 @@
         "activities": [
             "sports",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 95,
@@ -2013,7 +2137,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 96,
@@ -2034,7 +2159,8 @@
         "activities": [
             "nature",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 97,
@@ -2055,7 +2181,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 98,
@@ -2075,7 +2202,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 99,
@@ -2096,7 +2224,8 @@
         "activities": [
             "sports",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 100,
@@ -2117,7 +2246,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 101,
@@ -2139,7 +2269,8 @@
             "sports",
             "kids",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 102,
@@ -2160,7 +2291,8 @@
         "activities": [
             "sports",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 103,
@@ -2181,7 +2313,8 @@
         "activities": [
             "view",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 104,
@@ -2201,7 +2334,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 105,
@@ -2222,7 +2356,8 @@
         "activities": [
             "picnic",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 106,
@@ -2243,7 +2378,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 107,
@@ -2264,7 +2400,8 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 108,
@@ -2285,7 +2422,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 109,
@@ -2306,7 +2444,8 @@
         "activities": [
             "nature",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 110,
@@ -2327,7 +2466,8 @@
         "activities": [
             "hike",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 111,
@@ -2349,7 +2489,8 @@
             "hike",
             "nature",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 112,
@@ -2371,7 +2512,8 @@
             "hike",
             "view",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 113,
@@ -2392,7 +2534,8 @@
         "activities": [
             "nature",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 114,
@@ -2413,7 +2556,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 115,
@@ -2433,7 +2577,8 @@
         },
         "activities": [
             "hike"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 116,
@@ -2453,7 +2598,8 @@
         },
         "activities": [
             "hike"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 117,
@@ -2473,7 +2619,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 118,
@@ -2494,7 +2641,8 @@
         "activities": [
             "hike",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 119,
@@ -2515,7 +2663,8 @@
         "activities": [
             "history",
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 120,
@@ -2537,7 +2686,8 @@
             "walk",
             "nature",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 121,
@@ -2559,7 +2709,8 @@
             "nature",
             "kids",
             "view"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 122,
@@ -2579,7 +2730,8 @@
         },
         "activities": [
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 123,
@@ -2600,7 +2752,8 @@
         "activities": [
             "walk",
             "sports"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 124,
@@ -2620,7 +2773,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 125,
@@ -2642,7 +2796,8 @@
             "walk",
             "picnic",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 126,
@@ -2663,7 +2818,8 @@
         "activities": [
             "culture",
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 127,
@@ -2683,7 +2839,8 @@
         },
         "activities": [
             "walk"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 128,
@@ -2705,7 +2862,8 @@
             "picnic",
             "kids",
             "nature"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 130,
@@ -2727,7 +2885,8 @@
             "nature",
             "walk",
             "kids"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 131,
@@ -2748,7 +2907,8 @@
         "activities": [
             "walk",
             "culture"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 132,
@@ -2768,7 +2928,8 @@
         },
         "activities": [
             "history"
-        ]
+        ],
+        "facilities": {}
     },
     {
         "id": 133,
@@ -2789,6 +2950,7 @@
         "activities": [
             "walk",
             "nature"
-        ]
+        ],
+        "facilities": {}
     }
 ]

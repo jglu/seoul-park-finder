@@ -16,12 +16,45 @@ def loadSummaries(summariesPath):
         return {entry["id"]: entry for entry in json.load(file)}
 
 
+# Only these four facility keys are allowed
+FACILITY_KEYS = {"parking", "toilet", "pets", "playground"}
+
+
+def loadFacilities(facilitiesPath):
+    # Hand-checked facilities for each park, keyed by Korean park name (optional file)
+    if not os.path.exists(facilitiesPath):
+        return {}
+
+    with open(facilitiesPath, "r", encoding="utf-8") as file:
+        facilitiesByName = json.load(file)
+
+    for name, facilities in facilitiesByName.items():
+        unknown = facilities.keys() - FACILITY_KEYS
+        if unknown:
+            warn(f"{name}: unknown facility keys {sorted(unknown)}")
+
+    return facilitiesByName
+
+
+def mergeFacilities(parkName, manual, api):
+    # Combine manual and API facilities. If both have a key, the API value wins.
+    for key in manual.keys() & api.keys():
+        if manual[key] != api[key]:
+            warn(f"{parkName} {key}: manual={manual[key]}, API={api[key]} (using API)")
+
+    return {**manual, **api}
+
+
 def mergeKoEng(parksKoPath, parksEngPath, parksPath):
     with open(parksKoPath, "r", encoding="utf-8") as file:
         parksKo = json.load(file)
 
     summariesPath = os.path.join(os.path.dirname(parksKoPath), "park_summaries.json")
     summaryById = loadSummaries(summariesPath)
+
+    facilitiesPath = os.path.join(os.path.dirname(parksKoPath), "parks_facilities.json")
+    facilitiesByName = loadFacilities(facilitiesPath)
+    usedNames = set()
 
     with open(parksEngPath, "r", encoding="utf-8") as file:
         parksEng = json.load(file)
@@ -81,9 +114,23 @@ def mergeKoEng(parksKoPath, parksEngPath, parksPath):
             mergedPark["summary"] = {"ko": summary["ko"], "eng": summary["eng"]}
             mergedPark["activities"] = summary.get("activities", [])
 
+        # Facilities entered by hand, matched by the park's Korean name
+        manual = facilitiesByName.get(parkKo["name"], {})
+        if parkKo["name"] in facilitiesByName:
+            usedNames.add(parkKo["name"])
+
+        # Facilities from the API, if fetch_parks.py adds them to parks_ko.json later
+        api = parkKo.get("facilities") or {}
+
+        mergedPark["facilities"] = mergeFacilities(parkKo["name"], manual, api)
+
         mergedParks.append(mergedPark)
 
-    with open(parksPath, "w", encoding="utf-8") as file:
+    # Names in the facilities file that matched no park (typo or different API name)
+    for name in sorted(facilitiesByName.keys() - usedNames):
+        warn(f"facilities for '{name}' did not match any park name")
+
+    with open(parksPath, "w", encoding="utf-8", newline="\n") as file:
         json.dump(mergedParks, file, ensure_ascii=False, indent=4)
         file.write("\n")
 

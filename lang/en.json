@@ -17,5 +17,11 @@
   "activity_history": "History",
   "activity_kids": "With kids",
   "activity_view": "Views",
-  "activity_culture": "Culture"
+  "activity_culture": "Culture",
+  "filterTitle": "Filters",
+  "facilitiesTitle": "Facilities",
+  "facility_parking": "🅿️ Parking",
+  "facility_toilet": "🚻 Restrooms",
+  "facility_pets": "🐕 Dogs allowed",
+  "facility_playground": "🛝 Playground"
 }

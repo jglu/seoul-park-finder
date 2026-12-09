@@ -1,0 +1,38 @@
+{
+    "서울숲": {
+        "parking": true,
+        "toilet": true,
+        "pets": true,
+        "playground": true
+    },
+    "남산공원": {
+        "parking": true,
+        "toilet": true,
+        "pets" : true,
+        "playground": false
+    },
+    "길동생태공원": {
+        "parking": true,
+        "toilet": true,
+        "pets": false,
+        "playground": false
+    },
+    "올림픽공원": {
+        "parking": true,
+        "toilet": true,
+        "pets": true,
+        "playground": false
+    },
+    "진관근린공원(구파발폭포)": {
+        "parking": false,
+        "toilet": true,
+        "pets": true,
+        "playground": false
+    },
+    "보라매공원": {
+        "parking": true,
+        "toilet": true,
+        "pets": true,
+        "playground": true
+    }
+}

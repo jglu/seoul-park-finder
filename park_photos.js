@@ -84,6 +84,26 @@ function renderActivities(park) {
   `;
 }
 
+// Facilities shown in the detail view (only the ones marked true)
+const FACILITY_ORDER = ["parking", "toilet", "pets", "playground"];
+
+function renderFacilities(park) {
+  const facilities = park.facilities || {};
+  const available = FACILITY_ORDER.filter((key) => facilities[key] === true);
+  if (available.length === 0) return "";
+
+  const tags = available
+    .map((key) => `<li class="facility-tag">${texts["facility_" + key] || key}</li>`)
+    .join("");
+
+  return `
+    <div class="detail-facilities">
+      <h3>${texts.facilitiesTitle || "Facilities"}</h3>
+      <ul>${tags}</ul>
+    </div>
+  `;
+}
+
 async function openParkDetails(park) {
   const detail = document.getElementById("detail");
   const parkList = document.getElementById("park-list");
@@ -111,6 +131,7 @@ async function openParkDetails(park) {
     <h2 class="detail-name"></h2>
     ${renderActivities(park)}
     <p class="detail-description"></p>
+    ${renderFacilities(park)}
     <a class="btn map-link" href="https://map.naver.com/p/search/${encodeURIComponent(park.name.ko)}" target="_blank" rel="noopener">${texts.openInMap || "Open in Naver Map"}</a>
    `;
 

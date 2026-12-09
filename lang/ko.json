@@ -17,5 +17,11 @@
   "activity_history": "역사 탐방",
   "activity_kids": "아이와 함께",
   "activity_view": "전망 감상",
-  "activity_culture": "문화·공연"
+  "activity_culture": "문화·공연",
+  "facilitiesTitle": "편의시설",
+  "filterTitle": "필터",
+  "facility_parking": "🅿️ 주차장",
+  "facility_toilet": "🚻 화장실",
+  "facility_pets": "🐕 반려견 동반",
+  "facility_playground": "🛝 놀이터"
 }
