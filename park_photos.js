@@ -70,21 +70,22 @@ async function openParkDetails(park) {
   detail.classList.remove("hidden");
 
   detail.innerHTML = `
-    <button class="btn back-to-list">← Back to list</button>
+    <button class="btn back-to-list">${texts.backToList || "← Back to list"}</button>
 
     <div class="detail-gallery">
       <img class="detail-image" alt="" hidden>
-      <p class="detail-status">Loading photos...</p>
+      <p class="detail-status">${texts.loadingPhotos || "Loading photos..."}</p>
 
       <div class="detail-controls" hidden>
-        <button class="btn detail-prev">❮</button>
+        <button class="btn detail-prev" aria-label="Previous photo">❮</button>
         <span class="detail-counter"></span>
-        <button class="btn detail-next">❯</button>
+        <button type="button" class="btn detail-next" aria-label="Next photo">❯</button>
       </div>
     </div>
 
     <h2 class="detail-name"></h2>
     <p class="detail-description"></p>
+    <a class="btn map-link" href="https://map.naver.com/p/search/${encodeURIComponent(park.name.ko)}" target="_blank" rel="noopener">${texts.openInMap || "Open in Naver Map"}</a>
    `;
 
   detail.querySelector(".detail-name").textContent =
@@ -113,7 +114,7 @@ async function openParkDetails(park) {
   if (!image.isConnected) return;
 
   if (photos.length === 0) {
-    status.textContent = "No photos available";
+    status.textContent = texts.noPhotos || "No photos available";
     return;
   }
 

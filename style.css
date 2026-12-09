@@ -340,8 +340,8 @@ img, video {
 }
 
 #park-search:focus {
-  outline: none;
-  border-color: #4a9b65;
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 .park-card[hidden] {
@@ -358,3 +358,95 @@ img, video {
 #park-search {
   display:none;
 }
+
+.map-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: var(--space-2);
+  text-decoration: none;
+}
+
+
+
+/* ===== 9. Visual polish ===== */
+.info-panel { background: var(--color-bg); }
+
+/* Search box: same pill shape as the buttons */
+#park-search {
+  min-height: var(--tap);
+  padding: 0 var(--space-2);
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-family: inherit;
+  font-size: var(--font-body);
+}
+
+/* Park cards */
+.park-card {
+  padding: var(--space-1);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.park-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+.park-text p {
+  margin: 4px 0 0;
+  font-size: var(--font-sub);
+  line-height: 1.5;
+  color: var(--color-text-sub);
+}
+
+
+/* Card photo buttons: light instead of solid dark green */
+.photo-controls button {
+  background: var(--color-surface);
+  color: var(--color-primary-dark);
+  border: 1px solid var(--color-border);
+  box-shadow: none;
+}
+.photo-controls button:hover { background: var(--color-primary-light); }
+
+/* Detail photo buttons: float on top of the photo */
+.detail-gallery { position: relative; }
+.detail-controls:not([hidden]) {
+  position: absolute;
+  left: var(--space-1);
+  right: var(--space-1);
+  bottom: var(--space-1);
+  margin: 0;
+  justify-content: space-between;
+}
+.detail-controls button {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text);
+  box-shadow: var(--shadow);
+}
+.detail-controls button:hover { background: var(--color-surface); }
+.detail-counter {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  padding: 2px var(--space-1);
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+/* Naver Map link as the main action */
+.map-link {
+  width: 100%;
+  justify-content: center;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+}
+.map-link:hover { background: var(--color-primary-dark); }
+
+.no-results { color: var(--color-text-sub); }
