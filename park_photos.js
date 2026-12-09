@@ -1,6 +1,31 @@
 
 const photoCache = {};
 
+let officialPhotosPromise = null;
+
+async function getOfficialPhoto(parkName) {
+  try {
+    if (!officialPhotosPromise) {
+      officialPhotosPromise = fetch("jsonFiles/park_images.json")
+        .then(response => {
+          if (!response.ok) {
+            throw new Error("Failed to load official photos");
+          }
+          return response.json();
+        });
+    }
+
+    const officialPhotos = await officialPhotosPromise;
+    return officialPhotos[parkName] || null;
+
+  } catch (error) {
+    console.error("Official photos error:", error);
+    officialPhotosPromise = null;
+    return null;
+  }
+}
+
+
 const parkNames = {
   "Seoul Forest": "서울숲",
   "Namsan Park": "남산공원",
@@ -8,55 +33,81 @@ const parkNames = {
   "Haneul Park": "하늘공원"
 };
 
-async function getParkPhotos(parkName) {
+
+async function getParkPhotos(parkName, englishName = "") {
   if (photoCache[parkName]) {
     return photoCache[parkName];
   }
 
-  const searchName = parkNames[parkName] || parkName;
+  const koreanName = parkNames[parkName] || parkName;
 
-  const params = new URLSearchParams({
-    action: "query",
-    generator: "search",
-    gsrsearch: searchName,
-    gsrnamespace: "6",
-    gsrlimit: "10",
-    prop: "imageinfo",
-    iiprop: "url|mime",
-    iiurlwidth: "800",
-    format: "json",
-    origin: "*"
-  });
+  
+  const searchNames = [...new Set([
+    koreanName,
+    koreanName === "대모산도시자연공원" ? "incategory:Daemosan" : "",
+    koreanName.replace("근린공원", "공원"),
+    englishName ? `${englishName} Seoul` : ""
+  ].filter(Boolean))];
 
-  const url = 
-    `https://commons.wikimedia.org/w/api.php?${params}`;
 
-  try {
-    const response = await fetch(url);
+  for (const searchName of searchNames) {
+    const params = new URLSearchParams({
+      action: "query",
+      generator: "search",
+      gsrsearch: searchName,
+      gsrnamespace: "6",
+      gsrlimit: "10",
+      prop: "imageinfo",
+      iiprop: "url|mime",
+      iiurlwidth: "800",
+      format: "json",
+      origin: "*"
+    });
 
-    if (!response.ok) {
-      throw new Error("Failed to load photos");
+    const url =
+      `https://commons.wikimedia.org/w/api.php?${params}`;
+
+    try {
+      const response = await fetch(url);
+
+      if (!response.ok) {
+        throw new Error("Failed to load photos");
+      }
+
+      const data = await response.json();
+
+      if (data.error) {
+        throw new Error(data.error.info);
+      }
+
+      const pages = Object.values(data.query?.pages || {});
+
+      const photos = pages
+        .map(page => page.imageinfo?.[0])
+        .filter(info => info?.mime?.startsWith("image/"))
+        .map(info => info.thumburl || info.url)
+        .filter(Boolean);
+
+      if (photos.length > 0) {
+        photoCache[parkName] = photos;
+        return photos;
+      }
+
+    } catch (error) {
+      console.error("Wikimedia error:", error);
     }
-
-    const data = await response.json();
-
-    const pages = Object.values(data.query?.pages || {});
-
-    const photos = pages
-      .map(page => page.imageinfo?.[0])
-      .filter(info => info?.mime?.startsWith("image/"))
-      .map(info => info.thumburl || info.url)
-      .filter(Boolean);
-
-    photoCache[parkName] = photos;
-
-    return photos;
-
-  } catch (error) {
-    console.error("Wikimedia error:", error);
-    return [];
   }
+
+  const officialPhoto = await getOfficialPhoto(koreanName);
+
+  if (officialPhoto) {
+    photoCache[parkName] = [officialPhoto];
+    return photoCache[parkName];
+  }
+
+ return [];
 }
+
 
 
 async function openParkDetails(park) {
@@ -108,7 +159,8 @@ async function openParkDetails(park) {
   const counter = detail.querySelector(".detail-counter");
 
   const photos = await getParkPhotos(
-    park.name.ko || park.name.eng
+    park.name.ko || park.name.eng,
+    park.name.eng
   );
 
   if (!image.isConnected) return;

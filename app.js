@@ -193,11 +193,11 @@ function addToScreenList(park) {
 
   let currentIndex = 0;
 
-  getParkPhotos(park.name.ko || park.name.eng)
+  getParkPhotos(park.name.ko || park.name.eng, park.name.eng)
     .then(photos => {
 
       if (photos.length === 0) {
-        status.textContent = "texts.noPhotos || No photos available";
+        status.textContent = texts.noPhotos || "No photos available";
         return;
       }
 
