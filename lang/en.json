@@ -7,15 +7,5 @@
   "loadingPhotos": "Loading photos...",
   "noPhotos": "No photos available",
   "backToList": "← Back to list",
-  "openInMap": "Open in Naver Map",
-  "activitiesTitle": "Things to do",
-  "activity_walk": "Walking",
-  "activity_hike": "Hiking",
-  "activity_picnic": "Picnic",
-  "activity_sports": "Sports",
-  "activity_nature": "Nature",
-  "activity_history": "History",
-  "activity_kids": "With kids",
-  "activity_view": "Views",
-  "activity_culture": "Culture"
+  "openInMap": "Open in Naver Map"
 }

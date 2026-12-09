@@ -3,14 +3,7 @@ const map = new naver.maps.Map("map", {
   zoom: 12,
 });
 
-// Map popup: no default box or arrow, styled by .popup in style.css
-const infoWindow = new naver.maps.InfoWindow({
-  content: "",
-  borderWidth: 0,
-  backgroundColor: "transparent",
-  disableAnchor: true,
-  pixelOffset: new naver.maps.Point(0, -8)
-});
+const infoWindow = new naver.maps.InfoWindow({ content: "" });
 let myMarker = null;
 
 // Current language: "ko" (Korean) or "eng" (English). Default is Korean.
@@ -176,7 +169,7 @@ function addToScreenList(park) {
 
       <div class="park-text">
         <strong class="park-name">${park.name[language]}</strong>
-        <p class="park-info">${getSummary(park)}</p>
+        <p class="park-info">${park.info[language]}</p>
       </div>
     </div>
   `;
@@ -204,7 +197,7 @@ function addToScreenList(park) {
     .then(photos => {
 
       if (photos.length === 0) {
-        status.textContent = texts.noPhotos || "No photos available";
+        status.textContent = "texts.noPhotos || No photos available";
         return;
       }
 
@@ -242,11 +235,6 @@ function addToScreenList(park) {
 }
 
 
-// Short preview text for the list and popup. Full text is in the detail view.
-function getSummary(park) {
-  return park.summary?.[language] || park.info[language];
-}
-
 // Add a marker to the map
 function addParkMarker(park) {
   const marker = new naver.maps.Marker({
@@ -260,11 +248,13 @@ function addParkMarker(park) {
 
   naver.maps.Event.addListener(marker, "click", () => {
     infoWindow.setContent(`
-      <div class="popup">${park.name[language]}</div>
+      <div class="popup">
+        <strong>${park.name[language]}</strong>
+        <br>${park.info[language]}
+      </div>
     `);
 
     infoWindow.open(map, marker);
-    openParkDetails(park);
   });
 }
 

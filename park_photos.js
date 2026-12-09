@@ -59,22 +59,6 @@ async function getParkPhotos(parkName) {
 }
 
 
-// Recommended activity tags shown in the detail view
-function renderActivities(park) {
-  if (!park.activities || park.activities.length === 0) return "";
-
-  const tags = park.activities
-    .map((activity) => `<li class="activity-tag">${texts["activity_" + activity] || activity}</li>`)
-    .join("");
-
-  return `
-    <div class="detail-activities">
-      <h3>${texts.activitiesTitle || "Things to do"}</h3>
-      <ul>${tags}</ul>
-    </div>
-  `;
-}
-
 async function openParkDetails(park) {
   const detail = document.getElementById("detail");
   const parkList = document.getElementById("park-list");
@@ -100,7 +84,6 @@ async function openParkDetails(park) {
     </div>
 
     <h2 class="detail-name"></h2>
-    ${renderActivities(park)}
     <p class="detail-description"></p>
     <a class="btn map-link" href="https://map.naver.com/p/search/${encodeURIComponent(park.name.ko)}" target="_blank" rel="noopener">${texts.openInMap || "Open in Naver Map"}</a>
    `;
