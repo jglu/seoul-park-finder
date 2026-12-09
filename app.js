@@ -79,6 +79,86 @@ searchInput.addEventListener("input", () => {
   searchTimer = setTimeout(renderParks, 200);
 });
 
+
+// Facility and activity filters. A park must match every selected filter.
+const FILTER_GROUPS = [
+  {
+    type: "facility",
+    titleKey: "facilitiesTitle",
+    values: ["parking", "toilet", "pets", "playground"]
+  },
+  {
+    type: "activity",
+    titleKey: "activitiesTitle",
+    values: ["walk", "hike", "picnic", "sports", "nature", "history", "kids", "view", "culture"]
+  }
+];
+const selectedFilters = { facility: new Set(), activity: new Set() };
+
+const filterBox = document.querySelector("#park-filters .filter-groups");
+const filterCount = document.querySelector("#park-filters .filter-count");
+
+// Draw the filter buttons. Called once, after the UI texts are loaded.
+function renderFilters() {
+  filterBox.innerHTML = "";
+
+  FILTER_GROUPS.forEach((group) => {
+    const groupEl = document.createElement("div");
+    groupEl.className = "filter-group";
+
+    const title = document.createElement("h3");
+    title.textContent = texts[group.titleKey] || group.type;
+
+    const buttons = document.createElement("div");
+    buttons.className = "filter-buttons";
+
+    group.values.forEach((value) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn filter-chip";
+      button.textContent = texts[group.type + "_" + value] || value;
+      button.setAttribute("aria-pressed", "false");
+
+      button.addEventListener("click", () => {
+        const selected = selectedFilters[group.type];
+        if (selected.has(value)) {
+          selected.delete(value);
+        } else {
+          selected.add(value);
+        }
+        button.setAttribute("aria-pressed", String(selected.has(value)));
+        updateFilterCount();
+        renderParks();
+      });
+
+      buttons.appendChild(button);
+    });
+
+    groupEl.append(title, buttons);
+    filterBox.appendChild(groupEl);
+  });
+}
+
+// Show how many filters are on, e.g. "Filters (2)"
+function updateFilterCount() {
+  const count = selectedFilters.facility.size + selectedFilters.activity.size;
+  filterCount.textContent = count > 0 ? `(${count})` : "";
+}
+
+// true if the park has every selected facility and activity
+function matchesFilters(park) {
+  const facilities = park.facilities || {};
+  const activities = park.activities || [];
+
+  for (const key of selectedFilters.facility) {
+    if (facilities[key] !== true) return false;
+  }
+  for (const key of selectedFilters.activity) {
+    if (!activities.includes(key)) return false;
+  }
+  return true;
+}
+
 // Distance in km between two { lat, lng } points (haversine formula)
 function getDistanceKm(a, b) {
   const toRad = (degrees) => (degrees * Math.PI) / 180;
@@ -106,6 +186,7 @@ function getVisibleParks() {
       park.name.ko.toLowerCase().includes(searchTerm) ||
       park.name.eng.toLowerCase().includes(searchTerm)
     )
+    .filter(matchesFilters)
     .map((park) => ({ id: park.id, distance: getDistanceKm(origin, park) }))
     .sort((a, b) => a.distance - b.distance)
     .slice(0, MAX_PARKS)
@@ -147,6 +228,7 @@ async function loadParks() {
     }
 
     parks = await response.json();
+    renderFilters();
     renderParks();
 
   } catch (error) {
