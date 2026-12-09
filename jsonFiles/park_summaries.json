@@ -1,0 +1,1342 @@
+[
+    {
+        "id": 1,
+        "ko_name": "남산공원",
+        "ko": "서울 도심 속 숲길 산책과 N서울타워, 케이블카를 즐길 수 있는 대표 공원",
+        "eng": "A central forest park with walking trails, N Seoul Tower and the cable car",
+        "activities": [
+            "walk",
+            "view",
+            "culture"
+        ]
+    },
+    {
+        "id": 2,
+        "ko_name": "길동생태공원",
+        "ko": "야생 동식물을 가까이서 관찰하는 생태 체험 공원",
+        "eng": "An ecological park for watching wildlife and native plants up close",
+        "activities": [
+            "nature",
+            "kids"
+        ]
+    },
+    {
+        "id": 3,
+        "ko_name": "서울대공원",
+        "ko": "동물원, 식물원, 놀이공원, 미술관이 모인 종합 테마공원",
+        "eng": "An all-in-one park with a zoo, botanical garden, amusement parks and an art museum",
+        "activities": [
+            "kids",
+            "nature",
+            "culture"
+        ]
+    },
+    {
+        "id": 4,
+        "ko_name": "서울숲",
+        "ko": "한강과 중랑천이 만나는 곳의 숲과 문화가 어우러진 공원",
+        "eng": "A forest park where the Han River meets Jungnangcheon, mixing nature and culture",
+        "activities": [
+            "walk",
+            "nature",
+            "picnic"
+        ]
+    },
+    {
+        "id": 5,
+        "ko_name": "월드컵공원",
+        "ko": "쓰레기 매립지를 되살린 생태공원, 하늘공원 등 5개 테마공원",
+        "eng": "A former landfill turned eco park, with five themed areas including Haneul Park",
+        "activities": [
+            "walk",
+            "nature",
+            "picnic",
+            "view"
+        ]
+    },
+    {
+        "id": 6,
+        "ko_name": "진관근린공원(구파발폭포)",
+        "ko": "통일로변 인공폭포 구파발폭포가 있는 동네 공원",
+        "eng": "A neighborhood park known for Gupabal Falls, an artificial waterfall on Tongil-ro",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 7,
+        "ko_name": "중마루근린공원",
+        "ko": "숲과 물놀이 시설이 있는 영등포 도심 속 쉼터",
+        "eng": "A green oasis with woods and water features in the Yeongdeungpo business area",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 8,
+        "ko_name": "응봉공원 (대현산배수지공원)",
+        "ko": "배수지 위에 만든 잔디밭, 산책로, 테니스장이 있는 공원",
+        "eng": "A park on top of a reservoir with a lawn, walking track and tennis courts",
+        "activities": [
+            "walk",
+            "sports",
+            "picnic"
+        ]
+    },
+    {
+        "id": 9,
+        "ko_name": "매화근린공원",
+        "ko": "유리공장 터에 만든 유리 조형물과 정자가 있는 작은 공원",
+        "eng": "A small park on a former glass factory site with a glass sculpture and pavilion",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 10,
+        "ko_name": "성수근린공원",
+        "ko": "악기공장 터에 만든 산책로와 농구장, 광장이 있는 공원",
+        "eng": "A park on a former instrument factory site with paths, a basketball court and a plaza",
+        "activities": [
+            "walk",
+            "sports"
+        ]
+    },
+    {
+        "id": 11,
+        "ko_name": "샛마을근린공원",
+        "ko": "강동구 한가운데 자연 속 휴식을 즐기는 동네 공원",
+        "eng": "A neighborhood nature park in the heart of Gangdong-gu",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 12,
+        "ko_name": "여의도근린공원",
+        "ko": "옛 여의도광장을 바꾼 도심 속 넓은 산책 공원",
+        "eng": "A large city park that replaced the old Yeouido Plaza, great for walks and cycling",
+        "activities": [
+            "walk",
+            "picnic"
+        ]
+    },
+    {
+        "id": 13,
+        "ko_name": "간데메근린공원",
+        "ko": "옛 마을 이름을 딴 답십리의 동네 휴식 공원",
+        "eng": "A neighborhood park in Dapsimni named after an old local village",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 14,
+        "ko_name": "훈련원근린공원",
+        "ko": "조선 군사훈련 기관 훈련원 터에 만든 도심 공원",
+        "eng": "A downtown park on the site of the Joseon military training office",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 15,
+        "ko_name": "영등포근린공원",
+        "ko": "OB맥주 공장 터에 만든, 맥주 담금솥이 상징인 공원",
+        "eng": "A park on the first OB Beer factory site, with a brewing kettle as its landmark",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 16,
+        "ko_name": "보라매공원",
+        "ko": "공군사관학교 터에 만든 운동시설 많은 대형 공원",
+        "eng": "A large park on the old Air Force Academy site with plenty of sports facilities",
+        "activities": [
+            "sports",
+            "walk",
+            "picnic"
+        ]
+    },
+    {
+        "id": 17,
+        "ko_name": "어린이대공원",
+        "ko": "동물원, 식물원, 놀이동산이 있는 가족 테마공원",
+        "eng": "A family theme park with a zoo, botanical garden and amusement rides",
+        "activities": [
+            "kids",
+            "nature",
+            "picnic"
+        ]
+    },
+    {
+        "id": 18,
+        "ko_name": "천호근린공원",
+        "ko": "야외무대와 연못, 운동시설이 있는 천호동 공원",
+        "eng": "A Cheonho-dong park with an outdoor stage, pond and fitness facilities",
+        "activities": [
+            "sports",
+            "culture"
+        ]
+    },
+    {
+        "id": 19,
+        "ko_name": "용산가족공원",
+        "ko": "넓은 잔디밭과 연못이 있는 이국적인 분위기의 공원",
+        "eng": "A park with wide lawns and a pond, with a Western-style feel",
+        "activities": [
+            "picnic",
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 20,
+        "ko_name": "독립근린공원",
+        "ko": "독립문과 서대문형무소 역사관이 있는 역사 공원",
+        "eng": "A history park with Independence Gate and the Seodaemun Prison History Hall",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 21,
+        "ko_name": "낙산근린공원",
+        "ko": "한양도성을 따라 걷는 서울 동쪽 내사산 공원",
+        "eng": "One of old Seoul's four inner mountains, with walks along the city wall",
+        "activities": [
+            "walk",
+            "view",
+            "history"
+        ]
+    },
+    {
+        "id": 22,
+        "ko_name": "매헌시민의숲",
+        "ko": "울창한 숲과 사계절 풍경이 아름다운 산책 공원",
+        "eng": "A thickly wooded park with lovely scenery in every season",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 23,
+        "ko_name": "관악산공원",
+        "ko": "서울 시민이 즐겨 찾는 등산 명소, 관악산",
+        "eng": "Gwanaksan, one of Seoul's most popular mountains for hiking",
+        "activities": [
+            "hike",
+            "view"
+        ]
+    },
+    {
+        "id": 24,
+        "ko_name": "효창근린공원",
+        "ko": "독립운동가 묘역과 백범 기념관이 있는 역사 공원",
+        "eng": "A history park with independence martyrs' graves and the Kim Gu Memorial Hall",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 25,
+        "ko_name": "감로천생태공원(관악산)",
+        "ko": "관악산 자락의 작은 생태공원",
+        "eng": "A small ecological park on the slopes of Gwanaksan",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 26,
+        "ko_name": "개운산근린공원",
+        "ko": "완만한 산책로와 운동장이 있는 성북구 언덕 공원",
+        "eng": "A Seongbuk-gu hillside park with gentle trails and sports grounds",
+        "activities": [
+            "walk",
+            "sports"
+        ]
+    },
+    {
+        "id": 27,
+        "ko_name": "개웅산근린공원",
+        "ko": "단풍나무, 소나무 숲이 잘 보존된 구로구 자연공원",
+        "eng": "A well-preserved nature park in Guro-gu with maple and pine woods",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 28,
+        "ko_name": "경희궁",
+        "ko": "조선 후기 궁궐 경희궁을 둘러보는 역사 공원",
+        "eng": "A late Joseon royal palace you can walk around in central Seoul",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 29,
+        "ko_name": "국립서울현충원",
+        "ko": "나라를 위해 희생한 분들이 잠든 국립묘지",
+        "eng": "The national cemetery honoring patriots and fallen soldiers",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 30,
+        "ko_name": "계남근린공원",
+        "ko": "옛 정랑고개가 있는 양천구 동네 공원",
+        "eng": "A Yangcheon-gu neighborhood park with the old Jeongnang Pass",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 31,
+        "ko_name": "고척근린공원",
+        "ko": "도서관, 체육센터, 운동장이 모인 구로구 종합 공원",
+        "eng": "Guro-gu's main park with a library, sports center and courts",
+        "activities": [
+            "sports",
+            "culture"
+        ]
+    },
+    {
+        "id": 32,
+        "ko_name": "파리근린공원",
+        "ko": "한불 수교 100주년을 기념해 만든 목동 공원",
+        "eng": "A Mok-dong park marking 100 years of Korea–France relations",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 33,
+        "ko_name": "허준공원",
+        "ko": "허준 동상과 호수, 한방 체험이 있는 공원",
+        "eng": "A park with a statue of Heo Jun, a lake and herbal medicine classes",
+        "activities": [
+            "culture",
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 34,
+        "ko_name": "궁동근린공원",
+        "ko": "한국전쟁 격전지 104고지가 있는 연희동 언덕 공원",
+        "eng": "A Yeonhui-dong hill park on Hill 104, a Korean War battle site",
+        "activities": [
+            "walk",
+            "history",
+            "view"
+        ]
+    },
+    {
+        "id": 35,
+        "ko_name": "궁산근린공원",
+        "ko": "겸재 정선의 소악루와 양천향교가 있는 역사 공원",
+        "eng": "A history park with Soakru Pavilion and Yangcheon Hyanggyo school",
+        "activities": [
+            "history",
+            "culture",
+            "view"
+        ]
+    },
+    {
+        "id": 36,
+        "ko_name": "까치산근린공원",
+        "ko": "생태다리로 관악산까지 이어지는 산책 공원",
+        "eng": "A park whose eco-bridges link its trail all the way to Gwanaksan",
+        "activities": [
+            "walk",
+            "hike"
+        ]
+    },
+    {
+        "id": 37,
+        "ko_name": "꿩고개근린공원",
+        "ko": "자연을 그대로 살린 강서구 생태 공원",
+        "eng": "An ecological park in Gangseo-gu kept close to its natural state",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 38,
+        "ko_name": "노량진공원",
+        "ko": "운동장, 테니스장, 인공폭포가 있는 동작구 공원",
+        "eng": "A Dongjak-gu park with a sports field, tennis courts and an artificial waterfall",
+        "activities": [
+            "sports",
+            "walk"
+        ]
+    },
+    {
+        "id": 39,
+        "ko_name": "답십리근린공원",
+        "ko": "골프연습장과 체육시설이 있는 답십리 동네 공원",
+        "eng": "A Dapsimni park with a golf practice range and sports facilities",
+        "activities": [
+            "sports",
+            "walk"
+        ]
+    },
+    {
+        "id": 40,
+        "ko_name": "대모산도시자연공원",
+        "ko": "헌릉이 있는 강남의 낮은 산, 걷기 좋은 등산 코스",
+        "eng": "A low Gangnam mountain near Heolleung, with easy hiking trails",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 41,
+        "ko_name": "탑골근린공원",
+        "ko": "3·1운동이 시작된 서울 최초의 근대 공원",
+        "eng": "Seoul's first modern park, where the March 1st Movement began",
+        "activities": [
+            "history"
+        ]
+    },
+    {
+        "id": 42,
+        "ko_name": "갈산근린공원",
+        "ko": "안양천을 따라 이어지는 양천구 산책 공원",
+        "eng": "A Yangcheon-gu park along Anyangcheon Stream",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 43,
+        "ko_name": "천마근린공원",
+        "ko": "송파구가 한눈에 보이는 천마산 공원",
+        "eng": "A Cheonmasan park with wide views over Songpa-gu",
+        "activities": [
+            "hike",
+            "view"
+        ]
+    },
+    {
+        "id": 44,
+        "ko_name": "도곡근린공원",
+        "ko": "사방으로 산책로가 이어진 강남 언덕 공원",
+        "eng": "A Gangnam hillside park with walking paths on every side",
+        "activities": [
+            "walk",
+            "sports"
+        ]
+    },
+    {
+        "id": 45,
+        "ko_name": "도산근린공원",
+        "ko": "도산 안창호 선생 묘역과 동상이 있는 공원",
+        "eng": "A park with the grave and statue of independence activist Ahn Chang-ho",
+        "activities": [
+            "history"
+        ]
+    },
+    {
+        "id": 46,
+        "ko_name": "청량공원",
+        "ko": "홍릉과 의릉 곁의 자연이 잘 보존된 공원",
+        "eng": "A park with well-preserved nature beside the royal tombs Hongneung and Uireung",
+        "activities": [
+            "nature",
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 47,
+        "ko_name": "초안산근린공원",
+        "ko": "조선 내시 묘역이 남아 있는 도봉·노원 언덕 공원",
+        "eng": "A hill park on the Dobong–Nowon border with Joseon eunuch tombs",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 48,
+        "ko_name": "동명근린공원",
+        "ko": "공기 맑은 광진구의 운동시설 많은 공원",
+        "eng": "A Gwangjin-gu park with clean air and plenty of sports courts",
+        "activities": [
+            "sports"
+        ]
+    },
+    {
+        "id": 49,
+        "ko_name": "마로니에공원",
+        "ko": "대학로 공연과 예술 분위기가 가득한 광장 공원",
+        "eng": "A plaza park on Daehak-ro full of street performances and art",
+        "activities": [
+            "culture"
+        ]
+    },
+    {
+        "id": 50,
+        "ko_name": "자매근린공원",
+        "ko": "서울과 앙카라의 자매결연을 기념한 터키풍 공원",
+        "eng": "A Turkish-style park marking Seoul's sister-city ties with Ankara",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 51,
+        "ko_name": "장지근린공원",
+        "ko": "산림욕장과 운동시설이 있는 송파구 공원",
+        "eng": "A Songpa-gu park with forest-bathing trails and fitness areas",
+        "activities": [
+            "walk",
+            "sports",
+            "nature"
+        ]
+    },
+    {
+        "id": 52,
+        "ko_name": "명일근린공원",
+        "ko": "야생화원과 생태연못이 있는 강동구 산책 공원",
+        "eng": "A Gangdong-gu walking park with a wildflower garden and pond",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 53,
+        "ko_name": "방화근린공원",
+        "ko": "벚꽃길과 분수 연못이 있는 강서구 가족 공원",
+        "eng": "A Gangseo-gu family park with cherry-tree paths and a fountain pond",
+        "activities": [
+            "picnic",
+            "walk",
+            "kids"
+        ]
+    },
+    {
+        "id": 54,
+        "ko_name": "아시아근린공원",
+        "ko": "86 아시안게임을 기념한 송파 예술 공원",
+        "eng": "A Songpa park built for the 1986 Asian Games, with an arts center",
+        "activities": [
+            "culture",
+            "walk"
+        ]
+    },
+    {
+        "id": 55,
+        "ko_name": "배봉산근린공원",
+        "ko": "둘레길과 야생화원이 있는 동대문구 대표 공원",
+        "eng": "Dongdaemun-gu's signature hill park with a trail and wildflower garden",
+        "activities": [
+            "walk",
+            "nature",
+            "sports"
+        ]
+    },
+    {
+        "id": 56,
+        "ko_name": "안산도시자연공원",
+        "ko": "인왕산 서쪽, 숲길 산책이 좋은 서대문구 산",
+        "eng": "A Seodaemun-gu mountain west of Inwangsan, with pleasant forest walks",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 57,
+        "ko_name": "염창근린공원",
+        "ko": "한강 전망이 좋은 강서구 염창동 공원",
+        "eng": "A Gangseo-gu park with excellent Han River views",
+        "activities": [
+            "walk",
+            "view"
+        ]
+    },
+    {
+        "id": 58,
+        "ko_name": "백련근린공원",
+        "ko": "백련사가 있는 서대문·은평 경계의 산",
+        "eng": "A mountain on the Seodaemun–Eunpyeong border with Baengnyeonsa Temple",
+        "activities": [
+            "hike",
+            "history"
+        ]
+    },
+    {
+        "id": 59,
+        "ko_name": "오금근린공원",
+        "ko": "수영장, 테니스장 등 시설이 많은 송파 생태 공원",
+        "eng": "An eco-friendly Songpa park with a pool, tennis courts and nine trails",
+        "activities": [
+            "sports",
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 60,
+        "ko_name": "오동근린공원",
+        "ko": "울창한 숲이 있는 강북·성북구의 큰 공원",
+        "eng": "A large, well-wooded park spanning Gangbuk-gu and Seongbuk-gu",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 61,
+        "ko_name": "봉산도시자연공원",
+        "ko": "능선 따라 걷기 쉬운 은평구 자연공원",
+        "eng": "An Eunpyeong-gu nature park with easy ridge trails",
+        "activities": [
+            "hike",
+            "walk"
+        ]
+    },
+    {
+        "id": 62,
+        "ko_name": "온수도시자연공원",
+        "ko": "약수터와 운동시설이 있는 서울 서남부 자연공원",
+        "eng": "A southwest Seoul nature park with springs and exercise areas",
+        "activities": [
+            "hike",
+            "sports"
+        ]
+    },
+    {
+        "id": 63,
+        "ko_name": "봉은공원",
+        "ko": "봉은사와 불교 문화재가 있는 강남 역사 공원",
+        "eng": "A Gangnam history park around Bongeunsa Temple",
+        "activities": [
+            "history",
+            "culture"
+        ]
+    },
+    {
+        "id": 64,
+        "ko_name": "올림픽공원",
+        "ko": "88 올림픽 경기장과 백제 몽촌토성이 있는 공원",
+        "eng": "A park with 1988 Olympic venues and the Baekje fortress Mongchontoseong",
+        "activities": [
+            "sports",
+            "history",
+            "picnic",
+            "culture"
+        ]
+    },
+    {
+        "id": 65,
+        "ko_name": "와룡근린공원",
+        "ko": "창덕궁 옆, 주민이 가꾼 와룡동 공원",
+        "eng": "A park next to Changdeokgung, with trees planted by residents",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 66,
+        "ko_name": "봉화산근린공원",
+        "ko": "봉수대가 복원된 중랑구 전망 좋은 언덕",
+        "eng": "A Jungnang-gu hill with a restored beacon tower and wide views",
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
+    },
+    {
+        "id": 67,
+        "ko_name": "북악산도시자연공원",
+        "ko": "한양도성 숙정문을 지나는 북악산 탐방로",
+        "eng": "Bugaksan trails past Sukjeongmun Gate, open daily except Mondays",
+        "activities": [
+            "hike",
+            "history",
+            "view"
+        ]
+    },
+    {
+        "id": 68,
+        "ko_name": "북한산국립공원",
+        "ko": "도심 속 국립공원, 바위 봉우리와 계곡이 아름다운 산",
+        "eng": "A national park inside the city with granite peaks and valleys",
+        "activities": [
+            "hike",
+            "nature",
+            "view"
+        ]
+    },
+    {
+        "id": 69,
+        "ko_name": "외국인묘지공원",
+        "ko": "한국에 기여한 외국인들이 잠든 조용한 산책 공원",
+        "eng": "A quiet park where foreigners who helped Korea are buried",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 70,
+        "ko_name": "불광근린공원",
+        "ko": "북한산 자락, 도서관이 있는 은평구 동네 공원",
+        "eng": "An Eunpyeong-gu park at the foot of Bukhansan with a library",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 71,
+        "ko_name": "불암산도시자연공원",
+        "ko": "봄 철쭉과 암벽 등반으로 유명한 노원구 산",
+        "eng": "A Nowon-gu mountain known for spring azaleas and rock climbing",
+        "activities": [
+            "hike",
+            "view"
+        ]
+    },
+    {
+        "id": 72,
+        "ko_name": "용마폭포공원",
+        "ko": "서울과 한강이 한눈에 보이는 아차산 용마봉",
+        "eng": "Yongmabong on Achasan, with views over all of Seoul and the Han River",
+        "activities": [
+            "hike",
+            "view"
+        ]
+    },
+    {
+        "id": 73,
+        "ko_name": "사육신공원",
+        "ko": "단종을 위해 목숨을 바친 사육신 묘역 공원",
+        "eng": "A park with the graves of the six loyal officials of King Danjong",
+        "activities": [
+            "history"
+        ]
+    },
+    {
+        "id": 74,
+        "ko_name": "용왕산근린공원",
+        "ko": "옛 지도에 엄지산으로 나오는 양천구 언덕 공원",
+        "eng": "A Yangcheon-gu hill park once called Eomjisan on old maps",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 75,
+        "ko_name": "사직근린공원",
+        "ko": "조선 사직단과 황학정이 있는 종로 역사 공원",
+        "eng": "A Jongno history park with the Joseon altar Sajikdan",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 76,
+        "ko_name": "우장산근린공원",
+        "ko": "숲, 예술 공간, 운동시설이 어우러진 강서구 공원",
+        "eng": "A Gangseo-gu park combining forest, arts spaces and sports facilities",
+        "activities": [
+            "walk",
+            "sports",
+            "culture"
+        ]
+    },
+    {
+        "id": 77,
+        "ko_name": "삼일근린공원",
+        "ko": "3·1운동 정신을 기리기 위해 만든 공원",
+        "eng": "A park created to honor the spirit of the March 1st Movement",
+        "activities": [
+            "history"
+        ]
+    },
+    {
+        "id": 78,
+        "ko_name": "삼청근린공원",
+        "ko": "조용한 숲길과 약수터가 있는 삼청동 공원",
+        "eng": "A Samcheong-dong park with quiet trails and a mineral spring",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 79,
+        "ko_name": "인왕산도시자연공원",
+        "ko": "화강암 바위와 한양도성이 어우러진 인왕산",
+        "eng": "Inwangsan, a rugged granite mountain along the old city wall",
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
+    },
+    {
+        "id": 80,
+        "ko_name": "상도근린공원",
+        "ko": "양녕대군 이야기가 깃든 동작구 국사봉 공원",
+        "eng": "A Dongjak-gu park on Guksabong, tied to Grand Prince Yangnyeong",
+        "activities": [
+            "walk",
+            "history"
+        ]
+    },
+    {
+        "id": 81,
+        "ko_name": "일자산근린공원",
+        "ko": "서울에서 해가 가장 먼저 뜨는 강동구 언덕",
+        "eng": "A Gangdong-gu hill with Seoul's first sunrise and an herb park",
+        "activities": [
+            "view",
+            "nature",
+            "picnic"
+        ]
+    },
+    {
+        "id": 82,
+        "ko_name": "쌍문근린공원",
+        "ko": "북한산과 도봉산 능선이 만나는 도봉구 공원",
+        "eng": "A Dobong-gu park where the Bukhansan and Dobongsan ridges meet",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 83,
+        "ko_name": "수락산도시자연공원",
+        "ko": "계곡과 폭포, 사찰이 있는 노원구 수락산",
+        "eng": "Suraksan in Nowon-gu, with valleys, waterfalls and temples",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 84,
+        "ko_name": "송파나루근린공원(석촌호수)",
+        "ko": "석촌호수 둘레를 걷는 송파 대표 산책 공원",
+        "eng": "Songpa's favorite walking park around Seokchon Lake",
+        "activities": [
+            "walk",
+            "picnic"
+        ]
+    },
+    {
+        "id": 85,
+        "ko_name": "선유도근린공원",
+        "ko": "옛 정수장을 재활용한 한강 위의 생태공원",
+        "eng": "An eco park on a Han River island, made from an old water treatment plant",
+        "activities": [
+            "nature",
+            "walk",
+            "kids"
+        ]
+    },
+    {
+        "id": 86,
+        "ko_name": "손기정체육공원",
+        "ko": "손기정 선수를 기념한 달리기 중심 체육공원",
+        "eng": "A running-focused sports park honoring marathoner Sohn Kee-chung",
+        "activities": [
+            "sports",
+            "walk"
+        ]
+    },
+    {
+        "id": 87,
+        "ko_name": "성북근린공원",
+        "ko": "서울 도심이 한눈에 보이는 성북구 언덕 공원",
+        "eng": "A Seongbuk-gu hill park with views over central Seoul",
+        "activities": [
+            "walk",
+            "view"
+        ]
+    },
+    {
+        "id": 88,
+        "ko_name": "봉제산공원",
+        "ko": "학이 알을 품은 모양의 강서구 봉제산",
+        "eng": "Bongjesan in Gangseo-gu, said to look like a crane on its eggs",
+        "activities": [
+            "hike",
+            "walk"
+        ]
+    },
+    {
+        "id": 89,
+        "ko_name": "서울창포원",
+        "ko": "130여 종 붓꽃이 피는 도봉구 테마 식물원",
+        "eng": "A Dobong-gu garden with about 130 iris varieties",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 90,
+        "ko_name": "북서울꿈의숲",
+        "ko": "벚꽃길과 단풍숲, 연못이 있는 강북의 큰 공원",
+        "eng": "A huge northern Seoul park with cherry blossoms, maples and a pond",
+        "activities": [
+            "walk",
+            "nature",
+            "picnic"
+        ]
+    },
+    {
+        "id": 91,
+        "ko_name": "서서울호수공원",
+        "ko": "옛 정수장을 바꾼 물과 재생 테마의 호수공원",
+        "eng": "A lake park on a former water plant, themed on water and renewal",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 92,
+        "ko_name": "중랑캠핑숲",
+        "ko": "가족 소풍과 캠핑을 즐기는 중랑구 숲 공원",
+        "eng": "A Jungnang-gu forest park for family picnics and camping",
+        "activities": [
+            "picnic",
+            "nature",
+            "kids"
+        ]
+    },
+    {
+        "id": 93,
+        "ko_name": "솔밭근린공원",
+        "ko": "소나무숲을 살린 강북구 생태 문화 공원",
+        "eng": "A Gangbuk-gu park built around a preserved native pine grove",
+        "activities": [
+            "walk",
+            "nature",
+            "culture"
+        ]
+    },
+    {
+        "id": 94,
+        "ko_name": "금천체육공원(관악산)",
+        "ko": "운동시설과 전망대가 있는 금천구 체육공원",
+        "eng": "A Geumcheon-gu sports park with an observatory and photo spot",
+        "activities": [
+            "sports",
+            "view"
+        ]
+    },
+    {
+        "id": 95,
+        "ko_name": "금천폭포근린공원",
+        "ko": "서울 관문의 인공폭포와 문화센터가 있는 공원",
+        "eng": "A park at Seoul's southwest gateway with an artificial waterfall",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 96,
+        "ko_name": "만수천공원(관악산)",
+        "ko": "생태연못과 약수터가 있는 금천구 동네 공원",
+        "eng": "A Geumcheon-gu park with an ecological pond and mineral spring",
+        "activities": [
+            "nature",
+            "sports"
+        ]
+    },
+    {
+        "id": 97,
+        "ko_name": "발바닥공원",
+        "ko": "방학천을 따라 만든 도봉구 생태공원",
+        "eng": "A Dobong-gu ecological park along Banghakcheon Stream",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 98,
+        "ko_name": "월천근린공원",
+        "ko": "창동 아파트 단지 사이의 작은 동네 공원",
+        "eng": "A small neighborhood park between Chang-dong apartment blocks",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 99,
+        "ko_name": "용두근린공원",
+        "ko": "지하 처리시설 위에 만든 동대문구 친환경 공원",
+        "eng": "An eco-friendly Dongdaemun-gu park built above an underground facility",
+        "activities": [
+            "sports",
+            "walk"
+        ]
+    },
+    {
+        "id": 100,
+        "ko_name": "상암근린공원",
+        "ko": "생태연못과 산책로가 있는 상암동 동네 공원",
+        "eng": "A Sangam-dong park with walking paths and an ecological pond",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 101,
+        "ko_name": "와우근린공원",
+        "ko": "마포8경 와우산의 가족 운동 공원",
+        "eng": "A family exercise park on Wausan, one of Mapo's eight scenic views",
+        "activities": [
+            "sports",
+            "kids",
+            "walk"
+        ]
+    },
+    {
+        "id": 102,
+        "ko_name": "금호근린공원",
+        "ko": "한강 전망대와 체육관이 있는 성동구 공원",
+        "eng": "A Seongdong-gu park with a gym and a Han River lookout",
+        "activities": [
+            "sports",
+            "view"
+        ]
+    },
+    {
+        "id": 103,
+        "ko_name": "달맞이근린공원",
+        "ko": "한강 야경이 아름다운 옥수동 언덕 공원",
+        "eng": "An Oksu-dong hill park famous for Han River night views",
+        "activities": [
+            "view",
+            "walk"
+        ]
+    },
+    {
+        "id": 104,
+        "ko_name": "문정근린공원",
+        "ko": "옛 철도 부지를 바꾼 송파구 녹지 공원",
+        "eng": "A green corridor in Songpa-gu built on an old railway site",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 105,
+        "ko_name": "문화예술공원",
+        "ko": "넓은 잔디밭에서 소풍하기 좋은 양재 공원",
+        "eng": "A Yangjae park with a big lawn for picnics",
+        "activities": [
+            "picnic",
+            "sports"
+        ]
+    },
+    {
+        "id": 106,
+        "ko_name": "세종로공원",
+        "ko": "광화문광장과 이어진 세종로의 도심 공원",
+        "eng": "A downtown park on Sejong-ro linked to Gwanghwamun Square",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 107,
+        "ko_name": "샘말공원(관악산근린공원 샘말지구)",
+        "ko": "관악산 자락 샘이 있는 대학동 공원",
+        "eng": "A Daehak-dong park with a spring at the edge of Gwanaksan",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    },
+    {
+        "id": 108,
+        "ko_name": "초안산생태공원",
+        "ko": "주민들이 지켜낸 자연 그대로의 생태공원",
+        "eng": "An ecological park saved by residents and kept close to nature",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 109,
+        "ko_name": "푸른수목원",
+        "ko": "2,100여 종 식물이 있는 서울시 첫 시립수목원",
+        "eng": "Seoul's first city arboretum, with about 2,100 plant species",
+        "activities": [
+            "nature",
+            "kids"
+        ]
+    },
+    {
+        "id": 110,
+        "ko_name": "서오능도시자연공원",
+        "ko": "서오릉 곁 은평구에서 가장 높은 산",
+        "eng": "Eunpyeong-gu's highest mountain, beside the royal tombs of Seooreung",
+        "activities": [
+            "hike",
+            "history"
+        ]
+    },
+    {
+        "id": 111,
+        "ko_name": "청계산도시자연공원",
+        "ko": "계곡이 맑고 역사가 깃든 서초구 청계산",
+        "eng": "Cheonggyesan in Seocho-gu, with clear streams and rich history",
+        "activities": [
+            "hike",
+            "nature",
+            "history"
+        ]
+    },
+    {
+        "id": 112,
+        "ko_name": "개화근린공원",
+        "ko": "한강이 내려다보이는 숲과 사찰의 강서구 공원",
+        "eng": "A forested Gangseo-gu park with temples and Han River views",
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
+    },
+    {
+        "id": 113,
+        "ko_name": "아차산공원",
+        "ko": "자연과 생태를 체험하는 아차산 공원",
+        "eng": "An Achasan park for experiencing nature and ecosystems",
+        "activities": [
+            "nature",
+            "walk"
+        ]
+    },
+    {
+        "id": 114,
+        "ko_name": "인능산도시자연공원",
+        "ko": "울창한 숲속 조용한 등산을 즐기는 인능산",
+        "eng": "Inneungsan, a densely forested mountain for quiet hikes",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 115,
+        "ko_name": "구룡산도시자연공원",
+        "ko": "높지 않아 오르기 쉬운 강남·서초 구룡산",
+        "eng": "Guryongsan, an easy, gentle hike on the Gangnam–Seocho border",
+        "activities": [
+            "hike"
+        ]
+    },
+    {
+        "id": 116,
+        "ko_name": "우면산도시자연공원",
+        "ko": "짧고 쉬운 등산로가 있는 서초구 우면산",
+        "eng": "Umyeonsan in Seocho-gu, with short, easy trails",
+        "activities": [
+            "hike"
+        ]
+    },
+    {
+        "id": 117,
+        "ko_name": "향림근린공원",
+        "ko": "은평구의 동네 공원",
+        "eng": "A neighborhood park in Eunpyeong-gu",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 118,
+        "ko_name": "신사근린공원",
+        "ko": "서오릉과 맞닿은 숲이 좋은 은평구 공원",
+        "eng": "A wooded Eunpyeong-gu park bordering the royal tombs of Seooreung",
+        "activities": [
+            "hike",
+            "nature"
+        ]
+    },
+    {
+        "id": 119,
+        "ko_name": "광평근린공원",
+        "ko": "광평대군 묘역을 중심으로 한 강남 공원",
+        "eng": "A Gangnam park centered on the tomb of Grand Prince Gwangpyeong",
+        "activities": [
+            "history",
+            "walk"
+        ]
+    },
+    {
+        "id": 120,
+        "ko_name": "청담근린공원",
+        "ko": "시냇물과 새소리가 있는 청담동 숲 공원",
+        "eng": "A Cheongdam-dong hill park with a stream and birdsong",
+        "activities": [
+            "walk",
+            "nature",
+            "sports"
+        ]
+    },
+    {
+        "id": 121,
+        "ko_name": "허브천문공원",
+        "ko": "허브정원과 천문대가 있는 강동구 테마 공원",
+        "eng": "A Gangdong-gu park with an herb garden and a small observatory",
+        "activities": [
+            "nature",
+            "kids",
+            "view"
+        ]
+    },
+    {
+        "id": 122,
+        "ko_name": "GTX연신849광장(구 물빛공원)",
+        "ko": "공연과 축제가 열리는 연신내역 문화 광장",
+        "eng": "A cultural plaza at Yeonsinnae Station with shows and festivals",
+        "activities": [
+            "culture"
+        ]
+    },
+    {
+        "id": 123,
+        "ko_name": "숭인근린공원",
+        "ko": "동망봉에 있는 종로구 숭인동 산책 공원",
+        "eng": "A Jongno-gu park on Dongmangsan for walks and light exercise",
+        "activities": [
+            "walk",
+            "sports"
+        ]
+    },
+    {
+        "id": 124,
+        "ko_name": "서일대뒷산공원",
+        "ko": "서일대학교 뒤 동네 산책 공원",
+        "eng": "A neighborhood hill park behind Seoil University",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 125,
+        "ko_name": "용마도시자연공원(사가정공원)",
+        "ko": "서거정의 시비가 있는 용마산 입구 공원",
+        "eng": "A park at the foot of Yongmasan with poems by Seo Geo-jeong on stone",
+        "activities": [
+            "walk",
+            "picnic",
+            "kids"
+        ]
+    },
+    {
+        "id": 126,
+        "ko_name": "문화비축기지",
+        "ko": "옛 석유비축기지를 바꾼 문화 공원",
+        "eng": "A culture park made from the old Mapo oil reserve tanks",
+        "activities": [
+            "culture",
+            "history"
+        ]
+    },
+    {
+        "id": 127,
+        "ko_name": "경춘선숲길",
+        "ko": "옛 경춘선 철길을 걷는 숲길 공원",
+        "eng": "A forest trail along the old Gyeongchun railway line",
+        "activities": [
+            "walk"
+        ]
+    },
+    {
+        "id": 128,
+        "ko_name": "율현공원",
+        "ko": "장미정원과 넓은 잔디밭이 있는 강남 세곡동 공원",
+        "eng": "A Segok-dong park with a rose garden and wide lawn",
+        "activities": [
+            "picnic",
+            "kids",
+            "nature"
+        ]
+    },
+    {
+        "id": 130,
+        "ko_name": "서울식물원",
+        "ko": "식물원과 공원이 합쳐진 마곡의 서울식물원",
+        "eng": "Seoul's first botanic park in Magok, with a unique dish-shaped greenhouse",
+        "activities": [
+            "nature",
+            "walk",
+            "kids"
+        ]
+    },
+    {
+        "id": 131,
+        "ko_name": "경의선숲길",
+        "ko": "옛 경의선 철길을 따라 걷는 6.3km 숲길",
+        "eng": "A 6.3 km linear park along the old Gyeongui railway",
+        "activities": [
+            "walk",
+            "culture"
+        ]
+    },
+    {
+        "id": 132,
+        "ko_name": "서소문역사공원",
+        "ko": "천주교 순교 성지가 있는 서소문 역사 공원",
+        "eng": "A history park on Korea's largest Catholic pilgrimage site",
+        "activities": [
+            "history"
+        ]
+    },
+    {
+        "id": 133,
+        "ko_name": "순화문화공원",
+        "ko": "서울역과 시청 사이, 새로 단장한 도심 공원",
+        "eng": "A renovated downtown park between Seoul Station and City Hall",
+        "activities": [
+            "walk",
+            "nature"
+        ]
+    }
+]

@@ -10,7 +10,16 @@
         "info": {
             "ko": "남산공원은 도심에 위치하여 서울시민에게 맑은 공기를 제공하는 자연휴식처이며 산책 꽃구경 공연관람 서울타워 남산케이블카 이용 등 다양한 활동이 가능한 대표적 휴식 여가 생활의 중심지입니다.",
             "eng": "Located in the heart of the city, Namsan Park is a natural retreat that gives Seoul residents fresh air. It is one of the city's main places for rest and leisure, with walking trails, flower viewing, performances, N Seoul Tower and the Namsan Cable Car."
-        }
+        },
+        "summary": {
+            "ko": "서울 도심 속 숲길 산책과 N서울타워, 케이블카를 즐길 수 있는 대표 공원",
+            "eng": "A central forest park with walking trails, N Seoul Tower and the cable car"
+        },
+        "activities": [
+            "walk",
+            "view",
+            "culture"
+        ]
     },
     {
         "id": 2,
@@ -23,7 +32,15 @@
         "info": {
             "ko": "길동생태공원은 생물의 서식처를 제공하고 종다양성을 증진시키며 자연생태계의 생물들을 관찰 체험할 수 있도록 하여 시민들에게 건강한 생태공간을 제공하고 환경의 중요성을 일깨워주기 위한 공간입니다.",
             "eng": "Gildong Ecological Park provides habitats for wildlife and promotes biodiversity. Visitors can observe and experience the plants and animals of a natural ecosystem, making it a healthy green space that teaches the importance of the environment."
-        }
+        },
+        "summary": {
+            "ko": "야생 동식물을 가까이서 관찰하는 생태 체험 공원",
+            "eng": "An ecological park for watching wildlife and native plants up close"
+        },
+        "activities": [
+            "nature",
+            "kids"
+        ]
     },
     {
         "id": 3,
@@ -36,7 +53,16 @@
         "info": {
             "ko": "서울대공원은 세계 각국의 야생동물들이 살아 숨 쉬는 서울동물원과 다양한 기후대의 식물들이 모여 사는 서울대공원 식물원, 자연과 사람의 특별한 이야기가 있는 테마가든, 자연 속에서의 휴식과 치유함이 있는 치유의 숲, 산림욕장, 캠핑장, 누구나 쉽게 즐기는 가족친화형 생활야구장 서울대공원 야구장, 다양한 재미와 즐거움을 주는 서울랜드, 원더파크, 플레이월드 근?현대 미술계의 흐름을 한눈에 볼 수 있는 국립현대미술관으로 구성되어 있으며, 많은 시민들의 추억과 사랑을 한 몸에 받고 있는 대한민국 대표 종합 테마파크입니다",
             "eng": "Seoul Grand Park is Korea's leading all-in-one theme park. It includes Seoul Zoo with wildlife from around the world, a botanical garden with plants from many climate zones, a theme garden, a healing forest and forest bathing area, a campsite, a family baseball field, the amusement parks Seoul Land, Wonder Park and Play World, and the National Museum of Modern and Contemporary Art. It holds many cherished memories for Seoul residents."
-        }
+        },
+        "summary": {
+            "ko": "동물원, 식물원, 놀이공원, 미술관이 모인 종합 테마공원",
+            "eng": "An all-in-one park with a zoo, botanical garden, amusement parks and an art museum"
+        },
+        "activities": [
+            "kids",
+            "nature",
+            "culture"
+        ]
     },
     {
         "id": 4,
@@ -49,7 +75,16 @@
         "info": {
             "ko": "서울숲은 한강과 중랑천이 만나고 한강-용산-남찬-청계천-서울숲-한강으로 연결되는 서울 도심을 가로지르는 녹지 축의 하나로서 중요한 역할을 하고 있으며, 자연과 함께 숨 쉬는 생명의 숲, 시민들이 함께 만든 참여의 숲, 숲과 문화가 어우러지는 서울의 대표적인 녹색쉼터입니다.",
             "eng": "Seoul Forest sits where the Han River meets Jungnangcheon Stream. It is an important part of the green corridor crossing central Seoul (Han River – Yongsan – Namsan – Cheonggyecheon – Seoul Forest – Han River). A forest full of life created together with citizens, it is one of Seoul's best-known green spaces, where nature and culture come together."
-        }
+        },
+        "summary": {
+            "ko": "한강과 중랑천이 만나는 곳의 숲과 문화가 어우러진 공원",
+            "eng": "A forest park where the Han River meets Jungnangcheon, mixing nature and culture"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "picnic"
+        ]
     },
     {
         "id": 5,
@@ -62,7 +97,17 @@
         "info": {
             "ko": "월드컵공원은 서울의 서쪽에 위치하여 1978년부터 1993년까지 15년간 서울시민이 버린 쓰레기로 만들어진 2개의 거대한 산과 넓은 면적의 평매립지를 2002 월드컵 개최와 새 천년을 기념하기 위하여 난지도 쓰레기매립장을 안정화 공원화하면서 270만㎡의 면적의 대규모 환경?생태공원으로 대표 공원인 평화의공원을 비롯하여 하늘공원 노을공원 난지천공원난지한강공원의 5개 테마공원으로 조성되었습니다.",
             "eng": "World Cup Park in western Seoul was built on the former Nanjido landfill, where Seoul's garbage was dumped from 1978 to 1993, forming two huge hills. To mark the 2002 World Cup and the new millennium, the landfill was stabilized and turned into a 2.7 million ㎡ environmental and ecological park. It has five themed parks: Peace Park, Haneul Park, Noeul Park, Nanjicheon Park and Nanji Hangang Park."
-        }
+        },
+        "summary": {
+            "ko": "쓰레기 매립지를 되살린 생태공원, 하늘공원 등 5개 테마공원",
+            "eng": "A former landfill turned eco park, with five themed areas including Haneul Park"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "picnic",
+            "view"
+        ]
     },
     {
         "id": 6,
@@ -75,7 +120,15 @@
         "info": {
             "ko": "1993. 09. 06 서울시장 방침(제1400호) 통일로변 인공폭포조성계획  1995. 05. 10 서울특별시고시 제1995-133호로 공원조성계획 결정 및 지적승인 구파발폭포 재조성 사업 추진 진행 중 [준공완료(예정): 2015. 12]",
             "eng": "In 1993 the Mayor of Seoul approved a plan to build an artificial waterfall along Tongil-ro, and the park plan was confirmed in 1995. The Gupabal Falls were later rebuilt, with completion planned for December 2015."
-        }
+        },
+        "summary": {
+            "ko": "통일로변 인공폭포 구파발폭포가 있는 동네 공원",
+            "eng": "A neighborhood park known for Gupabal Falls, an artificial waterfall on Tongil-ro"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 7,
@@ -88,7 +141,15 @@
         "info": {
             "ko": "서울시가 ‘공원녹지 확충 5개년 계획’ 에 의해 구 영등포시립병원(6동)을 이전한 후 조성한 공원으로 1997년 11월25일에 개원했다. 서울의 부도심인 영등포 지역의 상?공업 종사자 직장인 및 주민들이 휴식 및 여가를 즐길 수 있는 장소로 숲과 물을 도입하여 도심속의 오아시스와 같이 조성하였다.",
             "eng": "Built under Seoul's five-year plan to expand parks and green space, after the former Yeongdeungpo City Hospital moved away. It opened on November 25, 1997. With woods and water features, it was designed as an oasis in the city where workers and residents of the Yeongdeungpo business district can rest and relax."
-        }
+        },
+        "summary": {
+            "ko": "숲과 물놀이 시설이 있는 영등포 도심 속 쉼터",
+            "eng": "A green oasis with woods and water features in the Yeongdeungpo business area"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 8,
@@ -101,7 +162,16 @@
         "info": {
             "ko": "응봉은 옛날에는 하나의 줄기였으나 도시개발로 인해 응봉산, 대현산, 대현배수지, 금호산, 매봉산 5개로 나뉘어져 관리되고 있고, 서울시 동부공원여가센터에서 관리하는 대현산배수지공원은 배수지 상부에 조성된 공원으로 잔디광장, 걷기트랙, 테니스장, 게이트볼장 등 다양한 운동시설과 편의시설 설치되어 있어 많은 시민들이 즐겨찾습니다..",
             "eng": "Eungbong was once a single ridge, but urban development split it into five areas: Eungbongsan, Daehyeonsan, Daehyeon Reservoir, Geumhosan and Maebongsan. Daehyeonsan Reservoir Park is built on top of a water reservoir and has a lawn, a walking track, tennis and gateball courts, and other sports and visitor facilities, making it popular with residents."
-        }
+        },
+        "summary": {
+            "ko": "배수지 위에 만든 잔디밭, 산책로, 테니스장이 있는 공원",
+            "eng": "A park on top of a reservoir with a lawn, walking track and tennis courts"
+        },
+        "activities": [
+            "walk",
+            "sports",
+            "picnic"
+        ]
     },
     {
         "id": 9,
@@ -114,7 +184,14 @@
         "info": {
             "ko": "공장 이적지 공원화 사업’의 일환으로 옛 성진 유리(주)공장 터에 사업비 6억 원을 들여 조성한 뒤 1998년 6월 18일 문을 열었다. 가양택지개발지구와 가깝고 면적은 총 1980㎡로 녹지 1197㎡ 산책로 783㎡가 조성되어 있다. 주요 시설물로는 유리를 소재로 한 상징 조형물이 있으며 팔각정자와 사각 파고라(그늘막) 음수전 등의자 평의자 등이 있다.",
             "eng": "Built on the site of the former Seongjin Glass factory as part of a project to turn old factory sites into parks, it opened on June 18, 1998. Near the Gayang housing district, it covers 1,980 ㎡, including 1,197 ㎡ of green space and 783 ㎡ of walking paths. It features a glass sculpture, an octagonal pavilion, a shade pergola, a drinking fountain and benches."
-        }
+        },
+        "summary": {
+            "ko": "유리공장 터에 만든 유리 조형물과 정자가 있는 작은 공원",
+            "eng": "A small park on a former glass factory site with a glass sculpture and pavilion"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 10,
@@ -127,7 +204,15 @@
         "info": {
             "ko": "성수공원은 1996년부터 추진해온 ‘공장이적지 공원화사업’의 일환으로 삼익악기(주) 공장부지에 조성한 공원이다. 1998년 5월 준공되었으며 주요 시설물은 조경시설로 그늘시렁 1개소 돌담 2개소(251m) 산책로 등 있고 운동시설로 청소년을 위한 간이농구장이 마련되어 있다. 편의시설로는 음수대 1개소 벤치 25개소와 다목적 중앙광장이 있으며 관리시설로 공원등이 24개소가 있다.  수목은 소나무 계수나무 감나무 등 20종 2844그루가 자라고 초화류는 맥문동 수호초 등 13종 9980본이 식재되어 있다.",
             "eng": "Seongsu Park was built on the former Samick Musical Instruments factory site as part of a project, begun in 1996, to turn old factory sites into parks. Completed in May 1998, it has a pergola, stone walls, walking paths, a small basketball court for teenagers, a drinking fountain, 25 benches and a multipurpose central plaza. About 2,844 trees of 20 species, including pine, katsura and persimmon, grow here, along with 9,980 flowering plants of 13 species."
-        }
+        },
+        "summary": {
+            "ko": "악기공장 터에 만든 산책로와 농구장, 광장이 있는 공원",
+            "eng": "A park on a former instrument factory site with paths, a basketball court and a plaza"
+        },
+        "activities": [
+            "walk",
+            "sports"
+        ]
     },
     {
         "id": 11,
@@ -140,7 +225,15 @@
         "info": {
             "ko": "강동구 중앙부에 위치한 명일동은 고려 성종 11년(994년) 공용으로 출장하는 관리들의 숙박소로‘명일관'을 설치한 데서 유래하였다. 도시의 무분별한 팽창과 개발로 인한 공원용지 잠식으로 도시민들의 생활환경이 더욱 삭막해져가고 있던 중 서울시는 21세기 서울을 환경도시로 탈바꿈하고자 1996년 공원녹지확충 5개년 계획을 수립하여 추진하였다. 이 계획의 일환으로 강동구 심장부에 위치해 있으나 방치되어 있던 공원 용지를 시민을 위한 공원으로 조성하였으며, 자연성이 뛰어난 공원을 조성함으로써 도시민들에게 자연을 접할 기회를 제공하고 주민의 휴식과 정서 함양에 기여하고 있다. 반경 1km 이내에는 명일공원 길동생태공원과 같이 비교적 큰 공원이 위치하고 있다.",
             "eng": "Myeongil-dong, in central Gangdong-gu, takes its name from Myeongilgwan, an inn for traveling officials built in 994 during the Goryeo dynasty. As urban sprawl ate into park land, Seoul launched a five-year plan in 1996 to expand parks, and this neglected site in the heart of Gangdong-gu became a natural park where residents can rest and connect with nature. Larger parks such as Myeongil Park and Gildong Ecological Park are within 1 km."
-        }
+        },
+        "summary": {
+            "ko": "강동구 한가운데 자연 속 휴식을 즐기는 동네 공원",
+            "eng": "A neighborhood nature park in the heart of Gangdong-gu"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 12,
@@ -153,7 +246,15 @@
         "info": {
             "ko": "여의도 부근에는 1916년 일본군용 활주로와 격납고가 있었고 해방후에는 민간공항으로 이용하고 있었으나 1966년 대홍수로 1968년부터 3년간 윤중제방을 쌓아 오늘날의 여의도가 만들어졌다. 1971년 9월에 여의도광장을 조성 대규모 집회 행사와 자전거와 롤러를 타던 곳을 1997년 4월 10일부터 아스팔트를 걷어내고 숲과 문화의 마당이 있는 공원으로 조성했다.",
             "eng": "In 1916 Yeouido had a Japanese military runway and hangars, later used as a civilian airport after liberation. After a major flood in 1966, the Yunjung embankment was built over three years from 1968, creating today's Yeouido. Yeouido Plaza, built in 1971, hosted large rallies and was a place for cycling and roller skating. From April 1997 the asphalt was removed and the plaza was turned into a park with woods and cultural spaces."
-        }
+        },
+        "summary": {
+            "ko": "옛 여의도광장을 바꾼 도심 속 넓은 산책 공원",
+            "eng": "A large city park that replaced the old Yeouido Plaza, great for walks and cycling"
+        },
+        "activities": [
+            "walk",
+            "picnic"
+        ]
     },
     {
         "id": 13,
@@ -166,7 +267,14 @@
         "info": {
             "ko": "옛날 답십리 일대에 원말(원촌) 넘말(월촌) 간데메(중산)의 마을이 흩어져 있었는데 그 가운데 중산(中山)을 따서 간데메로 지정하였다. 동대문구는 조선시대 한성부 도성 동쪽에 위치한 비옥한 농경지와 교통의 요충지로 국왕의 친경지였던 적전과 풍년을 기원하며 제사를 지내는 선농단 한글을 창제하신 세종대왕을 기리는 세종대왕 기념관의 각종 문화재 등 선조의 숨결이 그대로 배어 있는 역사의 향기가 어린 고장이다. 서울시에서 96년 공원녹지확충 5개년계획의 일환으로 공원녹지가 부족한 동대문구의 주택밀집 지역에 위치한 전매청 창고 부지에 근린공원을 조성하게 되었다.",
             "eng": "The Dapsimni area once had three villages, Wonmal, Neommal and Gandeme (Jungsan, 'middle mountain'), and the park is named after the middle one. Dongdaemun-gu was fertile farmland and a transport hub east of the old capital, rich in heritage such as Seonnongdan, where kings prayed for good harvests, and the King Sejong Memorial Hall. In 1996, under Seoul's park expansion plan, a former tobacco monopoly warehouse site in this crowded residential area was turned into a neighborhood park."
-        }
+        },
+        "summary": {
+            "ko": "옛 마을 이름을 딴 답십리의 동네 휴식 공원",
+            "eng": "A neighborhood park in Dapsimni named after an old local village"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 14,
@@ -179,7 +287,15 @@
         "info": {
             "ko": "이곳 훈련원 터는 병사의 무술훈련 및 병서전투대형 등의 강습을 맡았던 훈련원이 있었다. 훈련원은 조선 태조 원년(1392)에 설치되어 처음에는 훈련관으로 불렀는데 태종 때 이곳으로 옮겨 청사 남쪽에 활쏘기 등 무예를 연습하고 무과시험을 보는 대청인 사청을 지었으며 세조 12년(1466)에 훈련원으로 고쳤다. 현재의 훈련원공원 및 주차장이 건설되기 이전 이곳에는 적벽돌로 장식되고 내부구조는 백두산에서 벌목되어 압록강을 따라 황해로 운반된 육송으로 지어진 목조건물이 있었다. 이 건물 철거시 회수한 목재를 가공하여 여기 안내판을 제막하는데 사용함으로써 옛 내음을 보존하고자 하였다. 1997년 6월 30일 개원했으며 잔디밭, 음수대, 안개분수 등의 조경시설과 관리실, 화장실, 벤치 등의 편익시설을 갖췄다",
             "eng": "This was the site of Hunryeonwon, the Joseon dynasty military training office where soldiers practiced martial arts and battle formations. Founded in 1392 and renamed Hunryeonwon in 1466, it had an archery hall where military exams were held. Before the park and parking lot were built, a red-brick building made of pine from Baekdusan stood here, and its wood was reused for the park's information board. The park opened on June 30, 1997, with lawns, drinking fountains, a mist fountain, restrooms and benches."
-        }
+        },
+        "summary": {
+            "ko": "조선 군사훈련 기관 훈련원 터에 만든 도심 공원",
+            "eng": "A downtown park on the site of the Joseon military training office"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 15,
@@ -192,7 +308,15 @@
         "info": {
             "ko": "1933년 맥주회사로 출발 60여년동안 약 백억병의 맥주를 생산해 온 우리나라 최대 맥주회사 중 하나인 OB맥주(주)의 최초 공장터로 97년 경기도 이천으로 공장이 이전되면서 서울시에서 공원녹지확충 5개년 계획에 따라 부지를 매입하여 97년부터 98년 7월까지 공원으로 조성하였다. 맥주제조에 이용되던 담금솥을 이 공원의 랜드마크(Land Mark) 로 남겨두었다.",
             "eng": "This was the first factory site of OB Beer, one of Korea's largest brewers, which started in 1933 and produced about 10 billion bottles of beer over 60 years. When the factory moved to Icheon in 1997, Seoul bought the land and turned it into a park by July 1998. A brewing kettle from the factory was kept as the park's landmark."
-        }
+        },
+        "summary": {
+            "ko": "OB맥주 공장 터에 만든, 맥주 담금솥이 상징인 공원",
+            "eng": "A park on the first OB Beer factory site, with a brewing kettle as its landmark"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 16,
@@ -205,7 +329,16 @@
         "info": {
             "ko": "보라매공원은 서울특별시 동작구 신대방동 395번지 대방로 219 일대인 옛날 공군사관학교 자리(현주소 신대방동 722)를 1985년 12월 20일에 인수하여 정비 후 1986년 5월 5일 개원하면서 공군사관학교 상징인 '보라매' 명칭을 이어받아 현재에 이르고 있다. 주요 시설로는 중앙트랙, 다목적운동장, 인조잔디축구장, 배드민턴장, 암벽등반장 등 체육시설과 맨발공원, 편의점, 화장실 등 각종 편익 시설도 구비되어 있다. 특히 퇴역한 비행기 8대가 전시된 에어파크는 옛 공군사관학교의 정기를 느낄 수 있으며 공원 내에는 한국 자유총연맹 서울시지부 한국청소년연맹 서울시립보라매청소년터시립발달장애인복지관 남부장애인종합복지관 동작경찰서보라매파견소 보라매안전체험관 등 11개 기관이 입주하고 있다.",
             "eng": "Boramae Park in Sindaebang-dong, Dongjak-gu, occupies the former Air Force Academy site. Taken over in December 1985 and opened on May 5, 1986, it inherited the name 'Boramae' (young falcon), the Academy's symbol. It has a central track, a multipurpose field, an artificial turf soccer field, badminton courts and a climbing wall, as well as a barefoot walking park, a convenience store and restrooms. Its Air Park displays eight retired aircraft, and 11 organizations, including youth centers, welfare centers and a safety experience center, are based in the park."
-        }
+        },
+        "summary": {
+            "ko": "공군사관학교 터에 만든 운동시설 많은 대형 공원",
+            "eng": "A large park on the old Air Force Academy site with plenty of sports facilities"
+        },
+        "activities": [
+            "sports",
+            "walk",
+            "picnic"
+        ]
     },
     {
         "id": 17,
@@ -218,7 +351,16 @@
         "info": {
             "ko": "서울어린이대공원은 53만여㎡의 넓은 공간 속에 동물원, 식물원, 놀이동산 및 다양한 공연시설과 체험공간이 가득한 어린이 가족테마공원이다. 1973년 5월 5일(제51회 어린이날) 개원한 이후 도심 속 쉼터로 시민 여러분들께 꾸준한 사랑을 받아온 어린이대공원은 이용시민들의 관람 편의성 향상을 위해 낡고 불편해진 시설을 교체하는 단계적 리모델링 사업을 통해 2009년 5월 5일 재탄생하였다. 또한, 어린이 및 가족을 대상으로 한 다양한 종류의 체험프로그램(동물학교, 생태탐방교실 등)을 상시 운영하고 있다.",
             "eng": "Seoul Children's Grand Park is a family theme park of about 530,000 ㎡ with a zoo, a botanical garden, an amusement park, performance venues and hands-on spaces. Opened on Children's Day, May 5, 1973, it was reborn on May 5, 2009 after a phased renovation of old facilities. It runs regular programs for children and families, such as animal school and nature exploration classes."
-        }
+        },
+        "summary": {
+            "ko": "동물원, 식물원, 놀이동산이 있는 가족 테마공원",
+            "eng": "A family theme park with a zoo, botanical garden and amusement rides"
+        },
+        "activities": [
+            "kids",
+            "nature",
+            "picnic"
+        ]
     },
     {
         "id": 18,
@@ -231,7 +373,15 @@
         "info": {
             "ko": "천호공원은 강동구 천호동에 위치한 공원으로 야외무대, 연못, 농구장 등 체력단련시설을 갖추고 시민들의 여가생활 및 노년층의 휴식공간으로 각광을 받고 있습니다.",
             "eng": "Cheonho Park in Cheonho-dong, Gangdong-gu, has an outdoor stage, a pond, a basketball court and fitness facilities, and is a popular place for recreation and for older residents to relax."
-        }
+        },
+        "summary": {
+            "ko": "야외무대와 연못, 운동시설이 있는 천호동 공원",
+            "eng": "A Cheonho-dong park with an outdoor stage, pond and fitness facilities"
+        },
+        "activities": [
+            "sports",
+            "culture"
+        ]
     },
     {
         "id": 19,
@@ -244,7 +394,16 @@
         "info": {
             "ko": "넓은 잔디밭과 연못 등 서구풍의 공원 모습을 느낄 수 있는 곳으로 임진왜란(1592~1598년)때 왜군이 병참기지(兵站基地)로 사용하였고 임오군란(1882년)때는 청나라 군사가 점유하였으며 갑신정변(1884년)과 러일전쟁(1904년) 그리고 1906년부터 1945년 해방 전 까지 일본인들이 군 시설 및 거주지 등으로 사용하였다. 6?25 때 UN군 및 주한미군사령부가 설치되었던 것을 1992년 서울시에서 인수하여 공원으로 조성한 것이다. 또 남산과 한강 사이에 위치해 서울시의 남북 녹지축의 연결고리로 서울시 녹지체계의 구심점이 되며 중앙공원의 성격을 띄고 있다. 전체 공원부지중 골프장이 들어 서있던 곳에 언덕 잔디 광장 연못을 위주로 개방적이고 단란한 분위기의 공원이 조성되어 서울시민들의 자유롭고 평화로운 휴식처로 각광을 받고 있다.",
             "eng": "With wide lawns and a pond, this park has a Western-style feel. The site was used as a supply base by Japanese forces during the Imjin War (1592–1598), occupied by Qing troops in 1882, and used by the Japanese for military facilities and housing from 1906 until liberation in 1945. After the Korean War it housed UN and US Forces Korea headquarters, and Seoul took it over in 1992 to build a park. Lying between Namsan and the Han River, it links Seoul's north–south green corridor. The former golf course area now has hills, lawns and a pond, making it a peaceful place to relax."
-        }
+        },
+        "summary": {
+            "ko": "넓은 잔디밭과 연못이 있는 이국적인 분위기의 공원",
+            "eng": "A park with wide lawns and a pond, with a Western-style feel"
+        },
+        "activities": [
+            "picnic",
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 20,
@@ -257,7 +416,15 @@
         "info": {
             "ko": "1992년 8월 15일 개원한 독립공원은 조국의 독립을 위해 항거하다 옥고를 치렀던 애국지사의 자주독립 정신을 후손에게 기억시키기 위해서 만들어졌습니다. 그동안 독립공원은 공원입구에 주택ㆍ상가지역이 무질서하게 자리 잡고 주요 시설이 산재되어 있어 시민들의 공원 이용에 불편이 많았으나 2007년 4월 16일부터 추진한 독립공원 재조성 사업을 통해 2009년 10월 28일 재개장하여 독립문 역사관 독립관 순국선열추념탑 등을 유기적으로 연결함과 동시에 시민이용에 불편을 초래했던 노후한 공원시설을 정비하여 공원을 방문하는 학생 관광객 시민고객들의 편의를 최대화 하였습니다. 특히 독립문은 그동안 시민들의 접근을 제한하였으나 서대문독립공원 재조성 사업으로 인하여 112년 만에 시민들에게 개방하게 되었습니다. 서대문독립공원은 역사의 현장임과 동시에 주민들의 포근한 쉼터이기도 하고 자연 속 휴식처 어울 쉼터에서는 다양한 체육시설을 이용하고 여가를 즐길 수 있으며 또한 부모와 자녀가 함께 공부를 할 수 있는 환경이 조성되어 있어 아이들이 배울 역사의 산 교육장소입니다.",
             "eng": "Opened on August 15, 1992, Independence Park honors the patriots who were imprisoned while fighting for Korea's independence. A redevelopment from 2007 to 2009 cleared disorderly buildings at the entrance and linked Independence Gate, the history hall, Dongnipgwan and the memorial tower for patriotic martyrs. Independence Gate was opened to the public for the first time in 112 years. The park is both a historic site and a cozy neighborhood retreat with sports facilities, and a living history classroom for children and parents."
-        }
+        },
+        "summary": {
+            "ko": "독립문과 서대문형무소 역사관이 있는 역사 공원",
+            "eng": "A history park with Independence Gate and the Seodaemun Prison History Hall"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 21,
@@ -270,7 +437,16 @@
         "info": {
             "ko": "낙산은 서울의 형국을 구성하던 내사산(남산 인왕산 북악산 낙산)의 하나로 풍수지리상 주산인 북악산의 좌청룡에 해당하는 산이다. 이렇게 소중한 자연환경과 문화유산을 지니고 있는 낙산은 일제의 강점기를 거쳐 현재에 이르기까지 상당한 부분 파괴 ? 소실되었고 특히 60년대 이후의 근대화 과정에서 무분별한 도시계획으로 인해 아파트와 주택이 낙산을 잠식한 채 오랜 시간 방치되어 역사적 유물로서의 제 기능을 상실하게 되었다.",
             "eng": "Naksan is one of the four inner mountains (Namsan, Inwangsan, Bugaksan and Naksan) that shaped old Seoul, and in feng shui it is the 'blue dragon' guarding the east of Bugaksan. Much of its natural and cultural heritage was damaged during Japanese rule, and after the 1960s apartments and houses spread over the mountain, leaving it neglected for a long time."
-        }
+        },
+        "summary": {
+            "ko": "한양도성을 따라 걷는 서울 동쪽 내사산 공원",
+            "eng": "One of old Seoul's four inner mountains, with walks along the city wall"
+        },
+        "activities": [
+            "walk",
+            "view",
+            "history"
+        ]
     },
     {
         "id": 22,
@@ -283,7 +459,15 @@
         "info": {
             "ko": "매헌시민의숲은 우리나라 최초로 숲 개념을 도입한 공원으로 울창한 숲을 이루고 있는 공원입니다. 매헌로를 기준으로 북측 구역에는 야외운동장, 어린이놀이터 등이 있으며 사계절 풍경이 아름다워 공원을 산책하는 시민들에게 사랑받는 공간입니다. 남측 구역에는 유격 백마부대 충혼탑과 우면산 산사태 희생자 추모비 등이 있습니다.",
             "eng": "Maeheon Citizens' Forest was Korea's first park designed around the idea of a forest, and it is thickly wooded. North of Maeheon-ro are an outdoor sports field and a playground, and the beautiful scenery in every season makes it popular for walks. The south side has a memorial tower for the Baekma guerrilla unit and a memorial to the victims of the Umyeonsan landslide."
-        }
+        },
+        "summary": {
+            "ko": "울창한 숲과 사계절 풍경이 아름다운 산책 공원",
+            "eng": "A thickly wooded park with lovely scenery in every season"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 23,
@@ -296,7 +480,15 @@
         "info": {
             "ko": "관악산은 서울시 관악구 신림동과 금천구 시흥동 독산동과 경기도 안양시 과천시에 걸쳐있다. 관악산(높이 629m)은 1973년 관악구가 영등포구에서 분리되면서 명산으로서의 산 이름이 구의 명칭이 되어 관악구의 상징이자 자랑이 되고 있으며 관악구 문화유산의 대부분이 관악산에서 비롯되었다. 1968년에 건설부 고시 제34호로 도시자연공원으로 지정된 후 2020년에 서울특별시 고시 제2020-254호로 근린공원과 도시자연공원구역으로 변경 결정되었고, 오늘날에는 수많은 서울 시민들이 즐겨 찾는 휴식처로 서울의 명소가 되었다.  관악산 정상에는 지상 레이더 관측소와 조선 태조 이성계가 서울을 도읍지로 정할 때 연주사와 원각사 두 절을 지어 화환(火患)에 대처했다고 하는 정상의 원각사와 연주암을 비롯하여 크고 작은 사찰과 암자가 있는데 아슬아슬한 벼랑 위에 자리 잡고 있는 연주대는 관악산의 모든 등산로가 집결하는 곳이다.",
             "eng": "Gwanaksan (629 m) spans Gwanak-gu and Geumcheon-gu in Seoul and Anyang and Gwacheon in Gyeonggi-do. When Gwanak-gu became a separate district in 1973, it was named after the mountain, which is the source of most of the district's cultural heritage. Designated an urban nature park in 1968, it is now one of Seoul's most popular places to unwind. The summit has a radar station and several temples and hermitages, including Yeonjuam. Yeonjudae, perched on a cliff, is where all the hiking trails meet."
-        }
+        },
+        "summary": {
+            "ko": "서울 시민이 즐겨 찾는 등산 명소, 관악산",
+            "eng": "Gwanaksan, one of Seoul's most popular mountains for hiking"
+        },
+        "activities": [
+            "hike",
+            "view"
+        ]
     },
     {
         "id": 24,
@@ -309,7 +501,15 @@
         "info": {
             "ko": "효창원(孝昌園)은 본래 조선조 22대 정조대왕(正祖大王)의 장남인 문효세자(文孝世子)와 그의 생모(生母)인 의빈(儀嬪) 성(成)씨와 순조(純祖)의 후궁 숙의(淑儀) 박(朴)씨 및 영온 옹주(永溫翁主)의 묘가 안장되었으나 일제의 간교하에 사적(史蹟)의 격하를 위해 1924년 경성부가 효창원 일부를 공원으로 개발하고 1940년 총독부고시 제208호에 의해 공원으로 지정되었다. 일제 말기 세자 묘를 경기도 고양시 소재 서삼릉(西三陵)에 강재로 옮김에 따라 효창원은 효창공원이 되었다.  광복과 더불어 환국한 임시정부 주석인 백범(白凡) 김구(金九)선생이 조국 광복을 위해 기꺼이 목숨을 바친 이봉창(李奉昌) 윤봉길(尹奉吉) 백정기(白貞基) 의사(義士)의 유해와 안중근(安重根)의사의 가묘(假墓)를 1946년 7월 효창공원에서 국민장(國民葬)으로 지금의 삼의사 묘역에 안장하였고 1948년 9월에는 중국 땅에서 순국한 임시정부 의장과 주석을 지낸 이동녕(李東寧) 국무원비서장(國務院秘書長)을 지낸 차이석(車利錫)선생의 유해와 군무부장(軍務部長)을 역임하고 귀국 후 서거한 조성환(曺成煥)선생을 지금의 임정요인 묘역에 안장시켰다. 1949년 6월에는 김구선생이 흉탄에 쓰러지자 그해 7월 5일 국민장으로 공원 서북쪽 언덕에 안장하였다. 이후 이 일대가 독립운동에 앞장선 선열들의 묘역으로 자리 잡게 되었다.  1978년 3월 10일 효창공원 순국선열추모위원회가 발족된 후 임시정부 수립일인 4월 13일을 7위선열 합동추모제로 매년 봉행되고 있으며 1988년 11월 정부주도하에 효창공원 정비공사가 추진되어 의열사(義烈祠)와 창열문(彰烈門)이 건립되었고 1989년 6월에는 사적제330호로 지정되었다. 현재 효창공원에는 선열묘역과 공원관리사무소 어린이놀이터 배드민턴장 체육시설등의 편의시설과 반공투사위령탑 원효대사상 백범기념관 대한노인회등이 자리 잡고 있다.",
             "eng": "Hyochangwon was originally the burial ground of Crown Prince Munhyo, son of King Jeongjo, along with his mother and other royal family members. To downgrade the site, the Japanese colonial government turned part of it into a park in 1924, and the royal tombs were moved to Seosamneung near the end of colonial rule. After liberation, Kim Gu laid to rest independence martyrs Lee Bong-chang, Yun Bong-gil and Baek Jeong-gi here in 1946, along with a symbolic tomb for Ahn Jung-geun. Leaders of the Provisional Government followed, and Kim Gu himself was buried here in 1949. Designated Historic Site No. 330 in 1989, the park also has a playground, badminton courts, sports facilities and the Kim Koo Museum."
-        }
+        },
+        "summary": {
+            "ko": "독립운동가 묘역과 백범 기념관이 있는 역사 공원",
+            "eng": "A history park with independence martyrs' graves and the Kim Gu Memorial Hall"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 25,
@@ -322,7 +522,15 @@
         "info": {
             "ko": "2026년 현재 국립서울현충원에는 국가원수, 독립유공자 등 200,935분을 안장하고 있다.",
             "eng": "An ecological park on the slopes of Gwanaksan."
-        }
+        },
+        "summary": {
+            "ko": "관악산 자락의 작은 생태공원",
+            "eng": "A small ecological park on the slopes of Gwanaksan"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 26,
@@ -335,7 +543,15 @@
         "info": {
             "ko": "개운산공원은 1940년 3월 12일 지정된 마을동산 성격의 산지형 공원이다. 돈암동 안암동 종암동 등으로 둘러 쌓여 있으며 성신여자대학교와 고려대학교가 인접하여 있고 면적은 297926㎡이며 공원인근에는 개운산스포츠센터가 위치하고 있다. 산 형세는 자연스런 형태로 힘들지 않게 산책할 수 있으며 운동장이 있어 축구 게이트볼 배드민턴 테니스 등 운동을 할 수 있다. 전에는 아까시나무와 현사시나무가 많았으나 도시환경림 조성으로 불량수목을 제거하고 잣나무 참나무류 팥배나무 산벚나무 등 많은 수목 등이 자라고 있다. 개운산은 나라의 운명을 새롭게 열었다는 뜻의 개운사 절이 있어 붙여진 이름이다. 또 안암동에 있어‘안암산’으로 종암1동의 진씨(陳氏) 성을 가진 사람의 채석장이 있어‘진석산(陳石山)’으로도 불리운다. 공원내에는 향토수목 32종 3290주가 식재되어 있어 자연학습관찰로를 조성하여 어린이 및 학생들이 이용하고 있다. 개운산운동장에는 2003년에 66m의 지압보도와 정자 및 핸드레일을 설치하고 주변에 나무를 심어 가족이 함께 운동과 휴식을 겸할 수 있는 공원으로 많은 시민들이 이용한다.",
             "eng": "Gaeunsan Park is a hillside park designated on March 12, 1940, surrounded by Donam-dong, Anam-dong and Jongam-dong and close to Sungshin Women's University and Korea University. Covering 297,926 ㎡, it has gentle walking trails and a sports ground for soccer, gateball, badminton and tennis. It is named after Gaeunsa Temple, meaning 'opening a new destiny for the nation'. A nature study trail with 3,290 native trees of 32 species is used by children and students, and an acupressure path and pavilion were added in 2003."
-        }
+        },
+        "summary": {
+            "ko": "완만한 산책로와 운동장이 있는 성북구 언덕 공원",
+            "eng": "A Seongbuk-gu hillside park with gentle trails and sports grounds"
+        },
+        "activities": [
+            "walk",
+            "sports"
+        ]
     },
     {
         "id": 27,
@@ -348,7 +564,15 @@
         "info": {
             "ko": "개웅산공원은 서울시 개봉동 일대와 오류동에 인접한 개웅마을의 지형이 움푹 들어간 관계로 난리 때마다 총탄이 개웃개웃 피해 가서 개웅마을이라 불리고 산 이름도 붙여졌다고 한다. 서울시의 오류동과 개봉동 경계에 위치하고 능선이 세 방향으로 뻗어 내려 삼각형 모양을 이루고 있는 산으로서 산 전체가 단풍나무 아까시나무 소나무 참나무 등 다양한 식생이 잘 보존된 전형적인 자연상태의 공원이다.  연간 100000여 명의 시민들이 개웅산을 이용하고 있으며 등산로 주변에 약수터와 배드민턴장 체력단련장 허리 돌리기 등 운동기구와 의자 등 휴게시설이 등산로 곳곳에 설치되어 많은 시민들로부터 좋은 반응을 얻고 있다. 매년 이용시민의 수가 늘어남에 따라 2006년에 쾌적하고 아름다운 공원으로 조성하였다.",
             "eng": "Legend says Gaeung village, tucked into a hollow near Gaebong-dong and Oryu-dong, got its name because bullets always seemed to swerve past it in times of war, and the mountain was named after it. The triangular mountain on the border of Oryu-dong and Gaebong-dong is a well-preserved natural park with maples, pines, oaks and other trees. About 100,000 people visit each year, using its springs, badminton courts, exercise equipment and benches. It was improved in 2006 as visitor numbers grew."
-        }
+        },
+        "summary": {
+            "ko": "단풍나무, 소나무 숲이 잘 보존된 구로구 자연공원",
+            "eng": "A well-preserved nature park in Guro-gu with maple and pine woods"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 28,
@@ -361,7 +585,15 @@
         "info": {
             "ko": "경희궁(慶熙宮)은 조선 후기의 이궁(離宮)이었다. 1617년(광해군 9)부터 짓기 시작하여 1623년(광해군 15)에 완성 하였다. 경희궁의 처음 명칭은 경덕궁(慶德宮)이었으나 원종의 시호인 경덕(敬德)과 같은 발음이라 하여 1760년(영조 36) 경희궁으로 바뀌었다. 경희궁은 도성의 서쪽에 있다고 하여 서궐(西闕)이라고도 불렀는데 이는 창덕궁과 창경궁을 합하여 동궐(東闕)이 라고 불렀던 것과 대비되는 별칭이다. 인조 이후 철종에 이르기까지 10대에 걸쳐 임금들이 경희궁에 머물렀는데 특히 영조는 치세의 절반을 이곳에서 보냈다. 경희궁에는 정전인 숭정전을 비롯하여 편전인 자정전 침전인 융복전 회상전 등 100여 동의 크고 작은 건물이 있었다. 그러나 일제가 대한제국을 강점하면서 경희궁은 수난의 역사를 맞이하였다. 1910년 일본인 학교였던 경성중학교가 들어서면서 대부분의 궁궐 건물이 헐려 나갔고 그 면적도 절반 정도로 축소되어 궁궐의 모습을 잃어버렸다. 서울특별시에서는 경희궁지에 대한 발굴을 거쳐 숭정전 등 정전 지역을 복원하여 2002년부터 시민들에게 공개하고 있다.",
             "eng": "Gyeonghuigung was a secondary royal palace of the late Joseon dynasty, built between 1617 and 1623. Originally called Gyeongdeokgung, it was renamed in 1760. It was also called Seogwol ('West Palace'), in contrast to Changdeokgung and Changgyeonggung, the 'East Palaces'. Ten kings stayed here, and King Yeongjo spent half his reign at the palace, which once had about 100 buildings. During Japanese rule a Japanese school was built on the site in 1910, most buildings were torn down and the palace shrank by half. After excavation, Seoul restored the main hall area, Sungjeongjeon, and opened it to the public in 2002."
-        }
+        },
+        "summary": {
+            "ko": "조선 후기 궁궐 경희궁을 둘러보는 역사 공원",
+            "eng": "A late Joseon royal palace you can walk around in central Seoul"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 29,
@@ -374,7 +606,15 @@
         "info": {
             "ko": "동작구 동작동에 위치한 국립현충원은 국가와 민족을 위해 희생하신 순국선열과 호국영령들이 잠들어 있는 국립묘지이다.\n2026년 현재 국립서울현충원에는 국가원수, 독립유공자 등 200,935분을 안장하고 있다.",
             "eng": "Located in Dongjak-dong, Dongjak-gu, the Seoul National Cemetery is the resting place of patriots and fallen soldiers who sacrificed their lives for the nation. As of 2026, 200,935 people are buried here, including heads of state and independence activists."
-        }
+        },
+        "summary": {
+            "ko": "나라를 위해 희생한 분들이 잠든 국립묘지",
+            "eng": "The national cemetery honoring patriots and fallen soldiers"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 30,
@@ -387,7 +627,15 @@
         "info": {
             "ko": "휴식공간 양천구 신정동과 구로구 고척동 일대의 옛지명인 부평군 계남면의 지명을 따서 계남공원으로 명명되었으며 계남은 계양산의 남쪽에 위치하였다는 뜻으로 전해진다. 계남공원내 정랑고개는 양천구청에서 금옥여중 고등학교로 넘어가는 고개를 말한다. 정확한 이름과 유래는 알 수가 없으나 사람들은 이 고개를 정릉 정랑 정녕 등으로 제각기 부르고 있다. 옛날 장안에서 인천까지 걸어가는 지름길로서 넘은 첫고개이며 그 옆은 성넘어라 부르고 있다. 그런데 사람들은 정랑고개가 옛날 신기(신트리)마을 근처에 있다하여『신트리고개』라고 부르는 사람도 있다.",
             "eng": "Gyenam Park is named after Gyenam-myeon, the old name for the area around Sinjeong-dong (Yangcheon-gu) and Gocheok-dong (Guro-gu), meaning 'south of Gyeyangsan'. Inside the park is Jeongnang Pass, which leads from the Yangcheon-gu Office to Geumok Girls' Middle and High School. Its exact name and origin are unknown, but it was the first pass on the shortcut from old Seoul to Incheon, and some call it Sinteuri Pass after a nearby village."
-        }
+        },
+        "summary": {
+            "ko": "옛 정랑고개가 있는 양천구 동네 공원",
+            "eng": "A Yangcheon-gu neighborhood park with the old Jeongnang Pass"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 31,
@@ -400,7 +648,15 @@
         "info": {
             "ko": "1988년 12월에 조성한 구로구의 유일한 종합공원으로 도서관 체육센터 경로당 축구장 테니스장 배드민턴장 광장 야외무대 시설이 있으며 연평균 50000명이 이용하고 있다.   공원 전체 면적 중 약 25000㎡가 임야 상태로 보존되어 있고 산책로 주변에는 운동시설이 있으며 고척도서관은 1988년 12월에 개관하여 176000권의 장서와 864개 좌석을 보유하고 운영 중에 있다. 또한 1993년 12월에 개원한 구로구민체육센터는 실내 수영장 체력단련장 에어로빅장 체육관 등을 갖추고 지역주민들의 건강증진과 생활체육 활성화 공간으로 이용하고 있다.",
             "eng": "Built in December 1988, this is Guro-gu's only general park, with a library, a sports center, a senior center, soccer, tennis and badminton courts, a plaza and an outdoor stage, used by about 50,000 people a year. About 25,000 ㎡ is preserved as forest, with exercise equipment along the walking paths. Gocheok Library holds 176,000 books and 864 seats, and the Guro District Sports Center (opened 1993) has an indoor pool, a gym, an aerobics room and a sports hall."
-        }
+        },
+        "summary": {
+            "ko": "도서관, 체육센터, 운동장이 모인 구로구 종합 공원",
+            "eng": "Guro-gu's main park with a library, sports center and courts"
+        },
+        "activities": [
+            "sports",
+            "culture"
+        ]
     },
     {
         "id": 32,
@@ -413,7 +669,15 @@
         "info": {
             "ko": "프랑스와 수교 100주년이 되는 1986년에 기념 사업의 하나로 파리에 서울광장을 서울에 파리광장을 각각 조성하기로 하고 이에 목동 신시가지의 제2근린공원을 파리공원으로 조성하여 공원 일부를 파리광장으로 꾸몄다. 파리공원은 상징성과 편익성을 갖춘 공원이다. 주요시설로는 서울광장 연못 파리광장이 있고 한국과 프랑스가 어우러지는 개념으로 한불마당을 조성하였다. 서울광장에는 삼태극문양으로 바닥을 포장하고 벽화 및 벽천을 설치하였다. 파리광장은 프랑스 양식의 무늬화단을 조성하여 기념광장의 특성을 살리고 계절에 따라 다양한 화초를 심어 경관 조성 및 교육적 효과를 연출하고 있다.",
             "eng": "To mark 100 years of diplomatic relations between Korea and France in 1986, a Seoul Plaza was built in Paris and a Paris Plaza in Seoul. A park in the new Mok-dong district became Paris Park, with part of it laid out as Paris Plaza. Its main features are Seoul Plaza, a pond, Paris Plaza and a Korea–France garden. Seoul Plaza is paved with a three-color taegeuk pattern and has a mural and wall fountain, while Paris Plaza has French-style patterned flower beds planted with seasonal flowers."
-        }
+        },
+        "summary": {
+            "ko": "한불 수교 100주년을 기념해 만든 목동 공원",
+            "eng": "A Mok-dong park marking 100 years of Korea–France relations"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 33,
@@ -426,7 +690,16 @@
         "info": {
             "ko": "공원 주위에는 서울 기념물 제11호인 허가바위가 있고 공원 내에는 전설이 깃든 광주바위와 허준 선생이 앉아서 병자를 진료하는 인자한 모습의 동상 그리고 호수 정자 어린이 놀이 시설이 있으며 인근 주민들의 휴식공간으로 이용되고 있다. 또한 주변에 허준박물관과 한강시민공원이 있어 인근 주민들에게 많은 사랑을 받고 있다. 그리고 7월부터 10월까지 건강 약초교실이 매주 일요일 2시부터 5시까지 운영되어 한방비누 만들기 등 다양한 한방체험을 할 수 있다.",
             "eng": "Near the park is Heogabawi Rock (Seoul Monument No. 11), and inside are the legendary Gwangju Rock, a statue of the physician Heo Jun kindly treating a patient, a lake, a pavilion and a playground. The Heo Jun Museum and the Han River park are nearby. From July to October, herbal medicine classes, such as herbal soap making, are held every Sunday from 2 to 5 p.m."
-        }
+        },
+        "summary": {
+            "ko": "허준 동상과 호수, 한방 체험이 있는 공원",
+            "eng": "A park with a statue of Heo Jun, a lake and herbal medicine classes"
+        },
+        "activities": [
+            "culture",
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 34,
@@ -439,7 +712,16 @@
         "info": {
             "ko": "서대문구 연희동 산 118번지 일대에 있는 산지형 근린공원으로서 연접 연희 시범아파트가 노후되어 아파트 10개동을 철거하고 공원 및 실내체육관을 조성하였다. 인왕산에서 안산으로 이어진 산줄기는 안산 서쪽으로 서대문구청을 감싸고 모래내의 남쪽으로 연하여 연희 1동의 104.3m 봉우리 등을 형성하고 있으며 「대동여지도」에 보면 104고지 지맥 남쪽에 옛 연희궁(衍禧宮)이 표시되어 있다. 궁동공원과 연접한 이른바 104고지라고 불리우는 이곳은 6.25전쟁 중 인천상륙작전 후 서울수복을 위한 격전지로 유명하며 성산 회관 뒷길로 50m쯤 올라가면 '海兵隊一0四高地戰績碑'라고 새겨진 기념비가 새워져 있다.",
             "eng": "A hillside park around Yeonhui-dong in Seodaemun-gu, built with an indoor gym after ten aging buildings of the Yeonhui apartments next door were demolished. The ridge running from Inwangsan through Ansan forms a 104.3 m peak here, and old maps show the former Yeonhuigung Palace south of it. Known as Hill 104, it was the site of fierce fighting to recapture Seoul after the Incheon Landing in the Korean War, and a Marine Corps memorial stands about 50 m up the path behind Seongsan Hall."
-        }
+        },
+        "summary": {
+            "ko": "한국전쟁 격전지 104고지가 있는 연희동 언덕 공원",
+            "eng": "A Yeonhui-dong hill park on Hill 104, a Korean War battle site"
+        },
+        "activities": [
+            "walk",
+            "history",
+            "view"
+        ]
     },
     {
         "id": 35,
@@ -452,7 +734,16 @@
         "info": {
             "ko": "궁산은 파산 성산 관산 진산 등 다양한 명칭이 있으며 옛날 백제의 양천 고성지와 조선시대 화가인 ‘겸재 정선’이 양천 현감으로 재임하며 그림을 그렸던 소악루 양천 향교가 위치하고 있다. 궁산은 임진왜란 때 의병들의 집결장소였으며 한국전쟁 때도 국군이 주둔했던 군사적으로 중요한 전략 요충지였다. 그리고 자연생태가 다양한 탐방코스를 걸으며 숲해설가로부터 숲 속의 식물 곤충 동물 등 생태해설을 들으며 자연놀이도 즐길 수 있는 자연체험교실이 7월부터 12월까지 매월 넷째 주 토요일 오전 10시부터 12시까지 궁산에서 운영되고 있어 지역주민들로부터 많은 호응을 받고 있다.",
             "eng": "Gungsan, also known by several other names, is home to the site of an ancient Baekje fortress, Soakru Pavilion, where the painter Jeong Seon worked while serving as Yangcheon magistrate, and Yangcheon Hyanggyo, a Confucian school. It was a rallying point for volunteer soldiers during the Imjin War and a strategic military position in the Korean War. From July to December, nature classes with forest guides are held on the fourth Saturday of each month from 10 a.m. to noon."
-        }
+        },
+        "summary": {
+            "ko": "겸재 정선의 소악루와 양천향교가 있는 역사 공원",
+            "eng": "A history park with Soakru Pavilion and Yangcheon Hyanggyo school"
+        },
+        "activities": [
+            "history",
+            "culture",
+            "view"
+        ]
     },
     {
         "id": 36,
@@ -465,7 +756,15 @@
         "info": {
             "ko": "옛날에 수목이 우거지고 까치가 많다고 붙여진 까치고개가 있어 까치산공원으로 명명하였으며 2005년 6월 도로 개설로 인해 끊어졌던 공원에 2개의 아치형 생태 다리가 세워져 관악산까지 산책로가 연결되어있다.",
             "eng": "Named after Kkachi ('magpie') Pass, which was once thickly wooded and full of magpies. In June 2005, two arched eco-bridges were built to reconnect the park after a road split it, linking the walking trail all the way to Gwanaksan."
-        }
+        },
+        "summary": {
+            "ko": "생태다리로 관악산까지 이어지는 산책 공원",
+            "eng": "A park whose eco-bridges link its trail all the way to Gwanaksan"
+        },
+        "activities": [
+            "walk",
+            "hike"
+        ]
     },
     {
         "id": 37,
@@ -478,7 +777,15 @@
         "info": {
             "ko": "공원개요 꿩고개공원은 자연환경이 뛰어나지만 지형?경사 등 제반 여건이 시설 설치에 많은 제약을 주고 있다. 또 인접한 방화근린공원은 이용 중심 공원으로 다양한 시설을 갖추고 있다. 따라서 꿩고개 공원은 이용 중심으로 조성하기보다는 생태적으로 최소한의 시설을 설치하고 기존의 생물종을 보호하기 위한 생물 서식 공간 및 소동물 이용 통로 등을 조성하는 방향으로 추진할 계획이다. 일부 산림이 훼손된 지역에 게이트 볼장과 정자 등을 신설하여 인근 주민들이 운동과 휴식을 함께 할 수 있도록 하였으며 지압로 건강 체육시설 약수터음수전 등 건강을 위한 다양한 시설도 이용할 수 있다.",
             "eng": "Kkwonggogae Park has an excellent natural environment, but its terrain and slopes limit construction. The neighboring Banghwa Park already has many facilities, so this park is being developed ecologically, with minimal facilities and habitats and wildlife passages to protect existing species. A gateball court and pavilion were added in a damaged forest area, along with an acupressure path, fitness equipment and a spring."
-        }
+        },
+        "summary": {
+            "ko": "자연을 그대로 살린 강서구 생태 공원",
+            "eng": "An ecological park in Gangseo-gu kept close to its natural state"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 38,
@@ -491,7 +798,15 @@
         "info": {
             "ko": "대방동 아파트 숲 사이에 위치한 노량진공원은 1940년 공원으로 지정되었으며, 다목적운동장, 테니스장, 배드민턴장, 조깅트랙 등의 운동시설 및 인공폭포, 공군충혼탑, 오솔길, 화장실, 주차장 등이 있어 생활체육과 여가를 즐길 수 있는 공원이다.",
             "eng": "Set among apartment blocks in Daebang-dong, Noryangjin Park was designated in 1940. It has a multipurpose field, tennis and badminton courts, a jogging track, an artificial waterfall, an Air Force memorial tower, woodland paths, restrooms and parking, making it a good place for sports and leisure."
-        }
+        },
+        "summary": {
+            "ko": "운동장, 테니스장, 인공폭포가 있는 동작구 공원",
+            "eng": "A Dongjak-gu park with a sports field, tennis courts and an artificial waterfall"
+        },
+        "activities": [
+            "sports",
+            "walk"
+        ]
     },
     {
         "id": 39,
@@ -504,7 +819,15 @@
         "info": {
             "ko": "이 지역 지명에 따라 명명하였으며 1998년 조성이래 많은 시민들의 소중한 쉼터로 자리매김하고 있다. 답십리 명칭의 유래에 대해서는 여러 가지 전설이 있는데 조선 왕조 초기 무학대사가 왕도를 정하려고 이곳을 밟은 데서 유래했다는 설과 도성 즉 동대문으로부터 십 리 떨어진 거리에 있어 붙여진 것이라는 설도 있고 들이 넓어 답십리라 붙여졌다는 설 왕이 일년에 한차례씩 농민들의 고통을 체험하고자 논둑을 밟으며 모내기를 하였다는 것에서 지어진 것이라는 설 등이 있는데 어느 것이 정설인지는 확실하지 않다. 다양한 체육시설 골프연습장과 종합체육시설을 비롯하여 배드민턴장 등 각종 체력단련시설이 설치되어 건강 증진을 위한 시설들이 조성되어 있고 문화와 관련한 다양한 프로그램이 진행되고 있으며 구름다리로 연결된 숲 속의 산책로는 주민들에게 편안한 휴식처를 제공하고 있다.",
             "eng": "Named after the area, the park has been a valued resting place since it opened in 1998. There are several stories about the name Dapsimni: that the monk Muhak walked ('dap') here while choosing the capital, that it lies ten 'ri' from Dongdaemun Gate, that its fields were wide, or that the king planted rice here once a year to share farmers' hardships. The park has a golf practice range, a sports complex, badminton courts and fitness facilities, hosts cultural programs, and has forest trails linked by a suspension bridge."
-        }
+        },
+        "summary": {
+            "ko": "골프연습장과 체육시설이 있는 답십리 동네 공원",
+            "eng": "A Dapsimni park with a golf practice range and sports facilities"
+        },
+        "activities": [
+            "sports",
+            "walk"
+        ]
     },
     {
         "id": 40,
@@ -517,7 +840,15 @@
         "info": {
             "ko": "국수봉이라고도 불렸던 높이 293m의 나지막한 산으로 산 모양이 늙은 할미와 같다 하여 할미산으로 불리다가 태종의 헌릉을 모신 후 어명으로 대모산으로 고쳤다고 한다. 예부터 전해 내려오는 구전에 의하면 산 모양이 여승의 앉은 모습과 같다 하는 설과 여자의 앞가슴 모양과 같다 하여 대모산이라는 설이 있으며 이 산에는 불국사(약사절)를 비롯하여 수질 좋은 약수터가 있고 산 입구에는 각종 희귀 나무로 가꾸어진 자연 학습장이 있어 학생들의 야외 교육장 및 주민들의 산책로로 사랑받고 있다.",
             "eng": "A low 293 m mountain once called Guksubong. It was known as Halmisan ('old woman mountain') for its shape, and was renamed Daemosan by royal order after King Taejong's tomb, Heolleung, was built here. Other legends say it looks like a seated nun. The mountain has Bulguksa Temple, springs with good water, and a nature study area with rare trees at its entrance, popular for school field trips and walks."
-        }
+        },
+        "summary": {
+            "ko": "헌릉이 있는 강남의 낮은 산, 걷기 좋은 등산 코스",
+            "eng": "A low Gangnam mountain near Heolleung, with easy hiking trails"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 41,
@@ -530,7 +861,14 @@
         "info": {
             "ko": "사적 제354호로 서울 최초의 근대 공원이다. 조선 세조 13년에 원각사로 건립하였던 것을 고종 34년인 1897년 도지부 고문인 영국인 브라운에 의해 공원으로 조성되어 1920년에 공원으로 개원하였다. 1919년 3. 1 운동의 발상지로 처음으로 독립 선언문을 낭독하고 독립만세를 외친 우리민족의 독립 정신이 살아 숨쉬는 유서 깊은 곳이다. 1992년 5월 28일 공원 명칭을 파고다공원에서 탑골공원으로 개정하여 오늘에 이르고 있다. 주요 시설로는 독립운동 봉화에 불을 당겼던 팔각정을 중심으로 국보 제2호인 원각사지 10층 석탑 국보 제3호인 원각사비 등의 문화재와 3.1운동 기념탑 3.1운동 벽화 의암 손병희 선생의 동상 한용운 선생 기념비 등이 있다. 2001년 3월1일부터 탑골공원 재정비 사업을 추진 2002년 3월2일에 완료하였으며 총 19억 원의 예산을 투입하여 우물을 복원하고 손병희 선생 동상 및 3.1운동 기념탑을 기념광장으로 옮기는 등 시설물을 재배치하여 복잡한 공간형태를 단순화함과 함께 공간에 질서를 부여하여 사적지다운 경건한 분위기를 느낄 수 있도록 했다.",
             "eng": "Tapgol Park (Historic Site No. 354) is Seoul's first modern park. Built on the site of Wongaksa Temple from 1467, it was laid out as a park in 1897 by the British adviser John McLeavy Brown and opened in 1920. It is where the March 1st Movement began in 1919, with the first public reading of the Declaration of Independence. Renamed from Pagoda Park in 1992, it contains the Palgakjeong pavilion, the ten-story stone pagoda of Wongaksa (National Treasure No. 2), the Wongaksa stele (National Treasure No. 3), a March 1st Movement monument and murals, and statues and memorials of Son Byeong-hui and Han Yong-un. A 2001–2002 renovation restored the well and rearranged the monuments to give the site a solemn atmosphere."
-        }
+        },
+        "summary": {
+            "ko": "3·1운동이 시작된 서울 최초의 근대 공원",
+            "eng": "Seoul's first modern park, where the March 1st Movement began"
+        },
+        "activities": [
+            "history"
+        ]
     },
     {
         "id": 42,
@@ -543,7 +881,15 @@
         "info": {
             "ko": "용왕산의 동쪽 능선 끝이 안양천에 닿아 있는데 이 안양천을 따라 남쪽으로 내려가서 구로구와의 경계지점에 이르면 칼산의 능선을 만나게 된다. 양천구에 있는 산들은 대체로 산세가 둥근편 인데 비해 칼산은 안양천의 오랜 침식작용으로 인해 동쪽 부분은 벼랑처럼 깎여 길게 급경사를 이루고 있는데 산정상이 칼날처럼 형성되었다 하여 ′칼산′이라고 부른다. - 칼산이란 이름은 자연 형태 그대로 우리말로 표현된 산 이름입니다. 용왕산과 칼산은 안양천을 따라 양천동편 좌우로 마주보고 있기에 양천을 수호(守護)하는 관문처럼 한 쪽에는용왕이 또 다른 쪽에는 칼로써 수문장(守門將)이 되어 양천을 지키는 형상이라 하겠다. 그러나 최근 칼산이라는 명칭이 부르기에 섬뜩하고 혐오스럽다는 의견으로 인해 지역 공공시설과 동일한 '갈산'으로 개정되었다. - 주변에 차량기지창과 신정제2유수지가 있고 목동 신시가지 아파트가 가까워 도심속의 근린공원으로 자리잡고 있어 인근 주민들의 산책로로 이용되고 있다.",
             "eng": "Along Anyangcheon Stream, at the border with Guro-gu, lies a ridge whose eastern side was cut into a long cliff by the stream, giving it a blade-like peak. It was called Kalsan ('knife mountain'). Facing Yongwangsan across the stream, the two were said to guard Yangcheon like gatekeepers. Because the name felt unpleasant to some, it was changed to Galsan. Close to a train depot and the Mok-dong apartments, it is a popular walking park for local residents."
-        }
+        },
+        "summary": {
+            "ko": "안양천을 따라 이어지는 양천구 산책 공원",
+            "eng": "A Yangcheon-gu park along Anyangcheon Stream"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 43,
@@ -556,7 +902,15 @@
         "info": {
             "ko": "조선조 병자호란때 임경업 장군이 개롱리에서 갑옷을 입고 투구봉에서 투구를 쓴 후 마산(천마산)에서 나온 용마를 타고 싸움에 출전하였다고 전해진다. 천마산은 송파구 마천동 산 1번지 1호 마천동과 하남시 사이에 위치하고 있으며 등산코스에는 150개의 계단이 설치되어 있고 최근에는 이용객의 안전을 위한 난간을 추가로 설치하였고 산 정상에서는 마천동과 거여동은 물론 송파구 일대가 한눈에 들어와 전망이 뛰어나고 씨랜드 화재사고로 희생된 어린이들의 넋을 달래고 사고방지를 위하여 어린이 안전교육장이 설치되어 있다.",
             "eng": "Legend says that during the Qing invasion of 1636, General Im Gyeong-eop put on his armor at Gaerong-ri and his helmet at Tugubong, then rode into battle on a dragon horse from Masan (Cheonmasan). Cheonmasan lies between Macheon-dong in Songpa-gu and Hanam, with 150 steps and safety railings on the trail. The summit offers wide views over Songpa-gu, and there is a children's safety education center in memory of the children who died in the Sealand fire."
-        }
+        },
+        "summary": {
+            "ko": "송파구가 한눈에 보이는 천마산 공원",
+            "eng": "A Cheonmasan park with wide views over Songpa-gu"
+        },
+        "activities": [
+            "hike",
+            "view"
+        ]
     },
     {
         "id": 44,
@@ -569,7 +923,15 @@
         "info": {
             "ko": "도곡공원은 산지형 공원으로 논현로 도곡동 길 언주로 남부순환로에 둘러싸여 있고 사방으로 산책로가 있어 접근이 용이하다. 산책로를 따라 배드민턴장 문화 전시공간 다목적운동장 휴식공간 체력단련시설들이 어우러져있어 인근 지역주민들의 건강증진 및 체력단련에 많은 도움을 주고 있다. 공원 남쪽으로는 아파트 단지들이 있으며 북쪽으로는 학교와 병원 등이 위치해 있다.",
             "eng": "Dogok Park is a hillside park surrounded by Nonhyeon-ro, Dogok-ro, Eonju-ro and Nambusunhwan-ro, with walking paths on every side that make it easy to reach. Along the paths are badminton courts, a cultural exhibition space, a multipurpose field, rest areas and fitness facilities. Apartment complexes lie to the south, and schools and hospitals to the north."
-        }
+        },
+        "summary": {
+            "ko": "사방으로 산책로가 이어진 강남 언덕 공원",
+            "eng": "A Gangnam hillside park with walking paths on every side"
+        },
+        "activities": [
+            "walk",
+            "sports"
+        ]
     },
     {
         "id": 45,
@@ -582,7 +944,14 @@
         "info": {
             "ko": "도산공원은 1973. 11. 10 망우리 공동묘지에 안장되어 있던 도산 안창호 선생의 묘소를 이장하여 부인 이혜련 여사와 함께 합장하면서 개원하게 되었다. 공원 내에는 도산 선생 기념물로 동상 어록비 비문 해설기 등이 설치되어 있으며 매년 3월 10일 이곳에서 흥사단 및 도산기념사업회 주관으로 도산 선생 추모 기념행사가 열린다.",
             "eng": "Dosan Park opened on November 10, 1973, when the grave of independence activist Ahn Chang-ho (Dosan) was moved here from Mangu-ri Cemetery and buried together with his wife, Lee Hye-ryeon. The park has his statue, a monument with his sayings and an epitaph. A memorial ceremony is held here every March 10."
-        }
+        },
+        "summary": {
+            "ko": "도산 안창호 선생 묘역과 동상이 있는 공원",
+            "eng": "A park with the grave and statue of independence activist Ahn Chang-ho"
+        },
+        "activities": [
+            "history"
+        ]
     },
     {
         "id": 46,
@@ -595,7 +964,16 @@
         "info": {
             "ko": "성북구와 동대문구에 위치한 청량근린공원은 홍릉 및 의릉이 있어 대부분의 면적이 문화재보호구역으로 지정되어있다. 많은 부분이 보호구역인 만큼 사람이 손길이 닿지 않아 자연환경이 아름다우며 정상에서는 북한산 수락산 오동근린공원 등이 한눈에 들어온다. 공원 내에는 어르신이 운동을 할 수 있는 어르신 건강마당이 있어 다양한 운동기구와 치매 예방을 위한 기구가 설치되어 있다. 공원 인접에는 성북구 정보도서관이 있어 청소년 등이 공부하며 정서를 함양할 수 있는 최상의 역할을 하고 있다. 성북구에서는 문화재청과 협의하여 문화재구역 일부를 개방하여 의릉 ~ 돌뫼어린이공원 ~ 성북정보도서관을 연결하는 환상의 산책로를 조성하였다.",
             "eng": "Located in Seongbuk-gu and Dongdaemun-gu, most of Cheongnyang Park is a protected heritage zone because it contains the royal tombs Hongneung and Uireung. Left largely untouched, its nature is beautiful, and the summit offers views of Bukhansan, Suraksan and Odong Park. There is a senior fitness area with exercise and dementia-prevention equipment, and the Seongbuk Information Library is next to the park. A trail now connects Uireung, Dolmoe Children's Park and the library."
-        }
+        },
+        "summary": {
+            "ko": "홍릉과 의릉 곁의 자연이 잘 보존된 공원",
+            "eng": "A park with well-preserved nature beside the royal tombs Hongneung and Uireung"
+        },
+        "activities": [
+            "nature",
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 47,
@@ -608,7 +986,15 @@
         "info": {
             "ko": "초안산은 114.1m 봉우리를 중심으로 북서쪽 도봉구 창동(면적:673166㎡) 남동쪽은 노원구 월계동(면적:950643㎡) 일대에 걸쳐 있으며 1971년 8월 6일 건설부 고시 제465호로 공원으로 지정되었고 1997년 10월 30일 공원 명칭이 월계공원에서 초안산공원으로 바뀌었다. 동쪽 기슭 월계 2동 766번지 일대를 능골 또는 능동이라 부르는데 조선 명종 때 청백리였던 이명의 묘와 신도비가 있기 때문이다. 그리고 이명 신도비 옆에는 예안 이씨의 전통가옥이 보존되어 있다. 5만 평 정도의 나지막한 야산인 초안산은 114.1m 봉우리와 102.5m 봉우리 사이에 약 100기의 조선시대 내시들 무덤이 있으며 현재는 배드민턴장과 각종 체육시설이 갖추어져 있고 남쪽으로는 약수터가 있어 인근 주민의 휴식처가 되고 있다.",
             "eng": "Choansan centers on a 114.1 m peak, spanning Chang-dong in Dobong-gu and Wolgye-dong in Nowon-gu. Designated a park in 1971, it was renamed from Wolgye Park in 1997. The eastern foot of the hill has the tomb and memorial stone of Yi Myeong, an honest Joseon official, and a preserved traditional house of the Yean Yi clan. Between its two peaks lie about 100 tombs of Joseon dynasty court eunuchs. Today it has badminton courts, sports facilities and a spring."
-        }
+        },
+        "summary": {
+            "ko": "조선 내시 묘역이 남아 있는 도봉·노원 언덕 공원",
+            "eng": "A hill park on the Dobong–Nowon border with Joseon eunuch tombs"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 48,
@@ -621,7 +1007,14 @@
         "info": {
             "ko": "동명근린공원은 북으로 고덕산과 한강이 흐르고 남동쪽으로도 크고 작은 산이 있어 서울의 여타 지역보다 맑은 공기를 마시며 뛰어놀 수 있고 심신을 단련할 수 있는 장소이다. 주요 시설로는 축구장, 족구장, 배드민턴장, 농구장이 있어 지역주민에게 다양한 생활체육 및 여가활동의 기회를 제공하고 있다. 축구장은 현재 동명근린공원 공영주차장 건립공사로 인해 임시 폐쇄 상태이며 2026년 6월 재개장할 예정이다.",
             "eng": "With Godeoksan and the Han River to the north and hills to the southeast, Dongmyeong Park offers cleaner air than much of Seoul. It has soccer, jokgu, badminton and basketball courts. The soccer field is temporarily closed while a public parking lot is built, and is scheduled to reopen in June 2026."
-        }
+        },
+        "summary": {
+            "ko": "공기 맑은 광진구의 운동시설 많은 공원",
+            "eng": "A Gwangjin-gu park with clean air and plenty of sports courts"
+        },
+        "activities": [
+            "sports"
+        ]
     },
     {
         "id": 49,
@@ -634,7 +1027,14 @@
         "info": {
             "ko": "마로니에 공원은 대학로 옆 옛 서울대학교 문리대 법대자리에 위치한 넓이 5802㎡로써 문예회관 및 대학로 길거리에 작품들이 전시되어 있어 꿈과 낭만이 어린 문화예술의 거리로 독특한 분위기를 자아내고 있다. 또한 공원내에는 야외무대가 마련되어 음악콘서트 무용 연극등이 수시로 열리며 곳곳에 젊은이들의 만남의 광장 대화의 장소로 인기가 매우 높다. 2002월드컵축구대회때는 마로니에공원과 대학로에서 많은 인파속에 열렬히 응원했던 장소로도 유명하다.  인근에는 성균관대 성신여대 한성대학 등이 위치해 있고 현재는 많은 다양한 계층의 사람들이 이용하는 곳으로 탈바꿈되었다. 특히 공원내 심어져 있는 마로니에 나무는 웅장한 고목으로 공원의 상징 기념수로 알려져 있다.",
             "eng": "Marronnier Park (5,802 ㎡) is on the former site of Seoul National University's liberal arts and law colleges next to Daehak-ro. With the Arts Council hall and street artworks nearby, it has a lively, romantic arts atmosphere. Its outdoor stage hosts concerts, dance and theater, and it is a popular meeting place for young people. It was famous as a street-cheering spot during the 2002 World Cup. The large old horse chestnut (marronnier) trees are the park's symbol."
-        }
+        },
+        "summary": {
+            "ko": "대학로 공연과 예술 분위기가 가득한 광장 공원",
+            "eng": "A plaza park on Daehak-ro full of street performances and art"
+        },
+        "activities": [
+            "culture"
+        ]
     },
     {
         "id": 50,
@@ -647,7 +1047,15 @@
         "info": {
             "ko": "앙카라공원이라고도 하며 1971년 8월 23일 서울시와 터어키 앙카라시의 자매결연 체결을 기념하기 위하여 터어키의 풍물이 담긴 주제공원으로 조성하여 1977년 5월 1일에 개원하였다. 이보다 앞서 1973년 10월 앙카라시에도 10000㎡규모의 한국공원을 조성하여 개원한 바 있다.",
             "eng": "Also called Ankara Park, it was built to celebrate the sister-city relationship between Seoul and Ankara, Turkey, signed on August 23, 1971. Featuring Turkish-style scenery, it opened on May 1, 1977. In October 1973, Ankara had already opened a 10,000 ㎡ Korean Park."
-        }
+        },
+        "summary": {
+            "ko": "서울과 앙카라의 자매결연을 기념한 터키풍 공원",
+            "eng": "A Turkish-style park marking Seoul's sister-city ties with Ankara"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 51,
@@ -660,7 +1068,16 @@
         "info": {
             "ko": "군부대가 위치해 있던 미시설 공원을 2003년도에 일부 구간에 한하여 개미?투구봉?체육동산으로 구분하여 공원을 조성하였다. 삼림욕장의 기능을 하는 산책로와 주민건강을 위한 각종 운동기구 배드민턴 게이트볼장 등 다양한 체육시설과 휴식공간을 갖추어 많은 주민들이 즐겨 찾고 있다.",
             "eng": "Formerly an undeveloped park site used by the military, parts of it were developed in 2003 into the Gaemi, Tugubong and sports hill areas. Its forest-bathing trails, exercise equipment, badminton and gateball courts and rest areas make it popular with residents."
-        }
+        },
+        "summary": {
+            "ko": "산림욕장과 운동시설이 있는 송파구 공원",
+            "eng": "A Songpa-gu park with forest-bathing trails and fitness areas"
+        },
+        "activities": [
+            "walk",
+            "sports",
+            "nature"
+        ]
     },
     {
         "id": 52,
@@ -673,7 +1090,15 @@
         "info": {
             "ko": "일자산 북쪽에 위치한 명일공원은 서울시에서도 쉽게 찾아보기 힘든 대규모의 공원이다. 나지막한 산에 숲이 우거져있어 훌륭한 산책코스로 주민들에게 사랑받고 있다. 상일동 산 26번지 일대에는 야생화 단지, 생태연못, 어린이 놀이터, 벽천, 분수 등이 조성되었으며 상일동산이라고도 불리는 이곳은 다양한 모습을 보이며 휴식처로서 제 역할을 다하고 있다.",
             "eng": "Located north of Iljasan, Myeongil Park is one of the larger parks in Seoul. Its low, wooded hills make it a favorite walking course. The area around Sangil-dong, also called Sangil Hill, has a wildflower garden, an ecological pond, a playground, a wall fountain and a fountain."
-        }
+        },
+        "summary": {
+            "ko": "야생화원과 생태연못이 있는 강동구 산책 공원",
+            "eng": "A Gangdong-gu walking park with a wildflower garden and pond"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 53,
@@ -686,7 +1111,16 @@
         "info": {
             "ko": "방화공원은 사시사철 꽃향기가 퍼지는 개화산 옆에 있는 동네라는 뜻인 방화동의 이름에서 따온 것으로 1990년 12월에 공원으로 지정되어 방화 택지 개발지구 개발과 함께 공원으로 조성되었다. 공원 내에는 다목적운동장을 비롯한 체육시설과 더불어 원형광장 연못 분수대 물레방아 등이 설치되어 있다. 또한 공원의 산책로 곳곳에 파고라 휴게소 등 휴식공간과 녹지공간이 어우러져 있다.  산책로를 따라 벚꽃나무 등 각종 수목들이 식재되어 있으며 울창한 산림으로 둘러싸인 개화산과 꿩고개공원에 인접하고 있어 가족단위의 피크닉 장소로도 알맞은 곳이다. 여름철에는 연못의 분수대가 정취를 더하며 겨울에는 원형광장에 얼음썰매장을 개장해 인근 어린이들의 놀이공간으로 활용되고 있다. 공원 산책로와 연결된 등산로를 따라 개화산을 오르면 군데군데 운동시설과 약수터가 있으며 정상에 오르면 유명한 약사 사절이 있고 한강과 김포 쪽 평야가 한눈에 내려다보인다.",
             "eng": "Named after Banghwa-dong, 'the village beside Gaehwasan where flowers bloom all year', the park was designated in 1990 and built with the Banghwa housing development. It has a multipurpose field, sports facilities, a circular plaza, a pond with fountains and a water mill, and shaded rest areas along its cherry-tree-lined paths. Next to the forested Gaehwasan and Kkwonggogae Park, it is great for family picnics. In winter the plaza becomes a sledding rink, and the trail up Gaehwasan leads to Yaksa Temple and views of the Han River and the Gimpo plains."
-        }
+        },
+        "summary": {
+            "ko": "벚꽃길과 분수 연못이 있는 강서구 가족 공원",
+            "eng": "A Gangseo-gu family park with cherry-tree paths and a fountain pond"
+        },
+        "activities": [
+            "picnic",
+            "walk",
+            "kids"
+        ]
     },
     {
         "id": 54,
@@ -699,7 +1133,15 @@
         "info": {
             "ko": "아시아공원은 1986년 아시안 게임을 대비하여 선수촌 및 기자촌 아파트 단지 건립과 함께 조성된 곳으로 서울종합운동장 등 각종 경기시설이 인접해 있다. 소나무 대추나무 등 다양한 나무 및 꽃들로 가득찬 넓은 녹지공간에 「자연과 빛」조형물 야외공연무대 시와 그림의 광장 송파문화예술회관 부리도(浮里島) 기념비 등이 자리 잡고 있어 주민 문화공간과 휴식공간으로 널리 활용되고 있다 문화예술회관에서는 지역문화사업을 계획?보급함으로써 애향심과 구민 일체감을 조성하여 다채로운 문화행사와 교양강좌 개최로 주민의 문화적 참여 기회를 확대하고 문화예술진흥에 기여하는 문화 휴식공간으로 널리 활용되고 있다.",
             "eng": "Asia Park was built for the 1986 Asian Games along with the athletes' and reporters' village apartments, next to the Seoul Sports Complex. Its wide green space, full of pine, jujube and other trees and flowers, has the 'Nature and Light' sculpture, an outdoor stage, a poetry and painting plaza, the Songpa Arts Center and the Burido memorial. The arts center hosts cultural events and classes for local residents."
-        }
+        },
+        "summary": {
+            "ko": "86 아시안게임을 기념한 송파 예술 공원",
+            "eng": "A Songpa park built for the 1986 Asian Games, with an arts center"
+        },
+        "activities": [
+            "culture",
+            "walk"
+        ]
     },
     {
         "id": 55,
@@ -712,7 +1154,16 @@
         "info": {
             "ko": "공원이 부족한 동대문구의 유일한 산지형 공원이면서 상징공원으로 군부대가 주둔하고 높이 15~20m의 절개지에 대규모 암반이 노출되어 있던 곳을 1992년에 공원으로 조성하였다. 공원 내 50년 넘게 공원경관을 저해하던 위생 병원 담장을 철거하고 그 자리에 야생화 단지 생태연못 지압보도 등을 설치하여 자연학습장을 및 주민 휴식공간으로 조성하였다. 그밖에 어린이 놀이터 및 야외공연장 각종 운동시설 4km의 산책로가 있어 지역주민의 생활문화 향상 및 여가생활의 장으로 활용되고 있으며 부족한 녹지공간 확보를 위해 기존 공원과 중랑천 제방을 연계한 녹지 순환길을 조성하고자 배봉산근린공원 내 산책로를 보완 정비하고 중랑천 길과 연계한 보도 육교를 연결하여 명실공히 동대문구의 체계화된 중심공원으로 거듭나고 있다. 매년 5월에 구민 걷기대회가 열리고 또한 사생대회 문화 관련 음악행사 체조교실 등 다양한 이용 프로그램을 진행하고 있어 공원 이용이 활성화된 곳이다.",
             "eng": "The only hillside park in Dongdaemun-gu and the district's signature park, it was built in 1992 on a former military site with exposed rock cliffs 15–20 m high. A hospital wall that had spoiled the view for over 50 years was removed and replaced with a wildflower garden, an ecological pond and an acupressure path. It also has a playground, an outdoor stage, sports facilities and 4 km of trails, and a footbridge links it to the Jungnangcheon Stream path. A district walking festival is held every May, along with art contests, music events and exercise classes."
-        }
+        },
+        "summary": {
+            "ko": "둘레길과 야생화원이 있는 동대문구 대표 공원",
+            "eng": "Dongdaemun-gu's signature hill park with a trail and wildflower garden"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "sports"
+        ]
     },
     {
         "id": 56,
@@ -725,7 +1176,15 @@
         "info": {
             "ko": "해발 295.9m의 안산은 인왕산에서 서쪽으로 비스듬히 뻗어 무악재를 이루고 솟은 산이다. 길마재의 다른 이름인 무악재는 모악재로 부르기도 하였으며 조선왕조가 개창 되어 도읍을 한양으로 옮기면서 무악은 궁궐의 주산(主山)으로 주목되기도 하였다. 식생은 연희동 지역인 서 남측 연희동 지역은 자작 산벚 물푸레 잣나무 등 1990년도부터 환경림으로 양호한 수림을 형성하고 있으며 북동부 암반지역은 왜소한 소나무 산정부 일대는 팥배 상수리 오리나무가 분포하고 남동 측 임야는 대규모 아까시나무 군락을 형성하고 있다.",
             "eng": "Ansan (295.9 m) rises west of Inwangsan, forming the Muakjae Pass. When the Joseon dynasty moved its capital to Hanyang, Muak was considered as the guardian mountain for the royal palace. The southwest slopes have birch, wild cherry, ash and pine trees planted since 1990, the rocky northeast has small pines, the summit has oak and alder, and the southeast has large acacia groves."
-        }
+        },
+        "summary": {
+            "ko": "인왕산 서쪽, 숲길 산책이 좋은 서대문구 산",
+            "eng": "A Seodaemun-gu mountain west of Inwangsan, with pleasant forest walks"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 57,
@@ -738,7 +1197,15 @@
         "info": {
             "ko": "서울특별시 강서구 염창동 주민들의 휴식처인 염창공원은 한강조망이 아주 뛰어난 공원이다. 염창산에 관련된 옛 고전에는 염창산이 증산으로 표기되어 있다. 원래 이름은 ‘일찍 증(曾)’ 자가 아닌 ‘건질 증(拯)’ 자이며 그 유래는 곡식을 실어오던 세곡선(稅穀船)이 강화만을 통해 거슬러와 용산으로 가던 도중 이곳 염창산에서 자주 좌초되었는데 이때 곡식을 건지는 사람들이 모여 살았다 하여 증미(拯米)산이라 했고 이 말이 줄어 증산(拯山)이 되었다. 증산 아래에는 한양으로 들어 갈 소금창고가 있었던 관계로 오늘날 염창산(鹽倉山)이라 불리게 되었다.",
             "eng": "A retreat for residents of Yeomchang-dong, Gangseo-gu, with excellent views of the Han River. The hill was once called Jeungmisan, 'grain rescue mountain', because grain boats heading to Yongsan often ran aground here and people gathered to salvage the rice. There was also a salt warehouse ('yeomchang') at its foot for salt bound for the capital, which gave Yeomchangsan its current name."
-        }
+        },
+        "summary": {
+            "ko": "한강 전망이 좋은 강서구 염창동 공원",
+            "eng": "A Gangseo-gu park with excellent Han River views"
+        },
+        "activities": [
+            "walk",
+            "view"
+        ]
     },
     {
         "id": 58,
@@ -751,7 +1218,15 @@
         "info": {
             "ko": "백련산 정상(높이 215.5m)에서 능선을 경계로 서대문구와 은평구로 나누고 있으며 백련산은 동남쪽에 백련사(白蓮寺)라는 절이 있어 붙여진 이름으로 예부터 동쪽의 청련사(靑蓮寺) 남쪽의 삼막사(三幕寺) 북쪽의 승가사(僧伽寺)와 함께 서백련(西白蓮)으로서 도성의 4대 비보사찰(裨補寺刹) 가운데 하나로 전해지고 있다. 전설에 의하면 이 절의 서쪽에 있어서 '西方淨 淨土寺'라고 하였는데 어느 여름날 연못에서 갑자기 하얀 연꽃이 피어올라 백련사라 명칭을 바꾸었다고 한다. 백련산 정상(높이 215.5m) 등산로 주변에 체력단련시설이 잘 갖추어져 있어 많은 시민들이 이용하고 있다.",
             "eng": "The ridge from the summit of Baengnyeonsan (215.5 m) divides Seodaemun-gu and Eunpyeong-gu. The mountain is named after Baengnyeonsa ('white lotus temple'), one of the four guardian temples around the old capital. Legend says the temple was renamed when a white lotus suddenly bloomed in its pond one summer. The trail to the summit has plenty of fitness equipment and is popular with residents."
-        }
+        },
+        "summary": {
+            "ko": "백련사가 있는 서대문·은평 경계의 산",
+            "eng": "A mountain on the Seodaemun–Eunpyeong border with Baengnyeonsa Temple"
+        },
+        "activities": [
+            "hike",
+            "history"
+        ]
     },
     {
         "id": 59,
@@ -764,7 +1239,16 @@
         "info": {
             "ko": "오금공원은 지하철 5호선 오금역에 인접해 있으며 가락동 송파경찰서 대각선 방향 오금동 송파우체국 건너편에 자리하고 있다. 오금공원은 해발200m의 야산을 친환경적으로 조성한 공원으로 갖가지 나무와 꽃 잔디가 어우러져 몸과 마음을 상쾌하게 해준다. 또한 야생 초화류 30여정과 자생 관목류 20종이 자라고 있는 자연학습장이 조성되어 있어 산책을 하며 다양한 식물을 관찰할 수 있다. 광장 5곳과 어린이놀이터 산책로 9코스가 있어 지역주민들의 발길이 끊임없이 이어지고 있으며 운동장 정구장 수영장 배드민턴장 게이트볼장 체력단련장 인라인하키장 등의 운동시설은 인근 주민들과 학생들의 체력단련 및 휴식처로 사랑받고 있다.",
             "eng": "Ogeum Park is next to Ogeum Station on Line 5, across from the Songpa Post Office. Built in an eco-friendly way on a low hill, it is full of trees, flowers and lawns. A nature study area has about 30 kinds of wildflowers and 20 kinds of native shrubs. With five plazas, a playground, nine walking courses, a sports field, tennis courts, a swimming pool, badminton and gateball courts, a gym and an inline hockey rink, it is popular with residents and students."
-        }
+        },
+        "summary": {
+            "ko": "수영장, 테니스장 등 시설이 많은 송파 생태 공원",
+            "eng": "An eco-friendly Songpa park with a pool, tennis courts and nine trails"
+        },
+        "activities": [
+            "sports",
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 60,
@@ -777,7 +1261,15 @@
         "info": {
             "ko": "오동공원은 서울 강북구와 성북구에 걸쳐 있으며 강북구 번동, 미아동 외 5개 동과 성북구 월곡동에 걸쳐 있는 대단위 공원으로 수림이 잘 형성되어 있어 인근 주택단지에 주거하고 있는 주민들의 휴식과 운동 장소로 이용되고 있다.",
             "eng": "Odong Park is a large park spanning Gangbuk-gu (Beon-dong, Mia-dong and five other neighborhoods) and Wolgok-dong in Seongbuk-gu. Its well-established woods make it a place for nearby residents to relax and exercise."
-        }
+        },
+        "summary": {
+            "ko": "울창한 숲이 있는 강북·성북구의 큰 공원",
+            "eng": "A large, well-wooded park spanning Gangbuk-gu and Seongbuk-gu"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 61,
@@ -790,7 +1282,15 @@
         "info": {
             "ko": "서울시 은평구와 경기도 고양시에 걸쳐위치하고 있는 공원으로 남으로 매봉산 월드컵공원 동으로 백련산 북한산과 연결되는 주택가 생활권 주변에 위치한 공원이다. 가장 높은 봉우리가 210m로 경사가 완만하고 접근이 쉬워 산정상과 능선을 따라 등산로가 발달되어 많은 주민들이 이용하고 있으며 주요 시설로는 1459년 창건된 조성왕조의 전통사찰인 수국사와 약수터 4개소 주요 등산로변에 운동.편의시설 600여점이 설치되어 등산객 등 이용자에게 편의를 제공하고 있다.  봉산은 산 이름에서 느낄 수 있듯이 예로부터 주요 통신수단의 하나인 봉화가 변방에서 중앙으로 전달되는 매우 중요한 길목이었다. 문헌에 나타난 기록을 체계적으로 발굴.정리하여 봉수대를 건립코자 추진중에 있으며 조선왕조의 예종 숙종을 비롯한 왕후의 묘(창릉 명릉 익릉 홍릉 경릉)가 있는 서오능이 인근에 위치하고 있다.",
             "eng": "Spanning Eunpyeong-gu in Seoul and Goyang in Gyeonggi-do, the park connects to Maebongsan and World Cup Park to the south and Baengnyeonsan and Bukhansan to the east. Its highest peak is 210 m, with gentle slopes and easy trails along the ridge. It has Suguksa Temple (founded in 1459), four springs and about 600 exercise and rest facilities. As its name suggests, Bongsan was an important relay point for signal fires, and a beacon tower is planned. Seooreung, the Joseon royal tombs, is nearby."
-        }
+        },
+        "summary": {
+            "ko": "능선 따라 걷기 쉬운 은평구 자연공원",
+            "eng": "An Eunpyeong-gu nature park with easy ridge trails"
+        },
+        "activities": [
+            "hike",
+            "walk"
+        ]
     },
     {
         "id": 62,
@@ -803,7 +1303,15 @@
         "info": {
             "ko": "서울시의 남서 측 양천구와 구로구에 걸쳐 있고 경기도는 부천시와 접하고 있으며 남쪽으로 경인국도 동쪽으로 남부순환로 북쪽으로 경인 고속국도와 접하여 접근이 매우 용이하고 1971년 공원으로 지정되었으며 임상이 양호하며 식생이 다양하게 잘 보존된 전형적인 자연형 공원으로 년 180000여 명의 시민이 이용하고 있으며 등산로 주변에 약수터와 배드민턴장 체력단련장 의자 등 휴게시설과 철봉 허리 돌리기등 운동기구가 등산로 곳곳에 설치되어 많은 시민들로부터 좋은 반응을 얻고 있다.",
             "eng": "In southwest Seoul, the park spans Yangcheon-gu and Guro-gu and borders Bucheon in Gyeonggi-do. Surrounded by major roads, it is very easy to reach. Designated in 1971, it is a well-preserved natural park with rich vegetation, visited by about 180,000 people a year. Springs, badminton courts, fitness areas, benches and exercise equipment are found along the trails."
-        }
+        },
+        "summary": {
+            "ko": "약수터와 운동시설이 있는 서울 서남부 자연공원",
+            "eng": "A southwest Seoul nature park with springs and exercise areas"
+        },
+        "activities": [
+            "hike",
+            "sports"
+        ]
     },
     {
         "id": 63,
@@ -816,7 +1324,15 @@
         "info": {
             "ko": "봉은사가 위치하고 있어 불교 관련 체험행사가 풍부하며 대방광불화엄경(大方廣佛華嚴經) 수소연의 초판 秋史 金正喜가 만년에 쓴 '板殿' 현판과 선불당이 문화재로 지정되어 있는 사적공원이다.",
             "eng": "A historic park around Bongeunsa Temple, which offers many Buddhist cultural programs. Its cultural heritage includes a first-edition printing of the Avatamsaka Sutra, the 'Panjeon' signboard written by Chusa Kim Jeong-hui late in his life, and the Seonbuldang hall."
-        }
+        },
+        "summary": {
+            "ko": "봉은사와 불교 문화재가 있는 강남 역사 공원",
+            "eng": "A Gangnam history park around Bongeunsa Temple"
+        },
+        "activities": [
+            "history",
+            "culture"
+        ]
     },
     {
         "id": 64,
@@ -829,7 +1345,17 @@
         "info": {
             "ko": "1988년 서울올림픽을 기념하기 위해 조성된 곳으로 6개의 경기장이 있는 스포츠 구역과 백제초기 문화유적인 몽촌토성을 중심으로 크게 두 지역으로 나누어져 있다.\n현재 체조경기장은 KSPO DOME, 펜싱경기장은 핸드볼경기장(티켓링크라이브아레나), 역도경기장은 우리금융아트홀로 리모델링하여 시민들이 스포츠활동 뿐만 아니라 문화 활동도 함께할 수 있는 복합 공간으로 조성되어 있다.\n몽촌토성에는 움집터와 독무덤 등의 역사 유적지가 있으며, 공원 내 한성백제박물관에서 몽촌토성 내의 유물을 발굴하고 전시하고 있다. 공원 내에는 98개국 191명 작가의 작품이 있는 조각공원을 겸하고 있어 세계 유명 조각 작품들을 만나볼 수도 있고 88마당, 피크닉장 등 휴식공간이 조성되어 있다.",
             "eng": "Built to commemorate the 1988 Seoul Olympics, the park has two main areas: a sports zone with six venues, and Mongchontoseong, an early Baekje earthen fortress. The gymnastics arena is now KSPO DOME, the fencing arena is the Ticketlink Live Arena and the weightlifting arena is the Woori Financial Art Hall, so the park hosts both sports and cultural events. Mongchontoseong has pit dwelling sites and urn burials, and the Hanseong Baekje Museum displays artifacts found there. The park also has a sculpture garden with works by 191 artists from 98 countries, as well as 88 Madang and picnic areas."
-        }
+        },
+        "summary": {
+            "ko": "88 올림픽 경기장과 백제 몽촌토성이 있는 공원",
+            "eng": "A park with 1988 Olympic venues and the Baekje fortress Mongchontoseong"
+        },
+        "activities": [
+            "sports",
+            "history",
+            "picnic",
+            "culture"
+        ]
     },
     {
         "id": 65,
@@ -842,7 +1368,15 @@
         "info": {
             "ko": "와룡근린공원은 삼청근린공원 창경근린공원 북악산 도시자연공원이 연접해 있는곳으로 용(龍)이 길게 누워있는 형상을 하여 와룡동이라고도 하고 1914년 부제(府制) 실시에 따라 이전 중부 정선방의 이동(泥洞) 누동(樓洞) 수문동(水門洞) 승문동(承文洞) 마동(麻洞)의 각 일부를 병합하여 창덕궁 돈화문이 있는 지대이므로 나라의 상서(祥瑞)인 와룡(臥龍) 봉익(鳳翼)의 이름을 따서 와룡동이라고 하며 동에서 서로 길게 늘어져 있다. 와룡근린공원은 토심이 얕아 수목생육이 어렵고 아카시나무 등으로 산림이 조성되었으나 주민들이 생명의나무 천만그루 심기 행사에 스스로 참여하여 수목을 심고 가꾸어 푸르름과 계절별 아름다운 꽃이 피는 공원으로 변모하고 있다.",
             "eng": "Waryong Park borders Samcheong Park, Changgyeong Park and Bugaksan Urban Nature Park. The area is called Waryong-dong ('lying dragon') because its shape resembles a long, lying dragon, and the name, given in 1914, also reflects the auspicious area around Donhwamun Gate of Changdeokgung Palace. The shallow soil made it hard for trees to grow, but residents have planted and cared for trees themselves, turning it into a green park with seasonal flowers."
-        }
+        },
+        "summary": {
+            "ko": "창덕궁 옆, 주민이 가꾼 와룡동 공원",
+            "eng": "A park next to Changdeokgung, with trees planted by residents"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 66,
@@ -855,7 +1389,16 @@
         "info": {
             "ko": "봉화산은 중랑구 묵동.신내동.상봉동에 접하여 있고 정상까지 높이는 160.1m로 평지에 돌출되어 있는 독립구릉이다. 동쪽에 아차산 주능선이 있는 것을 제외하고는 북쪽으로 불암산.도봉산과 양주 일대까지 잘 조망되며 서쪽과 남쪽으로도 높은 산이 없어 남산과 한강 이남지역도 조망할 수 있는 지역이다. 봉화산은 일명 '봉우재'라고 불리는데 1963.1.1일부로 경기도 양주군 구리면에서 서울시에 편입되었고 봉화산이라는 이름으로 봉화와 관련 있는 지역임을 알 수 있으며 지난 1994년 11월 7일 봉수대를 복원하였다.",
             "eng": "Bonghwasan (160.1 m) is a standalone hill bordering Muk-dong, Sinnae-dong and Sangbong-dong in Jungnang-gu. Apart from the Achasan ridge to the east, it offers clear views north to Buramsan, Dobongsan and Yangju, and south to Namsan and beyond the Han River. Also called Bongujae, it became part of Seoul in 1963. As its name suggests, it was a signal-fire station, and the beacon tower was restored on November 7, 1994."
-        }
+        },
+        "summary": {
+            "ko": "봉수대가 복원된 중랑구 전망 좋은 언덕",
+            "eng": "A Jungnang-gu hill with a restored beacon tower and wide views"
+        },
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
     },
     {
         "id": 67,
@@ -868,7 +1411,16 @@
         "info": {
             "ko": "1968년 1.21사태이후 일반인 출입이 전면 통제 되었으나 2006.4.1숙정문 일대를 일부 개방한데 이어 2007.4.5 일반에 전면 개방되었다. 탐방객은 매주 월요일을 제외하고 하절기 4월부터 10월까지 오전 9시부터 오후 3시 동절기 11월부터 3월까지 오전 10시부터 오후3시까지 입산이 가능하며 신분증 지참하고 현지에서 출입 신청서 제출 후 관람 가능하며 관람료는 무료입니다.",
             "eng": "Public access was completely banned after the January 21 Incident in 1968. Part of the area around Sukjeongmun Gate opened in April 2006, and the whole mountain opened to the public on April 5, 2007. Visitors can enter every day except Monday, from 9 a.m. to 3 p.m. (April–October) or 10 a.m. to 3 p.m. (November–March). Bring ID and fill out an entry form on site. Admission is free."
-        }
+        },
+        "summary": {
+            "ko": "한양도성 숙정문을 지나는 북악산 탐방로",
+            "eng": "Bugaksan trails past Sukjeongmun Gate, open daily except Mondays"
+        },
+        "activities": [
+            "hike",
+            "history",
+            "view"
+        ]
     },
     {
         "id": 68,
@@ -881,7 +1433,16 @@
         "info": {
             "ko": "세계적으로 드문 도심 속의 자연공원인 북한산국립공원은 1983년 우리나라 15번째 국립공원으로 지정되었다. 면적은 77.334㎢로 우이령을 경계로 하여 북쪽으로는 도봉산 지역, 남쪽으로는 북한산 지역으로 나뉜다. 북한산국립공원은 화강암 지반이 침식되고 오랜 세월 풍화되면서 곳곳에 깎아지른 바위봉우리와 그 사이로 흘러내리는 아름다운 계곡들을 이루고 있다. 또한, 2,000년의 역사가 담긴 북한산성을 비롯한 수많은 역사, 문화유적과 100여 개의 사찰, 암자가 위치하여 다양한 볼거리를 제공함과 동시에 역사 문화 학습의 장이 되고 있다.세계적으로 드문 도심 속의 자연공원인 북한산국립공원은 1983년 우리나라 15번째 국립공원으로 지정되었다. 면적은 76.922㎢로 우이령을 경계로 하여 북쪽으로는 도봉산 지역, 남쪽으로는 북한산 지역으로 나뉜다. 북한산국립공원은 화강암 지반이 침식되고 오랜 세월 풍화되면서 곳곳에 깎아지른 바위봉우리와 그 사이로 흘러내리는 아름다운 계곡들을 이루고 있다. 또한, 2,000년의 역사가 담긴 북한산성을 비롯한 수많은 역사, 문화유적과 100여 개의 사찰, 암자가 위치하여 다양한 볼거리를 제공함과 동시에 역사 문화 학습의 장이 되고 있다.",
             "eng": "A rare natural park inside a major city, Bukhansan National Park was designated Korea's 15th national park in 1983. Covering about 77 ㎢, it is divided at Uiryeong Pass into the Dobongsan area to the north and the Bukhansan area to the south. Centuries of erosion and weathering of granite have created sheer rocky peaks and beautiful valleys. With Bukhansanseong Fortress and its 2,000 years of history, many historic sites and about 100 temples and hermitages, it is also a place to learn about history and culture."
-        }
+        },
+        "summary": {
+            "ko": "도심 속 국립공원, 바위 봉우리와 계곡이 아름다운 산",
+            "eng": "A national park inside the city with granite peaks and valleys"
+        },
+        "activities": [
+            "hike",
+            "nature",
+            "view"
+        ]
     },
     {
         "id": 69,
@@ -894,7 +1455,15 @@
         "info": {
             "ko": "묘지 사잇길에는 20여 개의 벤치와 편의시설들이 있어 산책과 사색의 공간으로 손색이 없으며 외국인으로 우리나라 발전에 기여한 역사적 인물들과 그들의 사살을 묘비를 통해 만나볼 수 있다. 또 백 년이 넘는 동안 공원에는 아름드리나무들이 우거져 묘지라기보다 그저 외국의 어느 아름다운 공원을 산책하는 기분이 드는데 가끔씩 이국적 풍경을 촬영하기 위해 영화 관계자들이 찾기도 하는 이곳은 3만 6천 명(내국인 3만 명 외국인 6천 명)이 다녀가는 특색 있는 공원이다. 또한 공원 내에는 기념관이 있어 전시 보관된 순교 외국인들의 유물과 유품들을 볼 수 있으며 외국인 교회에서는 주일마다 외국인 등의 예배가 열리고 있다.",
             "eng": "Paths between the graves have about 20 benches, making it a quiet place for walks and reflection. The gravestones tell the stories of foreigners who contributed to Korea's development. Over more than a century, large trees have grown here, so it feels more like a beautiful park abroad than a cemetery, and film crews sometimes visit for its exotic scenery. About 36,000 people (30,000 Koreans and 6,000 foreigners) visit each year. A memorial hall displays belongings of foreign martyrs, and the foreigners' church holds Sunday services."
-        }
+        },
+        "summary": {
+            "ko": "한국에 기여한 외국인들이 잠든 조용한 산책 공원",
+            "eng": "A quiet park where foreigners who helped Korea are buried"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 70,
@@ -907,7 +1476,15 @@
         "info": {
             "ko": "북측으로는 수려한 북한산이 위치하고 서측으로는 봉산 월드컵공원 등 녹지축에 이어 수도 서울의 자랑인 한강과 이어지며 통일로 불광로 등 간선도로와 주거 밀집지역으로 둘려 쌓여 있는 도심 생활권내 근린공원이다. 공원을 중심으로 주택 학교 등 다중이용시설이 밀집되어 있어주민들에게는 산책과 여가활용 장소로 학생들에게는 자연학습 장소로 활용되고 있는 등 실질적인 근린생활자의 녹지 쉼터로 이용되고 있다. 주요시설로는 380석 규모의 구립도서관이 공원 산자락에 위치하고 운동시설과 편익시설 72점이 주요 등산로변에 설치되어 이용객에게 편의을 제공하고 있다.",
             "eng": "With Bukhansan to the north and a green corridor to the west linking Bongsan, World Cup Park and the Han River, Bulgwang Park is a neighborhood park surrounded by main roads and dense housing. Residents use it for walks and leisure, and students for nature study. A 380-seat district library sits at the foot of the hill, and 72 exercise and rest facilities line the main trails."
-        }
+        },
+        "summary": {
+            "ko": "북한산 자락, 도서관이 있는 은평구 동네 공원",
+            "eng": "An Eunpyeong-gu park at the foot of Bukhansan with a library"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 71,
@@ -920,7 +1497,15 @@
         "info": {
             "ko": "불암산은 서울과 경기 남양주의 경계를 이루며 덕릉고개를 사이에 두고 수락산과 이웃하고 있는 산이다. 불암산은 사암으로 된 산이라 수목이 울창하지는 않지만 능선은 기암으로 이어지고 봄의 철쭉은 화원을 연상케 한다. 북한산과 더불어 암벽등산 훈련 코스로 적당한 곳이어서 휴일이면 암벽 장비를 둘러맨 클라이머들이 끊이지 않고 찾는다. 정상에서는 북한산 도봉산 비봉 보현봉 등이 눈앞에 펼쳐진다.",
             "eng": "Buramsan forms the border between Seoul and Namyangju in Gyeonggi-do, and neighbors Suraksan across Deongneung Pass. Being sandstone, it is not thickly wooded, but its ridges are lined with striking rocks and its spring azaleas look like a flower garden. Like Bukhansan, it is a popular rock-climbing training spot, and on holidays climbers come with their gear. The summit has views of Bukhansan, Dobongsan, Bibong and Bohyeonbong."
-        }
+        },
+        "summary": {
+            "ko": "봄 철쭉과 암벽 등반으로 유명한 노원구 산",
+            "eng": "A Nowon-gu mountain known for spring azaleas and rock climbing"
+        },
+        "activities": [
+            "hike",
+            "view"
+        ]
     },
     {
         "id": 72,
@@ -933,7 +1518,15 @@
         "info": {
             "ko": "경기도 구리시와 중랑구 망우동 광진구 중곡동 광장동에 광범위하게 걸쳐 있는 공원으로 산이름은 아차산(峨嵯山)으로 이는 원래 명칭은 阿旦山인데 임금이름을 피하여 아차산(亞且山)으로 불렀다. 이후 『세종실록』지리지에 지금의 이름인 峨嵯山으로 정착되었으며 용마공원은 아차산의 최고봉이 용마봉의 이름을 따서 지어졌으며 중랑구쪽은 용마랜드 놀이동산이 있으며 광진구쪽은 워커힐이 있어 산위에 올라보면 서울시 전체를 내려다 볼 수 있고 한강의 푸른물과 강변의 경관을 내려다 볼 수 있는 공원이다. 용마산은 해발 348m로 아차산의 최고봉으로 면목동 동편에 위치하고 있으며 망우리공원 중곡동 간의 산능선을 따라 이어지는 등산로를 통해 망우리에서 아차산성을 거쳐 어린이 대공원 후문 근처까지 이어진다.",
             "eng": "This park spans Guri in Gyeonggi-do, Mangu-dong in Jungnang-gu, and Junggok-dong and Gwangjang-dong in Gwangjin-gu. The mountain is Achasan, and the park is named after Yongmabong, its highest peak (348 m). Yongma Land amusement park is on the Jungnang-gu side and Walkerhill on the Gwangjin-gu side. From the top you can see all of Seoul and the Han River. The trail runs along the ridge from Mangu-ri through Achasan Fortress to near the back gate of Children's Grand Park."
-        }
+        },
+        "summary": {
+            "ko": "서울과 한강이 한눈에 보이는 아차산 용마봉",
+            "eng": "Yongmabong on Achasan, with views over all of Seoul and the Han River"
+        },
+        "activities": [
+            "hike",
+            "view"
+        ]
     },
     {
         "id": 73,
@@ -946,7 +1539,14 @@
         "info": {
             "ko": "단종을 모시던 신하들로서 벼슬과 목숨을 초개같이 여기고 단종 복위 모의를 꾀하다가 배반자의 밀고로 발각된 후 능지처사를 당한 하위지 성삼문 류성원 이개 유응부 박팽년 김문기 일곱 분의 묘가 이 공원에 모셔져 있으며 묘역 앞 건물에는 위 일곱 분의 위패를 모신 사당 의절사가 있고 의로운 충혼을 위로하고 불굴의 충의(忠義) 정신을 널리 기리고자 매년 10월 9일에 추모제향을 올리고 있다. 사육신공원은 1978년 5월 19일에 개원되었으며 공원 내의 사육신 묘는 서울특별시 유형문화재 제8호로 지정되었다.",
             "eng": "This park holds the graves of seven loyal officials of King Danjong, including Seong Sam-mun, Park Paeng-nyeon and Ha Wi-ji, who risked their positions and lives plotting to restore him to the throne and were executed after being betrayed. The shrine Uijeolsa honors them, and a memorial ceremony is held every October 9. The park opened on May 19, 1978, and the tombs are Seoul Tangible Cultural Heritage No. 8."
-        }
+        },
+        "summary": {
+            "ko": "단종을 위해 목숨을 바친 사육신 묘역 공원",
+            "eng": "A park with the graves of the six loyal officials of King Danjong"
+        },
+        "activities": [
+            "history"
+        ]
     },
     {
         "id": 74,
@@ -959,7 +1559,14 @@
         "info": {
             "ko": "옛 지도상에는 엄지산(嚴知山)으로 기록되어 있으며 엄지의 뜻은 순수한 우리말인 첫머리로 비교되기에 지형적으로 천호지(千戶地)벌에서 초입(初入)에 위치한 산으로 뒤편에 있는 마을을 두고 지금도 엄지미마을이라고 불려지고 있다. 용왕산의 또 다른 이름으로는 어느 때인가 확실한 시기는 알 수 없으나 박씨 성을 가진 사람이 죽어서 왕으로 환생하려다 뜻을 이루지 못하였다는 야사가 전해짐에 따라 그때부터 엄지산을 용왕산 왕령산 왕재산 등의 임금 '왕(王)'자가 포함된 산 이름으로 고쳐 부르게 되었다. 전설의 시기를 추정해 본다면 600년 전의 지도에 엄지산으로 표기되어 있는 것으로 보아 조선시대부터 유래되었던 것으로 볼 수 있다. 그밖에 산의 형태가 한양을 등지고 돌아앉아 있다하여 역산으로 불리어지기도 하였다. 현재는 체육공원시설이 마련되어 있으며 이 산 중턱에는 약수터와 목동 배수지가 있어 주민들의 산책길로 이용되고 있다.",
             "eng": "Old maps record this hill as Eomjisan, meaning 'first', as it was the first hill at the entrance to the Cheonhoji plain, and the village behind it is still called Eomjimi. Legend says a man named Park tried to be reborn as a king after death but failed, after which the hill was given names containing 'wang' (king), such as Yongwangsan. Since it appears as Eomjisan on a 600-year-old map, the legend likely dates from the Joseon era. Today it has sports facilities, a spring and the Mok-dong reservoir, and is a popular walking route."
-        }
+        },
+        "summary": {
+            "ko": "옛 지도에 엄지산으로 나오는 양천구 언덕 공원",
+            "eng": "A Yangcheon-gu hill park once called Eomjisan on old maps"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 75,
@@ -972,7 +1579,15 @@
         "info": {
             "ko": "조선 태조가 한양에 수도를 정하고 궁궐 종묘를 지을 때 함께 지은 사직단이 있는 곳으로 1921년 사직단 주변이 공원으로 조성되었다. 사직단은 태조3년(1394)에 고려의 예를 따라 토신을 제사하는 국사단을 동쪽에 곡신을 제사하는 국직단은 서쪽에 배치하고 신좌를 북쪽에 모셔 1년에 세번 제사를 지냈다. 구한말 마지막까지 남아 있었던 궁술연습장이었던 황학정은 건평 59㎡에 정면4칸 측면2칸에 팔작지붕이며 우측으로부터 2칸 추녀 밑에 황학정이라는 현판이 걸려 있다.",
             "eng": "This is the site of Sajikdan, the altar built by King Taejo when he made Hanyang the capital and built the palace and Jongmyo Shrine. The area around the altar became a park in 1921. Built in 1394 following Goryeo customs, the altar had a shrine to the god of the earth in the east and the god of grain in the west, with rites held three times a year. Hwanghakjeong, the last archery range of the late Joseon period, is also here."
-        }
+        },
+        "summary": {
+            "ko": "조선 사직단과 황학정이 있는 종로 역사 공원",
+            "eng": "A Jongno history park with the Joseon altar Sajikdan"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 76,
@@ -985,7 +1600,16 @@
         "info": {
             "ko": "우장산은 강서구 중앙에 위치하여 도심 속에서 숲과 예술공간 체육시설 등이 조화롭게 어우러진 공원이다. 산 이름은 옛날 가뭄이 들었을 때 양천 현감이 기우제를 올린 데서 유래한다. 기우제는 세 번에 걸쳐 올렸는데 세 번째 기우제를 올리는 날에는 비가 쏟아지기 때문에 미리 비옷을 준비해 올라갔다 하여 우장산(雨裝山)이라 하였다 한다.  공원에는 두 개의 봉우리가 있는데 서울 정보 기능대학이 있는 봉우리를 원당산 새마을지도자탑이 있는 봉우리를 검두산(또는 검덕산 검지산 검둥)이라 불렸으나 지금은 모두 우장산이라 부른다. 그리고 자연생태가 다양한 탐방코스를 걸으며 숲해설가로부터 숲 속의 식물 곤충 동물 등 생태해설을 들으며 자연놀이도 즐길 수 있는 자연체험교실이 7월부터 12월까지 매월 둘째 주 토요일 오전 10시부터 12시까지 우장산에서 운영되고 있어 지역주민들로부터 많은 호응을 받고 있다.",
             "eng": "Located in central Gangseo-gu, Ujangsan Park combines forest, arts spaces and sports facilities. The name comes from rain rituals held by the Yangcheon magistrate during droughts: rain always fell on the third ritual, so people brought raincoats ('ujang') with them. The park has two peaks, once called Wondangsan and Geomdusan, both now called Ujangsan. From July to December, nature classes with forest guides are held on the second Saturday of each month from 10 a.m. to noon."
-        }
+        },
+        "summary": {
+            "ko": "숲, 예술 공간, 운동시설이 어우러진 강서구 공원",
+            "eng": "A Gangseo-gu park combining forest, arts spaces and sports facilities"
+        },
+        "activities": [
+            "walk",
+            "sports",
+            "culture"
+        ]
     },
     {
         "id": 77,
@@ -998,7 +1622,14 @@
         "info": {
             "ko": "한국 최초의 여기자인 최흔희씨가 3?1운동 당시 여성 참가자는 '직접 일병의 총칼에 대결했던 홍안의 소녀들이 이제는 귀가 멀고 눈이 어둡고 허리가 굽은 할머니가 되었으나 나머지 기백을 다시 모아 망각속에서 사그라져 가는 그날의 분노와 저항을 되새기면서 쇠잔한 몸이지만 나머지 생애에서 무엇을 조국에 바칠 수 있을까'하는 마음으로 1967년 4월15일 동아일보에 '독립공원을 설립해야 한다'는 글을 투고하고 박정희 대통령에게 건의 하였다. 정부는 1967년 5월15일 공원을 지정하고 1989년부터 1990년까지 공원을 조성 현재에 이르고 있다.",
             "eng": "Choi Eun-hui, Korea's first female journalist, wrote in the Dong-A Ilbo on April 15, 1967, calling for an independence park. She wrote that the young women who had faced Japanese guns and swords in the March 1st Movement were now elderly, and wanted to keep the memory of that day's resistance alive, and she also petitioned President Park Chung-hee. The government designated the park on May 15, 1967, and it was built in 1989–1990."
-        }
+        },
+        "summary": {
+            "ko": "3·1운동 정신을 기리기 위해 만든 공원",
+            "eng": "A park created to honor the spirit of the March 1st Movement"
+        },
+        "activities": [
+            "history"
+        ]
     },
     {
         "id": 78,
@@ -1011,7 +1642,15 @@
         "info": {
             "ko": "삼청공원은 1940년 3월 12일자로 공원으로 지정되었는데 당신 고시된 140개 도시계획공원중 제1호로 삼청동은 깊은 골안에 도교의 삼청전(三淸殿) 즉 소격전(昭格殿)이 있었던 연유로 인하여 내려 온것이라고도 하고 혹은 산 물과 그곳에 사는 사람이 맑아서 삼청동이 되었다고 하기도 한다. 삼청공원은 호젓한 산책로에 주위 경치가 좋아 많은 사람들이 오가는 곳으로 고려충신 정몽주와 그이 어머니의 시조비가 있으며 공원입구에서 산책로를 따라 계곡을 서서히 올라가면 삼청공원 약수터가 나온다. 예부터 이름난 약수터를 찾는 시민들의 발길이 아직도 끊일줄 모르고 오염되지 않는 맑은 물을 맛볼 수도 있다. 특히 공원주변에 오래된 벚꽃이 많아 매년 4월경 아름다운 벚꽃을 구경하려는 시민들이 꾸준히 늘고 있으며 공원내 배드민턴장 테니스장 어린이 놀이터 다목적 공터 및 매점 등이 있어 공원을 이용하는 시민들에게 편의를 제공해 주고 있다.",
             "eng": "Designated on March 12, 1940, Samcheong Park was the first of 140 city-planned parks announced at that time. Samcheong-dong is said to be named after a Taoist shrine, Samcheongjeon, or after its clear ('cheong') mountains, water and people. Its quiet trails and scenery attract many visitors. It has a poetry monument of Goryeo loyalist Jeong Mong-ju and his mother, and a famous mineral spring up the valley. Its old cherry trees draw crowds every April, and it has badminton and tennis courts, a playground, an open area and a snack shop."
-        }
+        },
+        "summary": {
+            "ko": "조용한 숲길과 약수터가 있는 삼청동 공원",
+            "eng": "A Samcheong-dong park with quiet trails and a mineral spring"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 79,
@@ -1024,7 +1663,16 @@
         "info": {
             "ko": "인왕산은 해발 338.2m로 화강암이 유난히 노출된 것이 특징이다 . 경북궁의 주산을 중심으로 인왕산은 서울 내사산(內四山)의 우백호에 해당되며 그안산(案山)인 남산은 능선이 매우 부드럽고 좌청룡인 동쪽의 낙산은 밋밋하고 얕은 지세이다 인왕산의 주봉은 둥글 넓적하면서도 남산같이 부드럽거나 단조롭지 않다. 또한 뾰족한 북악처럼 유달리 뛰어나지는 않지만 늠름한 남성적인 산세이다 인왕산은 불법의 수호신으로 사문(寺門) 또는 수미단 전면의 좌우에 안치하는 금강역사로서 둘 다 용맹하고 험악한 얼굴을 가지며 일명 이왕(二王) 또는 금강신(金剛神) 이라 한다. 이렇듯 인왕산은 불교와 밀접한 관계를 가지고 있다 인왕산에는 선바위를 비롯하여 바위의 형상이 실제의 사물과 유사한 기암괴석들로 가득하여 어느 때 올라 보아도 그때마다 느낌을 가질수 있는 명산이며 인왕산에 오르는 등산길로는 크게 8개노선의 중요 등산로가 있다.",
             "eng": "Inwangsan (338.2 m) is notable for its exposed granite. In Seoul's feng shui it is the 'white tiger' on the right of Gyeongbokgung Palace's guardian mountain, while Namsan has gentle ridges and Naksan to the east is low. Its main peak is broad and round, with a bold, rugged character. The name refers to Inwang, the guardian deities of Buddhism, showing the mountain's close ties to Buddhism. It is full of oddly shaped rocks, such as Seonbawi, and has eight main hiking routes."
-        }
+        },
+        "summary": {
+            "ko": "화강암 바위와 한양도성이 어우러진 인왕산",
+            "eng": "Inwangsan, a rugged granite mountain along the old city wall"
+        },
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
     },
     {
         "id": 80,
@@ -1037,7 +1685,15 @@
         "info": {
             "ko": "상도공원의 주봉인 국사봉(國思峰)은 글자 그대로 양녕대군이 이 산에 올라 나라를 생각하고 임금을 걱정했기 때문에 붙여진 것이다. 양녕대군은 왕세자로서 스스로 실적을 저질러 폐세자가 되어 왕의 자리를 동생에게 물려준 뒤 대궐에서 쫓겨났지만 그는 형제 간에 우애가 지극하여 이 산에서 멀리 경복궁을 바라보며 나라와 세종의 일을 걱정했다고 한다.",
             "eng": "The main peak of Sangdo Park, Guksabong ('thinking of the nation'), is named after Grand Prince Yangnyeong. He gave up his place as crown prince to his younger brother, King Sejong, and left the palace, but he is said to have climbed this hill and looked toward Gyeongbokgung, worrying about the nation and his brother."
-        }
+        },
+        "summary": {
+            "ko": "양녕대군 이야기가 깃든 동작구 국사봉 공원",
+            "eng": "A Dongjak-gu park on Guksabong, tied to Grand Prince Yangnyeong"
+        },
+        "activities": [
+            "walk",
+            "history"
+        ]
     },
     {
         "id": 81,
@@ -1050,7 +1706,16 @@
         "info": {
             "ko": "일자산근린공원은 비교적 낮은 산지로 동고서저의 지형을 이루고 있으며 강동구 둔촌동과 하남시 초이동의 경계선에 위치하고 있다. 산 정상부가 기복이 거의 없이 일자(一字)처럼 생겨 일자산(一字山)이라는 이름이 붙었으며 정상에는 강동구가 서울에서 가장 먼저 해를 맞이하는 곳임을 상징하는 해맞이 광장이 위치하고 길동 배수지 위에는 2006년 허브와 천문을 테마로 한 허브천문공원이 조성되었다. 2008년 3월에는 잔디광장, X-게임장, 실외 농구장, 실내배드민턴장, 폭포 등이 조성되어 지역 주민들의 휴식공간으로 각광받고 있으며, 2024년 6월에는 천연목재를 사용한 복합놀이대 등 9종의 놀이시설을 도입한 자연정원놀이터를 조성하여 어린이의 감수성과 창의성을 극대화할 수 있도록 하였다. 일자산 내 길동생태공원은 도심 속에서 생태를 체험할 수 있는 공간을 제공하고 또한 둔굴에는 둔촌 이집 선생과 관련된 역사의 뿌리가 산재되어 있다.",
             "eng": "Iljasan is a low hill, higher in the east and lower in the west, on the border of Dunchon-dong in Gangdong-gu and Choi-dong in Hanam. Its flat summit looks like the character 一 ('il'), giving it its name. At the top is a sunrise plaza marking Gangdong-gu as the first place in Seoul to see the sunrise, and an herb and astronomy park was built on the Gildong reservoir in 2006. A lawn, X-Games area, basketball and indoor badminton courts and a waterfall were added in 2008, and a nature playground with wooden play structures opened in June 2024. Gildong Ecological Park is also on Iljasan."
-        }
+        },
+        "summary": {
+            "ko": "서울에서 해가 가장 먼저 뜨는 강동구 언덕",
+            "eng": "A Gangdong-gu hill with Seoul's first sunrise and an herb park"
+        },
+        "activities": [
+            "view",
+            "nature",
+            "picnic"
+        ]
     },
     {
         "id": 82,
@@ -1063,7 +1728,15 @@
         "info": {
             "ko": "쌍문공원은 북동?서의 북한산과 도봉산의 지맥이 합류하는 곳에 위치하여 주 능선이 동서로 축을 형성하며 구릉지로 되어 있다. 전반적으로 급경사이며 부지 남쪽 쌍문로 인접 부분에 완만한 지형을 이루고 있다. 세심천 청심천 약수터 2개소가 있으며 아까시나무 리기다소나무 밤나무 상수리나무 신갈나무 굴참나무 군락이 있다.",
             "eng": "Ssangmun Park lies where the ridges of Bukhansan and Dobongsan meet, with a main ridge running east to west across rolling hills. Most of it is steep, with gentler ground near Ssangmun-ro to the south. It has two springs, Sesimcheon and Cheongsimcheon, and groves of acacia, pitch pine, chestnut and oak trees."
-        }
+        },
+        "summary": {
+            "ko": "북한산과 도봉산 능선이 만나는 도봉구 공원",
+            "eng": "A Dobong-gu park where the Bukhansan and Dobongsan ridges meet"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 83,
@@ -1076,7 +1749,15 @@
         "info": {
             "ko": "수락산의 명칭은 내원암 일대 계곡에 바위가 벽을 이루고 있어 물이 굴러떨어지므로 수락이라 하였다는 설과 골짜기 물이 맑아 금류 은류 옥류라는 폭포를 이루어 떨어지는 자태에서 이름이 붙여졌다는 전설도 있으며 명당 기슭에는 선조의 생부인 덕흥대원군의 묘역과 흥국사 내원암 덕릉고개가 있으며 왕실의 지원으로 사찰들이 번창한 곳이다. 수락계곡지구 노원골 지구 동막골 지구로 세부 되어 있으며 수락계곡지구는 벽운 유원지와 연계하여 조성하고 기존의 약수터 야영장을 정비하여 인근 주민들의 휴식공간으로 활용하고 있고 동막골 지구는 서울시 최초 도심형 자연휴양림을 조성을 통해 도심속에서 자연을 충분히 누릴 수 있도록 쾌적하고 안전한 쉼터를 제공하고자 한다.",
             "eng": "Suraksan ('falling water mountain') is said to be named after the water tumbling over rock walls in the valley around Naewonam Hermitage, or after its clear waterfalls, Geumryu, Eunryu and Okryu. At its foot are the tomb of Deokheung Daewongun (father of King Seonjo), Heungguksa Temple and Naewonam, temples that flourished with royal support. The park has three areas: Surak Valley, Nowongol and Dongmakgol, where Seoul's first urban natural recreation forest is being created."
-        }
+        },
+        "summary": {
+            "ko": "계곡과 폭포, 사찰이 있는 노원구 수락산",
+            "eng": "Suraksan in Nowon-gu, with valleys, waterfalls and temples"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 84,
@@ -1089,7 +1770,15 @@
         "info": {
             "ko": "현재의 석촌호수 북쪽 잠실벌은 서호의 남쪽에 나룻터가 있던 한강이었으나 세월이 지남에 따라 토사가 쌓여 인공섬이 생기면서 광진교밑에서부터 잠실야구장까지 지금의 석촌호수를 지나는 송파강과 신천강을 이루는 샛강이 생기게 되었다. 1969년 한강본류의 하상 정비 개발에 착수하면서 이 강을 매립하였으나 일부는 호수로 남겨놓았고 1980년대초 호수를 정비하여 공원화하였다. 송파나루공원은 송파대로가 개통하면서 동서로 같은 모양의 동호 서호로 나누어져 있으며 호수와 공원으로 조성된 이상적인 형태의 공원으로 조깅코스 및 산책로가 설치되어 있어 시민들의 휴식공간으로 널리 이용되고 있다. 서호에는 서울놀이마당 및 롯데월드의 매직아일랜드가 설치되어 있다.",
             "eng": "The Jamsil area north of today's Seokchon Lake was once part of the Han River, with a ferry landing ('naru'). Over time, sediment formed islands and side channels, the Songpa and Sincheon rivers. When the Han River was redeveloped in 1969, the channels were filled in except for part that was left as a lake, and it was turned into a park in the early 1980s. Songpa-daero divides it into matching East and West Lakes, with jogging and walking paths all around. The West Lake has Seoul Nori Madang and Lotte World's Magic Island."
-        }
+        },
+        "summary": {
+            "ko": "석촌호수 둘레를 걷는 송파 대표 산책 공원",
+            "eng": "Songpa's favorite walking park around Seokchon Lake"
+        },
+        "activities": [
+            "walk",
+            "picnic"
+        ]
     },
     {
         "id": 85,
@@ -1102,7 +1791,16 @@
         "info": {
             "ko": "양화대교 중간에 위치한 선유도공원은 과거의 정수장 건축구조물을 재활용하여 국내 최초로 조성된 환경재생 생태공원이자 “물(水)의 공원”입니다. 선유도일대 11만㎡의 부지에 기존건물과 어우러진 수질정화원 수생식물원환경물놀이터 등 다양한 수생식물과 생태숲을 감상할 수 있고 선유도이야기관와 시간의정원 등 다양한 볼거리와 휴식공간을 통해 생태교육과 자연체험의 장을 제공하고있습니다.",
             "eng": "Located in the middle of Yanghwa Bridge, Seonyudo Park is Korea's first ecological park made by recycling an old water treatment plant, a true 'park of water'. Across its 110,000 ㎡, old structures blend with a water purification garden, an aquatic plant garden, a water playground and woods. Exhibits such as the Seonyudo Story Hall and the Garden of Time make it a place for ecological education and enjoying nature."
-        }
+        },
+        "summary": {
+            "ko": "옛 정수장을 재활용한 한강 위의 생태공원",
+            "eng": "An eco park on a Han River island, made from an old water treatment plant"
+        },
+        "activities": [
+            "nature",
+            "walk",
+            "kids"
+        ]
     },
     {
         "id": 86,
@@ -1115,7 +1813,15 @@
         "info": {
             "ko": "손기정체육공원은 손기정 선수가 1936년 독일 베를린 올림픽 마라톤에서 금메달을 딴 것을 기념하기 위해 출신학교인 양정 중고등학교를 이전한 후 만든 체육공원이다. 1987년 9월 조성되었는데 2020년에 러닝을 중심으로 하는 다채로운 문화 체육 공간으로 재탄생했다. 큰 공간을 차지하며 축구장으로 이용되던 운동장을 마라톤과 보행이 가능한 트랙으로 조성해서 걷고 뛰기가 모두 가능하도록 했다. 손기정체육공원에는 러닝트랙, 다목적운동장, 어린이 도서관, 어린이 놀이터, 게이트볼장 등의 시설이 시설이 갖추어져 있고 이 밖에도 러닝센터와 손기정 기념관이 있다.",
             "eng": "This sports park commemorates Sohn Kee-chung's gold medal in the marathon at the 1936 Berlin Olympics, built on the site of his school, Yangjeong Middle and High School, after it moved. Opened in September 1987, it was reborn in 2020 as a running-focused culture and sports space, with the old soccer field turned into a track for walking and running. It has a running track, a multipurpose field, a children's library, a playground, a gateball court, a running center and the Sohn Kee-chung Memorial Hall."
-        }
+        },
+        "summary": {
+            "ko": "손기정 선수를 기념한 달리기 중심 체육공원",
+            "eng": "A running-focused sports park honoring marathoner Sohn Kee-chung"
+        },
+        "activities": [
+            "sports",
+            "walk"
+        ]
     },
     {
         "id": 87,
@@ -1128,7 +1834,15 @@
         "info": {
             "ko": "돈암동 성북동 일대에 걸쳐 있고 북악산길과 성북구민회관 성북여성회관 고밀도 아파트 단지 등에 인접하여 있다. 정상부에서 남측으로 서울 시내 전체 조망이 가능하며 북동측으로 정릉과 도봉산의 경관을 조망할 수 있고 북악스카이웨이 변을 따라 있는 수영장과‘곰의집’음식점은 인공식재한 향나무와 송림으로 꾸며진 공간으로 휴게장소로서 아늑한 분위기를 연출하고 있다.",
             "eng": "Spanning Donam-dong and Seongbuk-dong, the park is near Bugaksan-gil, the Seongbuk District Hall, the Seongbuk Women's Hall and large apartment complexes. The summit offers views over all of central Seoul to the south, and Jeongneung and Dobongsan to the northeast. Along the Bukak Skyway, a swimming pool and the 'Bear House' restaurant are surrounded by juniper and pine trees, creating a cozy rest area."
-        }
+        },
+        "summary": {
+            "ko": "서울 도심이 한눈에 보이는 성북구 언덕 공원",
+            "eng": "A Seongbuk-gu hill park with views over central Seoul"
+        },
+        "activities": [
+            "walk",
+            "view"
+        ]
     },
     {
         "id": 88,
@@ -1141,7 +1855,15 @@
         "info": {
             "ko": "산이름은 봉제산으로 산을 위에서 내려다보면 마치 학이 알을 품고 앉아 있는 형국이라 하여 붙여졌고 주봉을 매봉이라 부른다. 이외에도 능동산 매봉산 수당산 화곡산이라고도 불렸으며 능동산이란 이름은 1760년대 해동지도 채색 필사본에 표기되어있다. 매봉산은 주 봉우리 이름에서 유래되었고 수당산은 서낭당이 있어 마을의 안녕과 무병장수를 기원한 것에서 유래되었으며 1967년 이후에는 화곡산이라 불렸다. 공원 이름은 당초 등촌동 백석중학교와 등촌 초등학교 근방에서 과거에 흰 돌이 난다하여 백석(白石)이라 불리다가 2004년 공원 명칭이 생소하다는 여론이 있어 산이름인 ‘봉제산’으로 알기 쉽게 변경되었다. 법성사 용문사 사찰과 배드민턴 약수터가 있으며 울창한 산림과 산책로가 잘 조성되어 있다.",
             "eng": "Seen from above, the mountain looks like a crane sitting on its eggs, giving it the name Bongjesan, and its main peak is called Maebong. It has also been called Neungdongsan (on a 1760s map), Maebongsan, Sudangsan (after a village shrine where people prayed for health and long life) and, since 1967, Hwagoksan. The park was first called Baekseok ('white stone') after the white rocks found nearby, but was renamed after the mountain in 2004 because the old name was unfamiliar. It has Beopseongsa and Yongmunsa temples, badminton courts, a spring, thick forest and good walking trails."
-        }
+        },
+        "summary": {
+            "ko": "학이 알을 품은 모양의 강서구 봉제산",
+            "eng": "Bongjesan in Gangseo-gu, said to look like a crane on its eggs"
+        },
+        "activities": [
+            "hike",
+            "walk"
+        ]
     },
     {
         "id": 89,
@@ -1154,7 +1876,15 @@
         "info": {
             "ko": "서울 강북의 끝자락인 도봉산과 수락산 사이에 세계 4대 꽃 중 하나로 꼽히는 붓꽃이 가득한 특수 식물원인 서울창포원은 약 1만 6천 평에 붓꽃원 약용식물원 습지원 등 12개 테마로 구분 조성되었습니다. 붓꽃원에는 노랑꽃창포 부처 붓꽃 타레붓꽃 범부채 등 '붓'모양의 꽃봉오리로 된 붓꽃류 130여 종의 다양한 붓꽃 30만 본을 심어 붓꽃의 아름다움을 감상할 수 있습니다. 또한 약용식물원에서는 우리나라에서 생산되는 약용식물의 대부분을 한자리에서 관찰할 수 있으며 습지원에서는 각종 수생식물과 습지생물들을 관찰할 수 있도록 관찰덱이 설치되어 있습니다. 초화원에는 꽃 나리 튤립 등 화려한 꽃들이 계절별로 피어납니다.",
             "eng": "Between Dobongsan and Suraksan at the northern edge of Seoul, the Seoul Iris Garden is a specialty botanical garden full of irises, one of the world's four great flowers. Its 52,000 ㎡ is divided into 12 themed areas, including an iris garden, a medicinal herb garden and a wetland. The iris garden has 300,000 plants of about 130 iris varieties. The medicinal garden shows most of Korea's medicinal plants in one place, the wetland has observation decks for aquatic plants and wildlife, and the flower garden blooms with lilies, tulips and other flowers through the seasons."
-        }
+        },
+        "summary": {
+            "ko": "130여 종 붓꽃이 피는 도봉구 테마 식물원",
+            "eng": "A Dobong-gu garden with about 130 iris varieties"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 90,
@@ -1167,7 +1897,16 @@
         "info": {
             "ko": "서울 강북과 도봉 등 6개구에 둘러싸여 있는 초대형 공원인 '북서울꿈의숲'은 과거 드림랜드가 있던 자리 66만여㎡에 조성된 녹지공원으로 월드컵공원과 올림픽공원 서울숲에 이어 서울에서 4번째로 큰 공원입니다. 숲이 울창해 아름다운 풍광을 자랑하는 벽오산 오패산으로 둘러싸여 있는 '북서울꿈의숲'은 벚꽃길과 단풍숲 등의 생태적 조경공간 대형연못인 월영지와 월광폭포 등의 전통경관 그리고 북한산과 도봉산 수락산을 한눈에 볼 수 있는 49.7미터의 전망대와 다양한 장르의 고품격 문화예술이 일년 내내 펼쳐지는 '꿈의숲아트센터'등의 공연장과 전시장 레스토랑 전망타워 등이 있는 서울을 대표하는 세계적인 공원입니다.",
             "eng": "Surrounded by six districts, including Gangbuk and Dobong, Dream Forest (Buk Seoul Kkumui Soop) is a huge green park of about 660,000 ㎡ on the former site of Dreamland. It is Seoul's fourth-largest park, after World Cup Park, Olympic Park and Seoul Forest. Surrounded by the wooded Byeogosan and Opaesan, it has cherry blossom paths, maple forests, the large Wolyeongji Pond and Wolgwang Falls, a 49.7 m observatory with views of Bukhansan, Dobongsan and Suraksan, and the Dream Forest Arts Center, which hosts performances and exhibitions all year, along with restaurants."
-        }
+        },
+        "summary": {
+            "ko": "벚꽃길과 단풍숲, 연못이 있는 강북의 큰 공원",
+            "eng": "A huge northern Seoul park with cherry blossoms, maples and a pond"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "picnic"
+        ]
     },
     {
         "id": 91,
@@ -1180,7 +1919,15 @@
         "info": {
             "ko": "2009년 10월 개장한 서서울호수공원은 양천구 신월동에 위치한 옛 신월정수장을 공원 조성 사업을 통해 '물'과 '재생'을 테마로 한 친환경공원입니다. 1959년 김포 정수장으로 처음 문을 연 것을 50년 만에 시민의 쉼터로 멋지게 새 단장을 하여 공원으로 개방하였습니다. 이후 청소년 유스타운 건립 임대주택 건립 영어체험마을 건립 등 다양한 개발계획이 거론되었으나 2006년경 서울의 지역 간 불균형을 해소하고 서남권의 대표적인 테마공원을 만들어 지역 활성화의 발판을 삼고자 최종적으로 공원을 조성하기로 결정되었습니다. 또한 부천시와 경계를 이루는 능골산 또한 건강한 숲으로 복원하고 등산로를 정비하여 함께 공원으로 조성하여 여의도공원 양재 시민의 숲에 버금가는 규모를 자랑하며 서남권 최대 규모의 테마공원으로 다시 태어났습니다.",
             "eng": "Opened in October 2009, Seoseoul Lake Park in Sinwol-dong, Yangcheon-gu, is an eco-friendly park with a 'water and regeneration' theme, built on the former Sinwol Water Treatment Plant. First opened as the Gimpo Water Treatment Plant in 1959, it was turned into a public park after 50 years. After several other development plans were considered, Seoul decided around 2006 to make it a signature theme park for southwest Seoul. Together with Neunggolsan on the Bucheon border, whose forest and trails were restored, it rivals Yeouido Park and Maeheon Citizens' Forest in size and is the largest theme park in southwest Seoul."
-        }
+        },
+        "summary": {
+            "ko": "옛 정수장을 바꾼 물과 재생 테마의 호수공원",
+            "eng": "A lake park on a former water plant, themed on water and renewal"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 92,
@@ -1193,7 +1940,16 @@
         "info": {
             "ko": "개발제한구역 내 비닐하우스 등으로 훼손된 곳을 복원하여 학생소풍 및 가족단위 피크닉을 주제로 한 체험형 공원입니다. 인위적 시설을 최소화하였으며 건강한 숲을 주제로 한 생태학습 공원으로 휴양과 청소년 문화, 다양한 조경시설 등으로 남녀노소 모두에게 열려있는 자연 속 편안한 휴식처로서 각광받고 있는 공원입니다.",
             "eng": "Land in the greenbelt that had been damaged by vinyl greenhouses was restored as a hands-on park for school outings and family picnics. With minimal artificial structures, it is an ecological learning park themed around healthy forests, offering recreation, youth culture and a relaxing natural retreat for people of all ages."
-        }
+        },
+        "summary": {
+            "ko": "가족 소풍과 캠핑을 즐기는 중랑구 숲 공원",
+            "eng": "A Jungnang-gu forest park for family picnics and camping"
+        },
+        "activities": [
+            "picnic",
+            "nature",
+            "kids"
+        ]
     },
     {
         "id": 93,
@@ -1206,7 +1962,16 @@
         "info": {
             "ko": "2004. 1월 개원한 솔밭공원은 34,955㎡의 부지에 주민들을 위한 각종 조경ㆍ문화ㆍ운동시설을 갖춘 도심 속 쉼터이자 인근 주민들의 산책로로 각광 받고 있다. 이 곳은 자생하고 있는 소나무를 최대한 보존한 가운데 조경시설, 운동시설, 휴식시설, 야외무대, 문화시설 등을 갖추어 시민들을 위한 생태문화공원으로 꾸며져 있다. 솔밭공원은 복잡한 도심의 일상에 지친 시민들이 즐겨 찾는 서울의 새로운 명소이다.",
             "eng": "Opened in January 2004, Solbat ('pine grove') Park covers 34,955 ㎡ and is a popular city retreat and walking spot with landscaping, cultural and sports facilities. Its native pine trees were preserved as much as possible, and it has rest areas, an outdoor stage and cultural facilities, making it an ecological culture park. It has become a favorite new spot for city dwellers tired of daily life."
-        }
+        },
+        "summary": {
+            "ko": "소나무숲을 살린 강북구 생태 문화 공원",
+            "eng": "A Gangbuk-gu park built around a preserved native pine grove"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "culture"
+        ]
     },
     {
         "id": 94,
@@ -1219,7 +1984,15 @@
         "info": {
             "ko": "금천체육공원은 체육시설이 잘 갖추어진 공원으로 지역 주민들의 건강에 많은 도움을 주고 있으며, 다목적운동장과 농구장, 배드민턴장, 맨발지압로, 황톳길, 야외운동기구 등이 갖추어져 있다. 2024년에 새로 조성된 전망대는 금천을 상징하는 GC 조형물과 소나무가 어우러진 포토 스폿으로, 도심과 자연경관을 한 눈에 조망할 수 있다.",
             "eng": "Geumcheon Sports Park is well equipped for exercise, with a multipurpose field, basketball and badminton courts, a barefoot acupressure path, a red clay path and outdoor exercise equipment. A new observatory built in 2024 is a photo spot with a 'GC' sculpture symbolizing Geumcheon and pine trees, offering views of both the city and nature."
-        }
+        },
+        "summary": {
+            "ko": "운동시설과 전망대가 있는 금천구 체육공원",
+            "eng": "A Geumcheon-gu sports park with an observatory and photo spot"
+        },
+        "activities": [
+            "sports",
+            "view"
+        ]
     },
     {
         "id": 95,
@@ -1232,7 +2005,15 @@
         "info": {
             "ko": "서울시 서남부에 위치하여 경기도에서 서울도심으로 진입하는 관문 성격의 교통 요충지로 박미고개길의 자연 지형을 이용하여 경사면에 인공폭포를 조성하고 상부는 문화회관과 공원시설을 하부는 연못 형태의 수조가 있으며 인공폭포는 시계지역을 지나는 차량과 사람들에게 청량감을 심어주고 랜드마크적인 요소를 강하게 부각시켜 보행자 뿐아니라 운전자에게 도심지로 진압하는 관문으로 인식시키고 문화회관 및 휴게공간은 지역 주민들에게 생활권 거점 공원으로 이용되고 있다.",
             "eng": "Located in southwest Seoul at a gateway from Gyeonggi-do into the city, the park uses the natural slope of Bakmigogae-gil for an artificial waterfall, with a cultural center and park facilities above and a pond below. The waterfall refreshes passing drivers and pedestrians and is a landmark marking the entrance to Seoul, while the cultural center and rest areas serve as a neighborhood park for local residents."
-        }
+        },
+        "summary": {
+            "ko": "서울 관문의 인공폭포와 문화센터가 있는 공원",
+            "eng": "A park at Seoul's southwest gateway with an artificial waterfall"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 96,
@@ -1245,7 +2026,15 @@
         "info": {
             "ko": "자연생태 체험교실 숲에서 놀자!! 등 자연체험 프로그램이 진행되는 생태연못(습지) 미네랄이 함유된 약수터 운동 공간인 배드민턴장 2개소와 휄스형 체육시설 에어로빅 등 생활체육 프로그램이 운영되는 다목적 광장 또한 산벚나무 복자기 노루오줌 옥잠화 등 다양한 수목과 야생초화가 식재되어 있어 금천구민들이 휴식 및 운동공간으로 즐겨 찾는 도심속의 공원임.",
             "eng": "A city park popular with Geumcheon-gu residents for relaxing and exercising. It has an ecological pond (wetland) used for nature programs such as 'Let's Play in the Forest', a mineral spring, two badminton courts, fitness equipment, and a multipurpose plaza for aerobics and other exercise classes. Wild cherry, maple, astilbe and hosta are among its many trees and wildflowers."
-        }
+        },
+        "summary": {
+            "ko": "생태연못과 약수터가 있는 금천구 동네 공원",
+            "eng": "A Geumcheon-gu park with an ecological pond and mineral spring"
+        },
+        "activities": [
+            "nature",
+            "sports"
+        ]
     },
     {
         "id": 97,
@@ -1258,7 +2047,15 @@
         "info": {
             "ko": "면적 1만 5520㎡의 도봉구 발바닥공원은 마른하천인 방학천을 따라 방학3동 270-1번지 일대에 조성된 생태공원이다. 1960년대 중반 형성되기 시작한 무허가 판자촌 130여동을 헐어내고 4년여간의 공사 끝에 2002년 5월 문을 열었다. 쓰레기와 오물 악취가 풍기는 기피 장소였던 방학천 일대가 구민들의 사랑을 독차지하는 쉼터로 재탄생하게 된 것이다. 왜 하필 발바닥 공원일까. 지저분한 판자촌에서 녹색 공원으로 변신한 운명과 닮아서다. 평소 하찮게 여기다 최근 중요성을 인정받고 있는 우리몸의 발바닥과 비슷하다고 해서 붙여졌다. 문을 연지 10년이 지난 지금 발바닥공원은 연산군묘 도봉산 옹기민속박물관 등과 어깨를 나란히 하며 도봉구 10대 명소로 꼽히고 있다.",
             "eng": "Balbadak ('sole of the foot') Park is a 15,520 ㎡ ecological park along Banghakcheon Stream in Dobong-gu. About 130 illegal shacks built from the mid-1960s were cleared, and after four years of work the park opened in May 2002, turning a smelly, garbage-filled area into a beloved resting place. It is named after the sole of the foot, which is usually overlooked but increasingly valued, just as this neglected area became a green park. It is now one of Dobong-gu's top 10 attractions, alongside the tomb of Prince Yeonsan, Dobongsan and the Onggi Folk Museum."
-        }
+        },
+        "summary": {
+            "ko": "방학천을 따라 만든 도봉구 생태공원",
+            "eng": "A Dobong-gu ecological park along Banghakcheon Stream"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 98,
@@ -1271,7 +2068,14 @@
         "info": {
             "ko": "창동 주공18단지와 19단지 사이에 위치한 공원으로 1980년도 창동 일대가 아파트 단지로 개발되면서 기부채납되어 조성된 근린공원이다.",
             "eng": "Located between Chang-dong Jugong Apartment Complexes 18 and 19, this neighborhood park was built on land donated when the Chang-dong area was developed into apartment complexes in the 1980s."
-        }
+        },
+        "summary": {
+            "ko": "창동 아파트 단지 사이의 작은 동네 공원",
+            "eng": "A small neighborhood park between Chang-dong apartment blocks"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 99,
@@ -1284,7 +2088,15 @@
         "info": {
             "ko": "동대문구내 근린공원부지 하부를 활용 폐기물 처리시설로 설치?운영하는 계획에 따라 상부를 공원으로 활용 주변 여건과 조화로운 친환경적인 공원을 조성하여 지역주민을 위한 휴게 문화 운동 등 다양한 옥외 활동 및 정서함양을 위한 장을 마련하는 공간",
             "eng": "Under a plan to build a waste treatment facility underground in Dongdaemun-gu, the space above it was turned into an eco-friendly park that fits its surroundings, giving local residents a place for rest, culture, exercise and other outdoor activities."
-        }
+        },
+        "summary": {
+            "ko": "지하 처리시설 위에 만든 동대문구 친환경 공원",
+            "eng": "An eco-friendly Dongdaemun-gu park built above an underground facility"
+        },
+        "activities": [
+            "sports",
+            "walk"
+        ]
     },
     {
         "id": 100,
@@ -1297,7 +2109,15 @@
         "info": {
             "ko": "상암근린공원은 15000세대 43000명 거주 규모로 사업시행중인 상암택지개발지구 중심에 위치하고 있어 접근성이 편리하고 이용인구가 많으며 2000. 9. 27자로 공원조성 완료되어 산책로 생태연못 관리사무소 화장실 등 기반시설이 잘 갖추어져 있습니다. 광장과 상암산 및 기 조성된 기반시설이 한곳에 모여 있어 이용동선이 짧고 생태연못을 활용한 수생동식물 관찰 등 생태학습프로그램을 운영하고 있습니다. 관리사무소 내에는 유모차대여소 모유수유소가 설치되어 있으며 여성이 산책하기 편리하고 CCTV 비상벨 등이 설치되어 있어 2010년 하반기 ‘여행(女幸)공원’으로 지정되었습니다.",
             "eng": "Sangam Park is at the center of the Sangam housing district (about 15,000 households and 43,000 residents), so it is easy to reach and busy. Completed on September 27, 2000, it has walking paths, an ecological pond, a management office and restrooms. Its plaza, Sangamsan and other facilities are close together, and its pond is used for programs observing aquatic plants and animals. The office has stroller rental and a nursing room, and with CCTV and emergency bells it was designated a 'women-friendly park' in 2010."
-        }
+        },
+        "summary": {
+            "ko": "생태연못과 산책로가 있는 상암동 동네 공원",
+            "eng": "A Sangam-dong park with walking paths and an ecological pond"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 101,
@@ -1310,7 +2130,16 @@
         "info": {
             "ko": "마포팔경 중에 하나(우산목적:牛山牧笛일-와우산에 은은히 들려오는 목동들의 피리소리)인 와우산은 소가 누워있는 모양으로 풍수지리설에 의하면 예전에 큰 소가 길마는 무악에다 벗어놓고 굴레는 북아현동 163번지 남쪽 네거리에 벗은 다음 여물통은 하수동 132-2번지 앞에 두고 서강을 향하여 내려가다가 누워서 뿔은 서강초등학교 자리 머리부분은 서강시민아파트 엉덩이는 와우시민아파트 자리에 있었던 데서 유래되었다 한다 와우배수지 상부에 다양한 시설을 갖춘 체육공원에서 가족단위의 운동을 즐길 수 있으며 체육공원 뒤로 자연적인 숲을 따라 산책하면 약수터를 지나 자연학습관찰원으로 이어져 휴식과 체력단련을 동시에 즐길 수 있다.",
             "eng": "Wausan, one of the Eight Scenic Views of Mapo (famous for the faint sound of herdsmen's flutes), is shaped like a lying cow ('wau'). Feng shui legend says a great cow left its saddle at Muak and its bridle in Bugahyeon-dong, then lay down facing the river, with its horns where Seogang Elementary School is now. A sports park on top of the Wau reservoir is great for family exercise, and a forest trail behind it passes a spring to a nature study area."
-        }
+        },
+        "summary": {
+            "ko": "마포8경 와우산의 가족 운동 공원",
+            "eng": "A family exercise park on Wausan, one of Mapo's eight scenic views"
+        },
+        "activities": [
+            "sports",
+            "kids",
+            "walk"
+        ]
     },
     {
         "id": 102,
@@ -1323,7 +2152,15 @@
         "info": {
             "ko": "지형의 단차를 이용하여 조성된 공원으로 하층부에는 체육관이 조성되어 있고 건물의 옥상층과 상층부 공원부지를 연결하여 한정된 지형을 입체적으로 활용한 공원이다. 공원 하층부 다목적 체육관은 연면적 660.33㎡ 지상2층 규모로 화장실 탈의실 샤워실 등의 부속시설을 설치하여 이용 주민들에게 편익을 제공하고 있으며 상층부 공원부지에는 중앙광장 휴게공간 운동공간 전망데크 등의 설치로 멀리 한강을 전망하고 자연관찰 운동 등 지역 주민의 여가생활과 커뮤니티장으로 제공되고 있다.",
             "eng": "This park uses the slope of the land: a gym sits on the lower level, and its rooftop connects to the upper park, making the most of limited space. The two-story multipurpose gym (660.33 ㎡) has restrooms, changing rooms and showers. The upper park has a central plaza, rest areas, an exercise area and an observation deck with views of the Han River."
-        }
+        },
+        "summary": {
+            "ko": "한강 전망대와 체육관이 있는 성동구 공원",
+            "eng": "A Seongdong-gu park with a gym and a Han River lookout"
+        },
+        "activities": [
+            "sports",
+            "view"
+        ]
     },
     {
         "id": 103,
@@ -1336,7 +2173,15 @@
         "info": {
             "ko": "달맞이공원은 옥수동 미타사와 현대아파트가 있는 뒷산으로 예전부터 정월 보름에 주민들이 이곳에 올라가 달을 맞이하였다하여 붙여진 이름이며 한강변에 우뚝선 바위산으로 한강을 가깝게 바라볼 수 있다.  영화 ‘ing'의 촬영지로도 유명하지만 뚝섬부터 한남대교가 내려다 보이는 야경이 일품인 곳이다.",
             "eng": "Dalmaji ('moon-greeting') Park is the hill behind Mitasa Temple and the Hyundai Apartments in Oksu-dong. It is named after the tradition of residents climbing here to greet the full moon on the first full moon of the lunar year. A rocky hill rising beside the Han River, it is known as a filming location for the movie 'ing' and for its superb night views from Ttukseom to Hannam Bridge."
-        }
+        },
+        "summary": {
+            "ko": "한강 야경이 아름다운 옥수동 언덕 공원",
+            "eng": "An Oksu-dong hill park famous for Han River night views"
+        },
+        "activities": [
+            "view",
+            "walk"
+        ]
     },
     {
         "id": 104,
@@ -1349,7 +2194,14 @@
         "info": {
             "ko": "1993년 부곡~도농간 철도계획의 취소로 미정비된 상태로 이용되었던 철도부지를 2004년~2009년까지 점차 공원으로 조성하여 송파구 도심내 거점녹지축 및 시민의 건전한 휴식공간으로 조성",
             "eng": "A railway site left undeveloped after the Bugok–Donong rail plan was canceled in 1993 was gradually turned into a park from 2004 to 2009. It now forms a green corridor in central Songpa-gu and a healthy resting place for residents."
-        }
+        },
+        "summary": {
+            "ko": "옛 철도 부지를 바꾼 송파구 녹지 공원",
+            "eng": "A green corridor in Songpa-gu built on an old railway site"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 105,
@@ -1362,7 +2214,15 @@
         "info": {
             "ko": "매헌시민의숲 제3구역에 조성된 문화예술공원은 1993년 3월에 착공하여 1994년 10월에 완공된 공원으로 연간 14만여명이 이용하는 도심속의 소중한 녹지공간이다. 공원 중앙에 위치한 잔디광장(3500㎡)에서는 많은 시민들이 피크닉 등을 즐기는 여가선용 및 휴식 장소로 이용하고 있으며 양재천으로 이어지는 길을 따라 각종 레포츠 및 달리기 등을 할 수 있다.",
             "eng": "Built in Section 3 of Maeheon Citizens' Forest between March 1993 and October 1994, this park is a valuable green space used by about 140,000 people a year. Its central lawn (3,500 ㎡) is popular for picnics and relaxing, and the path toward Yangjaecheon Stream is good for running and other outdoor sports."
-        }
+        },
+        "summary": {
+            "ko": "넓은 잔디밭에서 소풍하기 좋은 양재 공원",
+            "eng": "A Yangjae park with a big lawn for picnics"
+        },
+        "activities": [
+            "picnic",
+            "sports"
+        ]
     },
     {
         "id": 106,
@@ -1375,7 +2235,15 @@
         "info": {
             "ko": "우리나라의 중심인 세종로 가로(경복궁-광화문-세종문화회관-청계천-서울광장)에 조성된 녹지공간으로 노후되고 폐쇄되어 시민 이용에 한계가 있던 곳을 광화문광장과 연계하여 개방형공원으로 탈바꿈하여 새로운 시민소통의 공간으로 마련하였다.",
             "eng": "A green space on Sejong-ro, Korea's central avenue (Gyeongbokgung – Gwanghwamun – Sejong Center – Cheonggyecheon – Seoul Plaza). Once old and closed off, it was linked with Gwanghwamun Square and reopened as an open park and a new space for the public to gather."
-        }
+        },
+        "summary": {
+            "ko": "광화문광장과 이어진 세종로의 도심 공원",
+            "eng": "A downtown park on Sejong-ro linked to Gwanghwamun Square"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 107,
@@ -1388,7 +2256,15 @@
         "info": {
             "ko": "신림동 고시촌으로 알려진, 관악구 대학동 관악산 끝자락에 무단경작과 쓰레기로 방치되어 있던 사유지를 보상하여 시민들이 이용할 수 있게 2009년에 동네뒷산공원화사업을 통해 조성한 공원으로, 예부터 물이 많이 나와 샘터가 있고 샘말이라고 불리웠던 사실에 입각해 샘말공원이라는 이름이 명명되었다.",
             "eng": "At the edge of Gwanaksan in Daehak-dong, Gwanak-gu (known for its exam-prep district), private land neglected with illegal farming and trash was bought and turned into a park in 2009 under the neighborhood hill park project. It is named Saemmal ('spring village') because the area has long had plentiful water and a spring."
-        }
+        },
+        "summary": {
+            "ko": "관악산 자락 샘이 있는 대학동 공원",
+            "eng": "A Daehak-dong park with a spring at the edge of Gwanaksan"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     },
     {
         "id": 108,
@@ -1401,7 +2277,15 @@
         "info": {
             "ko": "당초 골프연습장을 조성할 계획으로 임야를 훼손하고 건축공사를 하던 도중 10여년 넘는 지역주민들의 끈질긴 노력으로 계획을변경하여 생태공원으로 조성하였다. 이곳은 다른 공원과 달리 시설물은 최소화하였으며 녹지를 최대한 많이 확보하였고 과거 원지반이었던 암반을 공원시설로 노출시켜 조성한 것이 특징이다.",
             "eng": "A golf driving range was originally planned here, and the forest had already been cleared for construction. After more than ten years of persistent efforts by local residents, the plan was changed to an ecological park. Unlike other parks, facilities are kept to a minimum, green space is maximized, and the original bedrock has been left exposed as part of the park."
-        }
+        },
+        "summary": {
+            "ko": "주민들이 지켜낸 자연 그대로의 생태공원",
+            "eng": "An ecological park saved by residents and kept close to nature"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 109,
@@ -1414,7 +2298,15 @@
         "info": {
             "ko": "서울의 서남쪽 구로구의 끝자락에 위치한 푸른수목원은 서울시 최초로 조성되는 시립수목원으로 교육프로그램과 친환경관리의 중심인 “생태의섬(Eco-Island)”입니다. 구로구 항동일대 10만3천㎡의 부지에 기존 항동저수지와 어울려 푸른뜨락 내음두루 한울터 돌티나라 등 2100여종의 다양한 식물과 25개 테마원을 감상할 수 있고 작은도서관(북카페)와 숲교육센터 등 교육컨텐츠의 활용을 통해 가드닝프로그램(Gardening Program)과 생태학습의 장을 제공하고 있습니다.",
             "eng": "At the southwest edge of Seoul in Guro-gu, Pureun Arboretum is Seoul's first city-run arboretum and an 'Eco-Island' for education and eco-friendly management. Its 103,000 ㎡ around Hangdong Reservoir has about 2,100 plant species in 25 themed gardens. A small library and book cafe and a forest education center run gardening and ecology programs."
-        }
+        },
+        "summary": {
+            "ko": "2,100여 종 식물이 있는 서울시 첫 시립수목원",
+            "eng": "Seoul's first city arboretum, with about 2,100 plant species"
+        },
+        "activities": [
+            "nature",
+            "kids"
+        ]
     },
     {
         "id": 110,
@@ -1427,7 +2319,15 @@
         "info": {
             "ko": "꾀꼬리가 많이 살기 때문에 앵봉산이라는 이름을 얻은 서오릉도시자연공원은 구파발 통일로변에서 서오릉로까지 남북으로 길게 발달하여 진관동 갈현1?2동을 아우르고 있는 산이다. 면적은 1082847㎡로 은평구에서는 두 번째로 넓은 산이지만 높이는 해발 235m로 가장 높다. 주능선이 경기도 고양시 동산동?용두동과 경계를 이루며 사적지인 서오릉은 앵봉산의 서남쪽 자락에 자리 잡고 있다. 이 공원의 구파발 탑골 쪽은 현재 은평구에서 운영하는 ‘숲속여행’ 코스로 선정되어 4월부터 11월까지 매월 2?4번째 토요일과 1?3번째 일요일에 숲체험리더와 함께하는 숲속여행프로그램을 진행하고 있어 원하는 시민들은 누구나 참여할 수 있다.  앵봉산에 군락을 형성한 서어나무는 온대림 숲의 마지막 천이단계에 나타나는 나무로 중부지방에서는 광릉 숲 다음으로 유명하고 탑골 약수터 부근의 시무나무와 주능선에 자라는 쪽동백나무는 은평구 산 중 유일하게 이곳에서만 볼 수 있는 나무다. 주요시설로는 운동?편익시설 170점이 설치되어 있고 나무 107종(큰키나무 41종 중간키나무 12종 작은키나무 41종 덩굴나무 13종)이 자연림으로 자라고 있다.",
             "eng": "Also called Aengbongsan ('oriole peak mountain') for its many orioles, this long north–south mountain runs from Tongil-ro in Gupabal to Seooreung-ro, covering Jingwan-dong and Galhyeon-dong. At 1,082,847 ㎡ it is the second-largest mountain in Eunpyeong-gu, and at 235 m the highest. Its main ridge borders Goyang, and the royal tombs of Seooreung lie at its southwestern foot. From April to November, guided 'Forest Trip' programs run on set weekends. Its hornbeam groves are the most famous in central Korea after Gwangneung Forest, and it is home to 107 tree species and 170 exercise and rest facilities."
-        }
+        },
+        "summary": {
+            "ko": "서오릉 곁 은평구에서 가장 높은 산",
+            "eng": "Eunpyeong-gu's highest mountain, beside the royal tombs of Seooreung"
+        },
+        "activities": [
+            "hike",
+            "history"
+        ]
     },
     {
         "id": 111,
@@ -1440,7 +2340,16 @@
         "info": {
             "ko": "산에서 흘러내리는 물이 맑아 청계라는 이름이 붙은 것이라고 짐작될 뿐 청계산에 대한 기록은 확인되지 않는다‘. 과천읍지’(1899) 산천조에는 청룡산이라고 쓰고 있는데 이는 관악산을 백호산이라고 부른데 대하여 청계산이 좌청룡에 해당된다는 풍수설에 따라 청룡산이라 부른것으로 짐작된다. 청계산 북동쪽 기슭은 선사시대 주민들의 생활근거지로 청동기시대의 유적인 고인돌이 산재해 있으며 고려 멸망 후 이색 길재 조윤 등 고려 유신들이 은거했던 곳이다. 청계산의 주봉을 망경대라 부르는데 이는 고려가 망한 뒤 고려 유신 조윤이 청계산 정상에서 송도를 바라보며 세월의 허망함을 달랬다는데서 유래하고 조선 말기에는 추사 김정희가 긴 유배생활에서 돌아와 부친의 여막을 지키면서 살았던 곳이다. 청계산은 서울특별시와 경기도 성남시, 과천시, 의왕시의 경계에 위치해 있으며 과천에서 동남쪽으로 5km 안양에서 동쪽으로 12km 서울에서 18km의 거리를 두고 있다. 전체 면적은 약 3.7㎢로 매봉을 중심으로 서쪽은 경기도 동쪽은 서울특별시로 구분된다. 산세는 서남쪽으로 의왕시에 소재한 백운산, 모락산, 오봉산으로 뻗쳐 있고 서북쪽으로 과천시 옥녀봉 자락과 이어져 대체로 남북 방향으로 자리하고있다. 청계산은 국사봉(540m) 망경대(600m) 매봉(583m) 및 옥녀봉(375m)을 이어 남북으로 달리는 능선과 국사봉을 정점으로 하여 동서방향으로 달리는 능선이 만나 T자형 능선을 이루고 있고 계곡은 이와 같은 T자형 능선을 기점으로 하여 동서방향과 남쪽방향으로 발달해 있다.",
             "eng": "Cheonggyesan ('clear stream mountain') is probably named for its clear streams. In feng shui it was also called Cheongnyongsan ('blue dragon mountain'), facing Gwanaksan as the 'white tiger'. Its northeastern foot has Bronze Age dolmens, and after the fall of Goryeo, loyal Goryeo scholars retreated here. The main peak, Manggyeongdae, is where Goryeo loyalist Jo Yun looked toward the old capital, and Chusa Kim Jeong-hui lived here after his exile. The mountain spans Seoul, Seongnam, Gwacheon and Uiwang, covering about 3.7 ㎢. Its peaks, Guksabong (540 m), Manggyeongdae (600 m), Maebong (583 m) and Oknyeobong (375 m), form a T-shaped ridge with valleys running east, west and south."
-        }
+        },
+        "summary": {
+            "ko": "계곡이 맑고 역사가 깃든 서초구 청계산",
+            "eng": "Cheonggyesan in Seocho-gu, with clear streams and rich history"
+        },
+        "activities": [
+            "hike",
+            "nature",
+            "history"
+        ]
     },
     {
         "id": 112,
@@ -1453,7 +2362,16 @@
         "info": {
             "ko": "개화산의 원래 이름은 주룡산(駐龍山)으로 신라시대 주룡이라는 한 도인이 산에 살면서 매년 9월 9일에 동자 두세 명과 더불어 높은 곳에 올라가 술을 마시며 구일용산음(九日龍山飮)이라하여 주룡산이라 불리었다. 도인이 돌아간 후에 그 자리에는 이상한 꽃 한 송이가 피어나 이를 두고 사람들은 ‘개화산(開花山)’ 이라 불렀다 한다.  개화공원은 한강이 내려다보이는 숲이 울창한 공원으로 약사사와 미타사 2개의 사찰이 있고 특히 약사사의 석불과 3층 석탑은 서울시 유형문화재로 지정된 귀중한 문화재이며 미타사 옆에는 한국전쟁시 장렬히 산화한 호국 영령을 추모하는 호국충혼 위령비가 있고 약수터 3개소와 한강을 굽어보는 울창한 산림이 잘 보존된 곳이다.",
             "eng": "Gaehwasan was originally called Juryongsan after a Silla-era hermit named Juryong, who climbed the mountain every year on the 9th day of the 9th month to drink with his young disciples. After he died, a strange flower bloomed where he had lived, so people called it Gaehwasan ('flower-blooming mountain'). The forested park overlooks the Han River and has two temples, Yaksasa and Mitasa. Yaksasa's stone Buddha and three-story pagoda are Seoul cultural heritage. There is also a memorial to Korean War soldiers and three springs."
-        }
+        },
+        "summary": {
+            "ko": "한강이 내려다보이는 숲과 사찰의 강서구 공원",
+            "eng": "A forested Gangseo-gu park with temples and Han River views"
+        },
+        "activities": [
+            "hike",
+            "view",
+            "history"
+        ]
     },
     {
         "id": 113,
@@ -1466,7 +2384,15 @@
         "info": {
             "ko": "서울특별시에서 공원녹지 확충 5개년 계획에 따라 조성된 아차산공원은 시민과 학생들에게 자연을 접할 수 있는 기회와 자연생태계 학습장 및 체험공간을 제공하고 있습니다. 또한 도시생태계의 생물 다양성을 증진시키고 시민들에게 건강하고 건전한 녹지공간의 쉼터를 제공함으로써 도시환경의 질적 향상에 기여하고 있습니다.",
             "eng": "Built under Seoul's five-year plan to expand parks and green space, Achasan Park gives residents and students a chance to experience nature and learn about ecosystems. It also promotes urban biodiversity and offers a healthy green retreat, improving the city's environment."
-        }
+        },
+        "summary": {
+            "ko": "자연과 생태를 체험하는 아차산 공원",
+            "eng": "An Achasan park for experiencing nature and ecosystems"
+        },
+        "activities": [
+            "nature",
+            "walk"
+        ]
     },
     {
         "id": 114,
@@ -1479,7 +2405,15 @@
         "info": {
             "ko": "인릉산이라는 이름은 북쪽에 위치한 순조의 능인 인릉의 조산으로 나와 있기 때문에 붙여졌다. 인릉산은 서울특별시 서초구와 경기도 성남시에 걸쳐 동서향으로 뻗어 내린 산으로 해발 327m이며 자연 그대로의 울창한 산림을 가지고 있어 호젓한 산행을 즐길 수 있는 산이다.",
             "eng": "Inneungsan is named after Illeung, the tomb of King Sunjo to the north, as the mountain is its guardian peak. Stretching east to west across Seocho-gu in Seoul and Seongnam in Gyeonggi-do, it rises 327 m and is covered in dense natural forest, making it a quiet place for hiking."
-        }
+        },
+        "summary": {
+            "ko": "울창한 숲속 조용한 등산을 즐기는 인능산",
+            "eng": "Inneungsan, a densely forested mountain for quiet hikes"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 115,
@@ -1492,7 +2426,14 @@
         "info": {
             "ko": "구룡산은 대모산과 하나의 줄기를 가진 산으로 서초구와 강남구 경계에 걸쳐 있으며 두 산은 1971년 대모산 도시자연공원으로 지정되어 관리되어 오고 있다. 높이 306m의 산으로 높거나 험하지 않아 부담없이 하는 산행코스로는 제격입니다.",
             "eng": "Guryongsan shares a ridge with Daemosan, on the border of Seocho-gu and Gangnam-gu, and both have been managed as Daemosan Urban Nature Park since 1971. At 306 m it is neither high nor steep, making it an easy hiking course."
-        }
+        },
+        "summary": {
+            "ko": "높지 않아 오르기 쉬운 강남·서초 구룡산",
+            "eng": "Guryongsan, an easy, gentle hike on the Gangnam–Seocho border"
+        },
+        "activities": [
+            "hike"
+        ]
     },
     {
         "id": 116,
@@ -1505,7 +2446,14 @@
         "info": {
             "ko": "서초구 서초동, 방배동, 우면동, 양재동의 경계를 이루는 산으로 산모양이 소가 졸고 있는 모양이라 하여 붙여진 이름이다. 일부 지역에 대하여는 갓바위가 있는 산이라 하여‘관암산(冠岩山)’ 산이 도마와 같이 생겨서‘도마산’ 옛날에 활을 쏘던 사정이 있던 곳으로‘사정산(射亭山)’수정이 채굴되었다 하여‘수정봉(水晶峰)’등이 있다. 산높이는 293m로 서울 서초구와 과천시의 경계에 위치하며 산행코스가 짧고 힘든 코스가 많지 않아 주말 및 새벽 산행 코스로 적합하며 여러 계곡에서는 맑은 옹달샘이 끊임없이 흘러나오고 있으며 울창한 삼림으로 다양한 동?식물군이 서식하고 있다. 산책로 및 등산로가 태극 범바위 산골약수터 등 20여개소의 약수터와 대성사 예술의 전당 등 문화유적과 사찰 문화공간이 연접되어 있어 아늑한 휴식처를 제공하고 있다.",
             "eng": "This mountain borders Seocho-dong, Bangbae-dong, Umyeon-dong and Yangjae-dong in Seocho-gu, and is named for its shape, like a dozing cow. It has also been called Gwanamsan (after a hat-shaped rock), Domasan (cutting-board shape), Sajeongsan (after an old archery pavilion) and Sujeongbong (where quartz was mined). At 293 m, on the border with Gwacheon, it has short, easy trails, great for weekend and early-morning hikes. Its valleys have clear springs and rich wildlife, and the trails link about 20 springs with Daeseongsa Temple and the Seoul Arts Center."
-        }
+        },
+        "summary": {
+            "ko": "짧고 쉬운 등산로가 있는 서초구 우면산",
+            "eng": "Umyeonsan in Seocho-gu, with short, easy trails"
+        },
+        "activities": [
+            "hike"
+        ]
     },
     {
         "id": 117,
@@ -1518,7 +2466,14 @@
         "info": {
             "ko": "갈현근린공원은 연서로를 사이에 두고 은평경찰서에서 통일로의 박석고개까지 연결된 제1구역과 은평경찰서 맞은편에서 불광중학교 뒷산을 거쳐 북한산국립공원 매표소까지 연결된 제2구역으로 나뉜다. 제1구역은 북쪽산자락에 구립체육센터와 축구장이 자리잡고 남쪽 자락에는 세명컴퓨터 고등학교와 연천중학교가 있다. 불광 2?3동과 진관동을 아우르는 갈현근린공원은 면적이 147859㎡이며 높이는 해발 123m이다. 은평구를 대표하는 체육공원인 갈현근린공원의 주요시설은 구민체육센터와 축구장 테니스장 외에 기타 운동?3편익시설 70점이 설치되어 있다. 나무는 93종(큰키나무 36종 중간키나무 10종 작은키나무 34종 덩굴나무 13종)이 자라고 있으며 약재로 많이 쓰여 서양에서 약상자라는 별명을 갖고 있는 미국딱총나무가 특히 제1구역에 많이 퍼져있다.",
             "eng": "A neighborhood park in Eunpyeong-gu."
-        }
+        },
+        "summary": {
+            "ko": "은평구의 동네 공원",
+            "eng": "A neighborhood park in Eunpyeong-gu"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 118,
@@ -1531,7 +2486,15 @@
         "info": {
             "ko": "남으로는 봉산공원 매봉산 월드컵공원이 위치하고 동으로는 진관?갈현공원 북한산과 연결된 서울의 서북단의 외곽녹지를 형성하고 있는 공원이다. 주능선이 남북으로 길게 발달해 있고 가장 높은 봉우리가 270m로 비교적 높지 않은 경사가 완만한 산이며 주택가 생활권 주변으로 등산로가 발달되어 많은 주민들이 즐겨 이용하고 있는 산중의 하나다. 이곳에는 조선왕조의 왕후의 묘(창능 명능 익능 홍능 경능)가 위치한 서오능이 연접해 있고 상수리?굴참?신갈나무 등 참나무류와 소나무림이 군집해 있다. 특히 서울도심에서 보기 어려운 극상 수종인 서어나무 군집지가 분포하고 있는 등 양호한 생태환경이 보전되어 있는 산으로 현재 은평구에서 역사와 문화 자연생태를 배우고 체험하는 앵봉산 숲속여행지로 이용하고 있다. 서식 식물은 총 77여종이며 조류의 경우 총 6목 18과 29종(텃새20종) 겨울철새 3종 여름철새 6종 등이 서식하고 있다. 보호가 요구되는 법적 보호종은 천연기념물 제323호인 황조롱이와 맹금류인 말똥가리가 가끔 관찰된다. 양서류 파충류로는 도룡뇽 청개구리 북방산개구리 3종이 발견되며 곤충류로는 주로 나비목 및 파리목의 곤충이 관찰된다.",
             "eng": "Sinsa Park forms the green edge of northwestern Seoul, with Bongsan, Maebongsan and World Cup Park to the south and Jingwan and Galhyeon parks and Bukhansan to the east. Its main ridge runs north to south, and its highest peak is a gentle 270 m, with trails close to homes. It borders Seooreung, the Joseon royal tombs, and has oak and pine forests, including rare climax-forest hornbeam groves, and is used for Eunpyeong-gu's Aengbongsan forest trips. About 77 plant species and 29 bird species live here, and protected species such as the common kestrel (Natural Monument No. 323) and the buzzard are sometimes seen, along with salamanders and frogs."
-        }
+        },
+        "summary": {
+            "ko": "서오릉과 맞닿은 숲이 좋은 은평구 공원",
+            "eng": "A wooded Eunpyeong-gu park bordering the royal tombs of Seooreung"
+        },
+        "activities": [
+            "hike",
+            "nature"
+        ]
     },
     {
         "id": 119,
@@ -1544,7 +2507,15 @@
         "info": {
             "ko": "서울시 유형문화재 제48호인 광평대군 묘역을 중심으로 지정된 공원으로 대모산 동북쪽에 위치하고 있으며 광평대군 묘역은 광평대군 묘소를 비롯한 태조의 아들 무안 대군 방 번의 묘소 등 그 종문의 700 여기의 묘소가 있으며 전주이씨 광평대군파종회에서 관리하고 있다.",
             "eng": "This park, northeast of Daemosan, is centered on the tomb of Grand Prince Gwangpyeong (Seoul Tangible Cultural Heritage No. 48). The burial ground also contains the tomb of Grand Prince Muan, a son of King Taejo, and about 700 tombs of the clan, and is managed by the Jeonju Yi clan's Gwangpyeong branch."
-        }
+        },
+        "summary": {
+            "ko": "광평대군 묘역을 중심으로 한 강남 공원",
+            "eng": "A Gangnam park centered on the tomb of Grand Prince Gwangpyeong"
+        },
+        "activities": [
+            "history",
+            "walk"
+        ]
     },
     {
         "id": 120,
@@ -1557,7 +2528,16 @@
         "info": {
             "ko": "청담공원은 고층 아파트와 단독주택지 상가가 밀집된 청담동에 위치한 산지형 공원으로 도심의 중요한 자연공간이다. 공원에 들어서면 마치 숲 속에 들어온 듯한 착각을 일으킬 정도로 실개천의 물소리와 산새들의 새소리가 들리며 산을 올라가면 다양한 운동을 할 수 있는 운동공간과 시를 읽으며 산책할 수 있는 시비 광장이 조성되어 있다. 또한 공원 내 위치한 청소년회관은 청소년과 공원 이용객들에게 수준 높은 문화 프로그램을 제공한다.",
             "eng": "Cheongdam Park is a hillside park in Cheongdam-dong, an area packed with high-rise apartments, houses and shops, making it an important natural space in the city. Inside, the sound of a small stream and birdsong make it feel like a deep forest. Up the hill are exercise areas and a poetry plaza for walking and reading poems, and the youth center in the park offers cultural programs for teenagers and visitors."
-        }
+        },
+        "summary": {
+            "ko": "시냇물과 새소리가 있는 청담동 숲 공원",
+            "eng": "A Cheongdam-dong hill park with a stream and birdsong"
+        },
+        "activities": [
+            "walk",
+            "nature",
+            "sports"
+        ]
     },
     {
         "id": 121,
@@ -1570,7 +2550,16 @@
         "info": {
             "ko": "일자산근린공원에 포함되어 있는 공원으로, 길동생태공원 맞은편에 허브천문공원이 위치한다. 이곳은 안정적인 수돗물 공급을 위한 배수지가 있는 곳으로 웰빙시대를 맞이하여 주민들에게 쾌적한 공간을 제공하고자 상수도사업본부와 강동구가 협력하여 하늘과 땅을 잇는 천문과 햇빛이 풍부하고 바람이 잘 통하는 곳에서 잘 자라는 허브를 테마로 배수지 상단부에 조성한 공원이다. 허브원, 작은천문대 등으로 구성된 허브천문공원은 한민족 고유의 전통사상인 삼재(天地人) 사상에서 공간개념을 도출하여 우주공간(자미원, 태미원, 천시원, 별자리, 은하수 등)을 공원에 투영하고 음양 오행 사상에 기초하여 시설물 및 수목 등을 배치한 것이 그 특징이다.",
             "eng": "Part of Iljasan Park and across from Gildong Ecological Park, this park sits on top of a water reservoir. The Waterworks Headquarters and Gangdong-gu built it around two themes: astronomy, linking sky and earth, and herbs, which grow well in this sunny, breezy spot. It has an herb garden and a small observatory. Its layout draws on the traditional Korean idea of heaven, earth and people, projecting the constellations and the Milky Way onto the park, with facilities and trees arranged according to yin-yang and five-element principles."
-        }
+        },
+        "summary": {
+            "ko": "허브정원과 천문대가 있는 강동구 테마 공원",
+            "eng": "A Gangdong-gu park with an herb garden and a small observatory"
+        },
+        "activities": [
+            "nature",
+            "kids",
+            "view"
+        ]
     },
     {
         "id": 122,
@@ -1583,7 +2572,14 @@
         "info": {
             "ko": "GTX-A 개통에 맞춰 노후된 물빛공원을 확장·리모델링하여 조성된 연신내역의 새로운 랜드마크 광장. 야외무대와 미디어월, 계절 정원을 갖춘 복합 문화 공원으로서 주민들에게 탁 트인 휴식처를 제공한다. 사계절 축제와 공연이 활발히 열리는 은평구의 핵심 소통 거점이자 지역 상권을 잇는 활력의 중심지로 자리 잡고 있다.",
             "eng": "A new landmark plaza at Yeonsinnae Station, created by expanding and remodeling the old Mulbit Park for the opening of the GTX-A line. This cultural park has an outdoor stage, a media wall and seasonal gardens, offering an open place to relax. With festivals and performances all year, it is a hub for the Eunpyeong-gu community and the local shopping area."
-        }
+        },
+        "summary": {
+            "ko": "공연과 축제가 열리는 연신내역 문화 광장",
+            "eng": "A cultural plaza at Yeonsinnae Station with shows and festivals"
+        },
+        "activities": [
+            "culture"
+        ]
     },
     {
         "id": 123,
@@ -1596,7 +2592,15 @@
         "info": {
             "ko": "서울특별시 종로구 숭인동 동망산(東望山)에 있는 공원이다. 동망산공원이라고도 한다. 면적 45615㎡로서 주민들이 휴식과 산책 가벼운 운동을 할 수 있는 자연친화적 공간이다. 공원 안에는 정자와 체력단련시설 관리사무소 화장실 등이 있다. 공원이 있는 동망산의 봉우리를 동망봉이라 부르는데 단종이 영월로 귀양을 가자 단종비 송씨(정순왕후)가 초가암자 정업원(淨業院)을 짓고 동쪽 영월을 바라보며 단종을 그리워한 곳이라 하여 붙여진 이름이다. 2008년 4월 이 공원에서 정순왕후를 기리는 추모제가 열렸다.",
             "eng": "This park on Dongmangsan in Sungin-dong, Jongno-gu, is also called Dongmangsan Park. Covering 45,615 ㎡, it is a natural space for rest, walks and light exercise, with a pavilion, fitness equipment, an office and restrooms. Its peak, Dongmangbong ('looking east'), is where Queen Jeongsun built a small hermitage and looked east toward Yeongwol, longing for her husband King Danjong after he was exiled there. A memorial ceremony for Queen Jeongsun was held here in April 2008."
-        }
+        },
+        "summary": {
+            "ko": "동망봉에 있는 종로구 숭인동 산책 공원",
+            "eng": "A Jongno-gu park on Dongmangsan for walks and light exercise"
+        },
+        "activities": [
+            "walk",
+            "sports"
+        ]
     },
     {
         "id": 124,
@@ -1609,7 +2613,14 @@
         "info": {
             "ko": "망우동과 면목동 경기도 구리시에 걸쳐있는 망우산은 해발 281.7m이며 망우산 일대에는 묘지가 있다. 1933년 5월 27일 경기도의 임야 일부를 경성부에서 양도받아 묘지로 사용하게 되면서부터 묘지가 들어서게 되었다. 현재 서울시 안에 있는 유일한 공동묘지로 총면적 190884평에 약 15532기의 분묘가 있으며 1973년 3월 25일 봉분이 가득 차서 매장을 금지하고 있다. 우리나라 어린이운동의 효시인 방정환 독립운동가이며 민족대표 33인의 한분인 오세창 한용운 우두보급의 선구자로 의학자이며 국어학자인 지석영 임시정부 내무부서기를 역임한 독립운동가 문명훤 동일일보 주필과 한국민주당 창당을 주도했던 장덕수 제헌국회의원이며 진보당 당수였던 조봉암 등의 묘소가 있다. 망우동 산 57-1번지일대 망우리 공원 내의 5.2㎞의‘사색의 길’이라는 산책로가 있어 많은 시민들이 찾고 있다.",
             "eng": "Mangusan (281.7 m) spans Mangu-dong and Myeonmok-dong in Seoul and Guri in Gyeonggi-do, and has a cemetery that began in 1933. It is the only public cemetery within Seoul, with about 15,532 graves over 631,000 ㎡, and burials have been closed since 1973. It holds the graves of many notable figures, including Bang Jeong-hwan, founder of Korea's children's movement, independence activists Oh Se-chang and Han Yong-un, and the physician and linguist Ji Seok-yeong. The 5.2 km 'Path of Contemplation' in Mangu-ri Park is popular with visitors."
-        }
+        },
+        "summary": {
+            "ko": "서일대학교 뒤 동네 산책 공원",
+            "eng": "A neighborhood hill park behind Seoil University"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 125,
@@ -1622,7 +2633,16 @@
         "info": {
             "ko": "2005년 4월 13일 개장한 사가정공원은 면목동 산 50번지 일대의 면목약수터지구 입구에 약 3만3천2백여면 규모로 조성되었다. 공원의 명칭은 용마산 부근에서 거주했던 조선 전기의 문인인 서거정 선생의 정취를 느낄 수 있도록 그의 호를 따서 지어졌다. 또한 그의 대표적인 시 4편을 골라 시비를 만들어 설치함으로써 공원이용객들이 산책과 함께 명시를 감상할 수 있는 기회를 제공하고 있다. 이곳에서 피크닉장 어린이놀이터 체력단련시설 자연형계류 사가정(전통정자) 다목적광장 냇가휴게소 등 다양한 휴게 시설과 운동시설 조경시설이 갖춰져 있어 주민들의 수준 높고 쾌적한 휴식공간이자 중랑구의 명소로 자리잡고 있다. 한편 사가정공원 오른편에는 수영장과 체력단련장 대체육관 등을 갖춘 지하2층 지상3층 연면적 6109㎡(1848평)규모의‘중랑문화체육관’이 2006년 9월25일 개관하였다.",
             "eng": "Opened on April 13, 2005, Sagajeong Park covers about 33,200 ㎡ at the entrance to the Myeonmok spring area. It is named after the pen name of Seo Geo-jeong, an early Joseon scholar who lived near Yongmasan, and four of his best-known poems are displayed on stone monuments along the paths. It has a picnic area, a playground, fitness equipment, a natural stream, a traditional pavilion, a multipurpose plaza and rest areas. Next to it, the Jungnang Culture and Sports Center (opened 2006) has a swimming pool, a gym and a sports hall."
-        }
+        },
+        "summary": {
+            "ko": "서거정의 시비가 있는 용마산 입구 공원",
+            "eng": "A park at the foot of Yongmasan with poems by Seo Geo-jeong on stone"
+        },
+        "activities": [
+            "walk",
+            "picnic",
+            "kids"
+        ]
     },
     {
         "id": 126,
@@ -1635,7 +2655,15 @@
         "info": {
             "ko": "매봉산자락에 위치한 문화비축기지는 폐산업시설인 '마포석유비축기지'를 재생하여 역사적 의미를 보존하며 지속가능한 생태 문화적시민 활동을 위한 문화공원입니다. 2013년 시민의 참여를 통해석유비축탱크 활용 아이디어를 공모하고 2014년국제현상설계공모 당선작 '땅으로부터 읽어낸 시간' 을바탕으로 산업유산 재생과 석유비축탱크의 공간적 특성을 살려 친환경 복합 문화공간으로 조성되었습니다.  기존의 5개의탱크는 공연장 전시장 다목적파빌리온으로재생하고 새롭게 신축하는 1개의탱크는 커뮤니티센터 임시주차장이었던 넓은 야외공간은 문화마당으로 재탄생하여 시민들의 휴식과 다양한 커뮤니티 활동이 가능한 공간으로 조성되었습니다.",
             "eng": "At the foot of Maebongsan, Oil Tank Culture Park is a cultural park created by regenerating the former Mapo Oil Reserve Base, keeping its history while supporting sustainable ecological and cultural activities. Ideas for the oil tanks were gathered from citizens in 2013, and the design was based on the winning entry of a 2014 international competition, 'Time Read from the Land'. Five old tanks became a performance hall, an exhibition hall and a multipurpose pavilion, a new tank became a community center, and a former parking lot became a large open-air plaza."
-        }
+        },
+        "summary": {
+            "ko": "옛 석유비축기지를 바꾼 문화 공원",
+            "eng": "A culture park made from the old Mapo oil reserve tanks"
+        },
+        "activities": [
+            "culture",
+            "history"
+        ]
     },
     {
         "id": 127,
@@ -1648,7 +2676,14 @@
         "info": {
             "ko": "일제 강점기때 우리 민족의 자본으로 만든 최초의 철도시설로 1939년 7월 25일 개통 2010년 12월 20일을 끝으로 71년간의 마지막 열차운행을 마치고 폐선이 되었습니다.  버려졌던 폐철길을 2013년부터 단계적으로 공원으로 조성하여 경춘선의 추억을 되살리고 다시금 생명이 깃든 길을 만들어 천천히 쉬어가며 자연과 나란히 걸을 수 있게 재탄생 시켜 나가고 있습니다.",
             "eng": "The Gyeongchun Line, the first railway built with Korean capital during Japanese rule, opened on July 25, 1939, and closed on December 20, 2010, after 71 years of service. Since 2013, the abandoned tracks have been turned into a park in stages, reviving memories of the line and creating a path where you can walk slowly alongside nature."
-        }
+        },
+        "summary": {
+            "ko": "옛 경춘선 철길을 걷는 숲길 공원",
+            "eng": "A forest trail along the old Gyeongchun railway line"
+        },
+        "activities": [
+            "walk"
+        ]
     },
     {
         "id": 128,
@@ -1661,7 +2696,16 @@
         "info": {
             "ko": "율현공원은 세곡2지구의 동남쪽 영역에 있으며 아파트와 인접해 있는 북쪽 구간은 너른 잔디광장과 랜드마크 역할을 하는 공원 관리동, 그리고 책쉼터가 있어 시민들이 여유롭게 쉴 수 있으며, 남쪽 구간은 탄천과 돌산근린공원의 빗물이 모이는 저류지와 장미원, 놀이터, 다목적 운동시설 등이 있습니다.",
             "eng": "Yulhyeon Park is in the southeast of the Segok 2 district. The northern section, next to apartments, has a wide lawn, a landmark park office and a book lounge for relaxing. The southern section has a detention pond collecting rainwater from Tancheon Stream and Dolsan Park, a rose garden, a playground and multipurpose sports facilities."
-        }
+        },
+        "summary": {
+            "ko": "장미정원과 넓은 잔디밭이 있는 강남 세곡동 공원",
+            "eng": "A Segok-dong park with a rose garden and wide lawn"
+        },
+        "activities": [
+            "picnic",
+            "kids",
+            "nature"
+        ]
     },
     {
         "id": 130,
@@ -1674,7 +2718,16 @@
         "info": {
             "ko": "서울식물원은 식물원과 도시공원의 성격이 결합된 서울시 최초의 도시형 식물원으로서 서울의 마지막 미개발지 마곡지구에 조성되어 식물원과 공원이 유기적으로 결합된 공원 속 식물원으로 지속가능한 녹색도시 서울의 미래상을 제시하고 있습니다. 서울식물원은 크게 4개(열린숲, 호수원, 습지원, 주제원)의 구역으로 나누어져 있으며 각각의 구역마다 고유의 특성을 갖춰 식물원 속에서도 4가지의 색깔을 느낄 수 있습니다. 특히 주제원 내에 위치한 전시온실은 세계 유일의 오목한 접시 모양의 온실로 열대와 지중해에 위치한 12개 도시 자생식물이 전시되어 각 기후대의 특색 있는 식물, 식물문화를 경험할 수 있습니다. 한국의 식물과 식물문화를 보여주는 8개 정원으로 구성된 주제정원은 계절별 다양한 식물 전시로 시민들에게 가장 많은 사랑을 받고 있으며, 식물 관련 복합 문화공간인 식물문화센터 내에는 식물종의 기원과 역사를 알 수 있는 상설전시관, 서울식물원의 이미지를 담은 기념품과 식물원에서 재배하는 식물 및 가정에서 기르기 쉬운 식물들을 판매하는 기프트숍, 토종?야생 씨앗 등이 전시되어 있는 씨앗도서관, 다채로운 전시가 이루어지는 프로젝트홀, 식물 관련 전문 서적을 열람할 수 있는 식물도서관, 식물에 대한 다양한 궁금증을 해소할 수 있는 정원상담실, 종자배양 및 각종 식물 연구가 이루어지는 식물연구소가 있어 시민들에게 생활 속 식물문화를 향유할 수 있는 기회를 제공하고 있습니다.",
             "eng": "Seoul Botanic Park is Seoul's first urban botanical garden, combining a botanical garden and a city park on Magok, Seoul's last undeveloped area. It has four zones: Open Forest, Lake Garden, Wetland Garden and Theme Garden. The Theme Garden's greenhouse, the world's only concave dish-shaped greenhouse, displays native plants from 12 tropical and Mediterranean cities. Eight gardens showing Korean plants and plant culture are especially popular. The Plant Culture Center has a permanent exhibition on plant origins, a gift shop, a seed library, a project hall, a plant library, a garden advice room and a plant research institute."
-        }
+        },
+        "summary": {
+            "ko": "식물원과 공원이 합쳐진 마곡의 서울식물원",
+            "eng": "Seoul's first botanic park in Magok, with a unique dish-shaped greenhouse"
+        },
+        "activities": [
+            "nature",
+            "walk",
+            "kids"
+        ]
     },
     {
         "id": 131,
@@ -1687,7 +2740,15 @@
         "info": {
             "ko": "버려진 철길에서 시민들의 문화 산책로로 경의선 숲길은 마포구에서 용산구까지 이어진 총 6.3Km의 선형 공원입니다. 기존의 공원형태를 벗어나 길게 이어진 숲길은 2012년 3월 대흥동 구간을 시작으로 염리동, 새창고개, 연남동 구간, 원효로, 신수동, 와우교 구간이 2016년 전체 조성되었습니다. 철길을 따라 도심을 가로지르는 경의선숲길 은 서울의 대표적인 산책로로 도심과 숲, 과거와 현재, 세대와 세대를 잇는 연결고리로, 누구나 쉽게 이용할 수 있는 시민의 휴식공간입니다.",
             "eng": "Turning an abandoned railway into a cultural walking trail, the Gyeongui Line Forest Park is a 6.3 km linear park running from Mapo-gu to Yongsan-gu. Starting with the Daeheung-dong section in March 2012, the Yeomni-dong, Saechang Pass, Yeonnam-dong, Wonhyo-ro, Sinsu-dong and Wau Bridge sections were completed by 2016. Crossing the city along the old tracks, it is one of Seoul's best-known walking trails, linking city and forest, past and present, and generations."
-        }
+        },
+        "summary": {
+            "ko": "옛 경의선 철길을 따라 걷는 6.3km 숲길",
+            "eng": "A 6.3 km linear park along the old Gyeongui railway"
+        },
+        "activities": [
+            "walk",
+            "culture"
+        ]
     },
     {
         "id": 132,
@@ -1700,7 +2761,14 @@
         "info": {
             "ko": "원래는 서소문 밖 네거리 처형지로, 1801년 신유박해부터 1866년 병인박해부터 천주교인, 동학농민운동 지도자, 군인 등 사회개혁 세력들뿐만 아니라 1801년 신유박해부터 1866년 병인박해까지 많은 천주교인이 이곳에서 처형되었다. 처형된 천주교인 중 44명이 성인이 되어 국내 최대의 천주교 성지로도 자리 잡았다. 서소문은 아현과 남대문 밖의 칠패 시장으로 통하던 문으로 일찍부터 사람들이 붐비던 곳으로 현재는 전시기념관과 추모공간, 공원으로 조성하여 일반시민들에게 개방하고 있다.",
             "eng": "This was once an execution ground outside Seosomun Gate. Many Catholics were executed here, from the Sinyu Persecution of 1801 to the Byeongin Persecution of 1866, along with Donghak peasant leaders, soldiers and other reformers. Forty-four of the Catholics executed here were later canonized, making it Korea's largest Catholic pilgrimage site. Seosomun was a busy gate leading to Ahyeon and the Chilpae market outside Namdaemun. Today it is open to the public as a memorial museum, a memorial space and a park."
-        }
+        },
+        "summary": {
+            "ko": "천주교 순교 성지가 있는 서소문 역사 공원",
+            "eng": "A history park on Korea's largest Catholic pilgrimage site"
+        },
+        "activities": [
+            "history"
+        ]
     },
     {
         "id": 133,
@@ -1713,6 +2781,14 @@
         "info": {
             "ko": "서울역과 서울시청 사이에 위치한 공원으로 2023년 재조성 공사를 하여 운동·놀이·휴게시설 등 노후시설을 교체하여 기존의 어두운 분위기를 탈피하였고, 다양한 수목·초화류를 식재하여 계절감을 느낄 수 있다.",
             "eng": "Located between Seoul Station and Seoul City Hall, this park was renovated in 2023, replacing old exercise, play and rest facilities and brightening its once-gloomy atmosphere. Trees and flowers have been planted so visitors can enjoy every season."
-        }
+        },
+        "summary": {
+            "ko": "서울역과 시청 사이, 새로 단장한 도심 공원",
+            "eng": "A renovated downtown park between Seoul Station and City Hall"
+        },
+        "activities": [
+            "walk",
+            "nature"
+        ]
     }
 ]
