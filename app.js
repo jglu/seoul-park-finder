@@ -48,54 +48,89 @@ let parks = null;
 const list = document.getElementById("park-list");
 list.innerHTML = "";
 
+// Only the closest parks are shown (pagination can reuse this later)
+const MAX_PARKS = 15;
+
+// Used for sorting when the user's location is unknown or denied (Seoul City Hall)
+const DEFAULT_LOCATION = { lat: 37.5663, lng: 126.9779 };
+
+// The user's current location as { lat, lng }, or null until it is known.
+// Other scripts can read it, or listen for the "userlocationchange" event on document.
+let userLocation = null;
+
 
 //park search
 const searchInput = document.getElementById("park-search");
 
 searchInput.placeholder = 
   language==="ko" ? "공원 이름 검색..." : "Search parks...";
-    
+
+// Wait until the user stops typing for a moment before redrawing the list
+let searchTimer = null;
 searchInput.addEventListener("input", () => {
-  filterParks(searchInput.value);
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(renderParks, 200);
 });
 
-function filterParks(query) {
-  const searchTerm = query.trim().toLowerCase();
-  const parkCards = list.querySelectorAll(".park-card");
-  
-  let visibleCount = 0;
-  
-  parkCards.forEach((card) => {
-    const parkName = card.dataset.parkName.toLowerCase();
-    
-    if (parkName.includes(searchTerm)) {
-      card.hidden = false;
-      visibleCount++;
-    } else {
-      card.hidden = true;
-    }
+// Distance in km between two { lat, lng } points (haversine formula)
+function getDistanceKm(a, b) {
+  const toRad = (degrees) => (degrees * Math.PI) / 180;
+  const earthRadiusKm = 6371;
+
+  const dLat = toRad(b.lat - a.lat);
+  const dLng = toRad(b.lng - a.lng);
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+
+  return 2 * earthRadiusKm * Math.asin(Math.sqrt(h));
+}
+
+// The parks to show: matching the search, nearest first, at most MAX_PARKS
+function getVisibleParks() {
+  const searchTerm = searchInput.value.trim().toLowerCase();
+  const origin = userLocation || DEFAULT_LOCATION;
+
+  const parksById = new Map(parks.map((park) => [park.id, park]));
+
+  // Sort a small { id, distance } list, then look the full parks up by id
+  return parks
+    .filter((park) =>
+      park.name.ko.toLowerCase().includes(searchTerm) ||
+      park.name.eng.toLowerCase().includes(searchTerm)
+    )
+    .map((park) => ({ id: park.id, distance: getDistanceKm(origin, park) }))
+    .sort((a, b) => a.distance - b.distance)
+    .slice(0, MAX_PARKS)
+    .map((entry) => parksById.get(entry.id));
+}
+
+// Redraw the list and markers. Called when parks load, the location changes or the search changes.
+function renderParks() {
+  if (!parks) return; // park data not loaded yet
+
+  infoWindow.close();
+  markers.forEach((marker) => marker.setMap(null));
+  markers = [];
+  list.innerHTML = "";
+
+  const visibleParks = getVisibleParks();
+
+  visibleParks.forEach((park) => {
+    addParkMarker(park);
+    addToScreenList(park);
   });
-  
-  let noResults = list.querySelector(".no-results");
-  
-  if (visibleCount === 0 && parkCards.length > 0) {
-    if (!noResults) {
-      noResults = document.createElement("li");
-      noResults.className = "no-results";
-      noResults.textContent = 
-        language === "ko" ? "검색 결과가 없습니다." : "No parks found.";
-        
-      list.appendChild(noResults);
-    }
-  } else if (noResults) {
-    noResults.remove();
+
+  if (visibleParks.length === 0 && parks.length > 0) {
+    const noResults = document.createElement("li");
+    noResults.className = "no-results";
+    noResults.textContent =
+      language === "ko" ? "검색 결과가 없습니다." : "No parks found.";
+    list.appendChild(noResults);
   }
 }
 
-
-
-        
-// Load park data and add markers, show list of parks
+// Load park data, then show the nearest parks
 async function loadParks() {
   try {
     const response = await fetch("jsonFiles/parks.json");
@@ -105,11 +140,7 @@ async function loadParks() {
     }
 
     parks = await response.json();
-
-    parks.forEach((park) => {
-      addParkMarker(park);
-      addToScreenList(park);
-    });
+    renderParks();
 
   } catch (error) {
     console.error("Error loading parks:", error);
@@ -205,9 +236,6 @@ function addToScreenList(park) {
 
 
 // Add a marker to the map
-
-
-// Add a marker to the map
 function addParkMarker(park) {
   const marker = new naver.maps.Marker({
     position: new naver.maps.LatLng(park.lat, park.lng),
@@ -230,41 +258,16 @@ function addParkMarker(park) {
   });
 }
 
-// Change marker titles
-function markerChangeLang() {
-  parks.forEach((park, index) => {
-    markers[index].setTitle(park.name[language]);
-  });
-}
-
-// Close InfoWindow when language changes
-function infoWindowChangeLang() {
-  infoWindow.close();
-}
-
-// Change the language of the screen list
-function screenListChangeLang() {
-  parks.forEach((park, index) => {
-    const li = list.children[index];
-
-    li.querySelector(".park-name").textContent = park.name[language];
-    li.querySelector(".park-info").textContent = park.info[language];
-    li.querySelector(".park-image").alt = park.name[language];
-  });
-}
-
-// Change language throughout the program
-function changeLanguage() {
-  markerChangeLang();
-  infoWindowChangeLang();
-  screenListChangeLang();
-}
-
-// Show the user's position
+// Show the user's position and re-sort the parks by distance from it
 function showMyLocation() {
   navigator.geolocation.getCurrentPosition(
     (pos) => {
-      const me = new naver.maps.LatLng(pos.coords.latitude, pos.coords.longitude);
+      userLocation = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      document.dispatchEvent(
+        new CustomEvent("userlocationchange", { detail: userLocation })
+      );
+
+      const me = new naver.maps.LatLng(userLocation.lat, userLocation.lng);
       if (myMarker) myMarker.setMap(null);
       myMarker = new naver.maps.Marker({
         position: me,
@@ -276,8 +279,11 @@ function showMyLocation() {
       });
       map.setCenter(me);
       map.setZoom(15);
+
+      renderParks();
     },
 
+    // Without a location, the parks stay sorted from DEFAULT_LOCATION
     (err) => {
       alert((texts.locationError || "") + err.message);
     }

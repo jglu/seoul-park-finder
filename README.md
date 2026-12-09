@@ -32,12 +32,15 @@ The button in the header switches between Korean and English. The choice is reme
 
 ## Park data
 
-Add or edit parks in `parks.json`:
+Parks come from the Seoul Open API (서울시 주요 공원현황). The site doesn't call the API directly, because the API only works over HTTP and the site uses HTTPS. A script fetches the data instead, and the result is committed as `jsonFiles/parks.json`:
 
-```json
-{ "name": "Seoul Forest", "lat": 37.5444, "lng": 127.0374, "info": "Large park with trails." }
 ```
-can be changed however needed
+SEOUL_API_KEY=yourkey python3 scripts/build_parks.py --fetch
+```
+
+English translations are in `jsonFiles/parks_eng.json`. See `scripts/README.md` and `jsonFiles/README.md`.
+
+The app shows the 15 parks closest to the user, or to Seoul City Hall if location is denied. Search covers all parks. The user's location is available to other scripts as `userLocation` (`{ lat, lng }` or `null`), and a `userlocationchange` event fires on `document` whenever it updates.
 
 ## UI
 
